@@ -58,7 +58,7 @@ export const SectionHeading: React.FC<SectionHeadingProps> = ({
       </div>
 
       {subtitle && (
-        <p className="text-base sm:text-lg text-[#525252] dark:text-[#B3B0A6] font-normal leading-relaxed">
+        <p className="text-base sm:text-lg text-[#333333] dark:text-[#DDD9CE] font-normal leading-relaxed">
           {subtitle}
         </p>
       )}

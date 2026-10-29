@@ -18,7 +18,7 @@ export const galleryItems: GalleryItem[] = [
     },
     category: "panchamahayagam",
     categoryLabel: { ml: "പഞ്ചമഹായജ്ഞം", en: "Panchamahayagam" },
-    imageUrl: "https://images.unsplash.com/photo-1609766857041-ed402ea8069a?auto=format&fit=crop&w=1200&q=80",
+    imageUrl: "https://images.unsplash.com/photo-1608755728617-aefab37d2edd?auto=format&fit=crop&w=1200&q=80",
     caption: {
       ml: "യാഗശാലയിൽ അഗ്നിഹോത്രവും വേദമന്ത്രാലപനവും നടക്കുന്നു.",
       en: "Sacred flames rising during the Vedic chanting in the consecrated yagashala.",
@@ -140,7 +140,7 @@ export const youtubeVideos: VideoItem[] = [
       en: "Panchamahayagam - Blessings Address by Tantri Dr. Ramachandra Adiga",
     },
     youtubeId: "dQw4w9WgXcQ", // Standard embed placeholder for channel @krishnayanamyagamyogamnjanam
-    thumbnail: "https://images.unsplash.com/photo-1609766857041-ed402ea8069a?auto=format&fit=crop&w=800&q=80",
+    thumbnail: "https://images.unsplash.com/photo-1608755728617-aefab37d2edd?auto=format&fit=crop&w=800&q=80",
     duration: "24:18",
   },
   {

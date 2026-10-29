@@ -21,10 +21,19 @@ import {
   Calendar,
   Flame,
   ChevronRight,
+  ChevronLeft,
 } from "lucide-react";
 
 export default function HomePage() {
   const { locale, getLocalized, t } = useLanguage();
+  const scrollContainerRef = React.useRef<HTMLDivElement>(null);
+
+  const scrollEvents = (direction: "left" | "right") => {
+    if (scrollContainerRef.current) {
+      const scrollAmount = direction === "left" ? -360 : 360;
+      scrollContainerRef.current.scrollBy({ left: scrollAmount, behavior: "smooth" });
+    }
+  };
 
   const featuredPrograms = programsData.slice(0, 6);
   const upcomingEvents = eventsData.slice(0, 4);
@@ -66,7 +75,7 @@ export default function HomePage() {
           </h1>
 
           {/* Subtitle */}
-          <p className="font-body text-base sm:text-lg md:text-xl text-[#525252] dark:text-[#B3B0A6] max-w-2xl mb-10 leading-relaxed font-normal">
+          <p className="font-body text-base sm:text-lg md:text-xl text-[#333333] dark:text-[#DDD9CE] max-w-2xl mb-10 leading-relaxed font-normal">
             {t.hero.subtitle}
           </p>
 
@@ -156,21 +165,47 @@ export default function HomePage() {
               </h2>
             </div>
 
-            <Link
-              href="/events"
-              className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#1F4D2B] dark:text-[#F4B400] hover:underline"
-            >
-              <span>{t.common.viewAll}</span>
-              <ChevronRight className="w-4 h-4" />
-            </Link>
+            <div className="flex items-center gap-3">
+              {/* Desktop Scroll Arrows */}
+              <div className="hidden sm:flex items-center gap-1.5">
+                <button
+                  type="button"
+                  onClick={() => scrollEvents("left")}
+                  className="w-9 h-9 rounded-full flex items-center justify-center border border-[#1A1A1A]/10 dark:border-white/10 bg-[#FFFDF8] dark:bg-[#161714] text-[#1A1A1A] dark:text-[#FAF7F0] hover:bg-[#3E7D32] hover:text-white dark:hover:bg-[#F4B400] dark:hover:text-black transition-colors shadow-xs"
+                  aria-label="Scroll left"
+                >
+                  <ChevronLeft className="w-4 h-4" />
+                </button>
+                <button
+                  type="button"
+                  onClick={() => scrollEvents("right")}
+                  className="w-9 h-9 rounded-full flex items-center justify-center border border-[#1A1A1A]/10 dark:border-white/10 bg-[#FFFDF8] dark:bg-[#161714] text-[#1A1A1A] dark:text-[#FAF7F0] hover:bg-[#3E7D32] hover:text-white dark:hover:bg-[#F4B400] dark:hover:text-black transition-colors shadow-xs"
+                  aria-label="Scroll right"
+                >
+                  <ChevronRight className="w-4 h-4" />
+                </button>
+              </div>
+
+              <Link
+                href="/events"
+                className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#1F4D2B] dark:text-[#F4B400] hover:underline"
+              >
+                <span>{t.common.viewAll}</span>
+                <ChevronRight className="w-4 h-4" />
+              </Link>
+            </div>
           </div>
 
-          {/* Horizontal scroll container with scrollbar */}
-          <div className="flex gap-6 overflow-x-auto pb-6 pt-2 snap-x snap-mandatory scrollbar-thin">
+          {/* Horizontal scroll container with scrollbar completely removed */}
+          <div
+            ref={scrollContainerRef}
+            className="flex gap-5 sm:gap-6 overflow-x-auto pb-4 pt-2 snap-x snap-mandatory no-scrollbar scroll-smooth"
+            style={{ WebkitOverflowScrolling: "touch" }}
+          >
             {upcomingEvents.map((evt) => (
               <div
                 key={evt.id}
-                className="w-[290px] sm:w-[350px] shrink-0 snap-start"
+                className="w-[84vw] max-w-[340px] sm:w-[360px] shrink-0 snap-start"
               >
                 <EventCard event={evt} viewMode="card" />
               </div>
@@ -201,7 +236,7 @@ export default function HomePage() {
               <div className="text-sm font-semibold text-[#1A1A1A] dark:text-[#F6F4EE] mb-2">
                 {getLocalized(stat.label)}
               </div>
-              <div className="text-xs text-[#737373] dark:text-[#B3B0A6] leading-relaxed">
+              <div className="text-xs sm:text-sm text-[#444] dark:text-[#DDD9CE] leading-relaxed">
                 {getLocalized(stat.desc)}
               </div>
             </div>

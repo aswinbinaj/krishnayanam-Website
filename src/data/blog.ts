@@ -38,7 +38,7 @@ Under the divine guidance of Dr. Ramachandra Adiga, Tantri and Melshanthi of Kol
 
 Join us in person or through continuous consecrated prayers.`,
     },
-    featuredImage: "https://images.unsplash.com/photo-1609766857041-ed402ea8069a?auto=format&fit=crop&w=1200&q=80",
+    featuredImage: "https://images.unsplash.com/photo-1608755728617-aefab37d2edd?auto=format&fit=crop&w=1200&q=80",
     author: {
       ml: "ആചാര്യ വിവേകാനന്ദൻ",
       en: "Acharya Vivekanandan",

@@ -31,11 +31,11 @@ export const programsData: Program[] = [
       ml: "കൃഷ്ണായനത്തിന്റെ ആഭിമുഖ്യത്തിൽ വിശ്വക്ഷേമത്തിനും പ്രകൃതി സമൃദ്ധിക്കും ജനങ്ങളുടെ സമഗ്ര ഐശ്വര്യത്തിനുമായി നടത്തുന്ന ചരിത്രപരമായ വേദ തന്ത്ര യജ്ഞമാണ് പഞ്ചമഹായജ്ഞം. നവഗ്രഹ യജ്ഞം, പുരുഷസൂക്ത യജ്ഞം, രുദ്ര യജ്ഞം, ധാരണാ സരസ്വതീ യജ്ഞം, കുബേര യജ്ഞം എന്നീ അഞ്ച് ദിവ്യ യജ്ഞങ്ങളാണ് ഒരേ യാഗശാലയിൽ സമ്പൂർണ്ണ ശാസ്ത്രവിധികളോടെ ആചരിക്കുന്നത്.",
       en: "Panchamahayagam is a historic spiritual milestone conducted under the auspices of Krishnayanam Trust for universal peace and prosperity. It unites five venerable Vedic sacrifices: Navagraha Yagam, Purusha Sooktha Yagam, Rudra Yagam, Dharana Saraswathi Yagam, and Kubera Yagam in a specially consecrated Yagashala.",
     },
-    featuredImage: "https://images.unsplash.com/photo-1609766857041-ed402ea8069a?auto=format&fit=crop&w=1200&q=80",
+    featuredImage: "https://images.unsplash.com/photo-1608755728617-aefab37d2edd?auto=format&fit=crop&w=1200&q=80",
     galleryImages: [
-      "https://images.unsplash.com/photo-1609766857041-ed402ea8069a?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1545239351-ef35f43d514b?auto=format&fit=crop&w=800&q=80",
       "https://images.unsplash.com/photo-1608755728617-aefab37d2edd?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1545239351-ef35f43d514b?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1514222134-b57cbb8ce073?auto=format&fit=crop&w=800&q=80",
     ],
     schedule: {
       ml: "19 – 23 നവംബർ 2026 (രാവിലെ 05:00 മുതൽ രാത്രി 09:30 വരെ)",

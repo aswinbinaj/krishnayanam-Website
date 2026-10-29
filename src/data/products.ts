@@ -30,7 +30,7 @@ export const productsData: Product[] = [
     images: [
       "https://images.unsplash.com/photo-1608755728617-aefab37d2edd?auto=format&fit=crop&w=800&q=80",
       "https://images.unsplash.com/photo-1545239351-ef35f43d514b?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1609766857041-ed402ea8069a?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1608755728617-aefab37d2edd?auto=format&fit=crop&w=800&q=80",
     ],
     shortDescription: {
       ml: "നാടൻ പശുവിന്റെ ചാണകത്തിൽ നിന്ന് ശാസ്ത്രീയമായി ചുട്ടെടുത്ത പവിത്ര ഭസ്മം. യജ്ഞ കുണ്ഡത്തിൽ ഹോമിച്ച ഔഷധക്കൂട്ടുകൾ ചേർന്നത്.",
@@ -76,7 +76,7 @@ export const productsData: Product[] = [
     images: [
       "https://images.unsplash.com/photo-1545239351-ef35f43d514b?auto=format&fit=crop&w=800&q=80",
       "https://images.unsplash.com/photo-1608755728617-aefab37d2edd?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1609766857041-ed402ea8069a?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1608755728617-aefab37d2edd?auto=format&fit=crop&w=800&q=80",
     ],
     shortDescription: {
       ml: "മാറയൂർ കാടുകളിൽ നിന്നുള്ള ശുദ്ധ ചന്ദനത്തടിയിൽ നിർമ്മിച്ച പ്രകൃതിദത്ത തിരികളും ചന്ദനമുട്ടിയും.",
@@ -161,7 +161,7 @@ export const productsData: Product[] = [
       en: "Pooja Essentials",
     },
     images: [
-      "https://images.unsplash.com/photo-1609766857041-ed402ea8069a?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1608755728617-aefab37d2edd?auto=format&fit=crop&w=800&q=80",
       "https://images.unsplash.com/photo-1545239351-ef35f43d514b?auto=format&fit=crop&w=800&q=80",
       "https://images.unsplash.com/photo-1608755728617-aefab37d2edd?auto=format&fit=crop&w=800&q=80",
     ],
@@ -292,7 +292,7 @@ export const productsData: Product[] = [
       en: "Spiritual Gifts",
     },
     images: [
-      "https://images.unsplash.com/photo-1609766857041-ed402ea8069a?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1608755728617-aefab37d2edd?auto=format&fit=crop&w=800&q=80",
       "https://images.unsplash.com/photo-1608755728617-aefab37d2edd?auto=format&fit=crop&w=800&q=80",
       "https://images.unsplash.com/photo-1545239351-ef35f43d514b?auto=format&fit=crop&w=800&q=80",
     ],
@@ -375,7 +375,7 @@ export const productsData: Product[] = [
     },
     images: [
       "https://images.unsplash.com/photo-1608755728617-aefab37d2edd?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1609766857041-ed402ea8069a?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1608755728617-aefab37d2edd?auto=format&fit=crop&w=800&q=80",
       "https://images.unsplash.com/photo-1545239351-ef35f43d514b?auto=format&fit=crop&w=800&q=80",
     ],
     shortDescription: {
@@ -456,7 +456,7 @@ export const productsData: Product[] = [
       en: "Spiritual Gifts",
     },
     images: [
-      "https://images.unsplash.com/photo-1609766857041-ed402ea8069a?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1608755728617-aefab37d2edd?auto=format&fit=crop&w=800&q=80",
       "https://images.unsplash.com/photo-1545239351-ef35f43d514b?auto=format&fit=crop&w=800&q=80",
       "https://images.unsplash.com/photo-1608755728617-aefab37d2edd?auto=format&fit=crop&w=800&q=80",
     ],

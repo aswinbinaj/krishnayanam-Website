@@ -112,6 +112,30 @@ body {
   background: var(--leaf-green);
 }
 
+/* Hide Scrollbars completely where requested (no-scrollbar) */
+.no-scrollbar::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none !important; /* IE and Edge */
+  scrollbar-width: none !important; /* Firefox */
+}
+
+/* Remove Next.js dev indicator badge completely */
+nextjs-portal,
+[data-nextjs-dev-indicator],
+[data-nextjs-toast],
+div[data-nextjs-toast-errors],
+div:has(> a[href*="nextjs.org"]) {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
 /* Subtle Slow Rotating Mandala Watermark Animation */
 @keyframes spin-slow {
   from {

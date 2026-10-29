@@ -81,7 +81,7 @@ export const Countdown: React.FC<CountdownProps> = ({
         <h3 className="font-heading text-2xl sm:text-3xl md:text-4xl font-bold text-[#1A1A1A] dark:text-[#F6F4EE] mb-2">
           {t.countdown.heading}
         </h3>
-        <p className="text-sm sm:text-base text-[#525252] dark:text-[#B3B0A6] mb-8">
+        <p className="text-sm sm:text-base text-[#333333] dark:text-[#DDD9CE] mb-8 font-normal leading-relaxed">
           {t.countdown.venue}
         </p>
 
@@ -90,12 +90,12 @@ export const Countdown: React.FC<CountdownProps> = ({
           {items.map((item, index) => (
             <div
               key={index}
-              className="flex flex-col items-center justify-center p-3 sm:p-5 rounded-xl bg-white/80 dark:bg-black/40 border border-[#1A1A1A]/5 dark:border-white/10 shadow-sm"
+              className="flex flex-col items-center justify-center p-3 sm:p-5 rounded-2xl bg-white/90 dark:bg-black/50 border border-amber-500/20 shadow-sm"
             >
-              <span className="font-heading text-2xl sm:text-4xl md:text-5xl font-bold text-[#1F4D2B] dark:text-[#F4B400]">
+              <span className="font-heading text-2xl sm:text-4xl md:text-5xl font-bold text-[#1F4D2B] dark:text-[#F4B400] leading-none">
                 {mounted ? String(item.value).padStart(2, "0") : "--"}
               </span>
-              <span className="text-[10px] sm:text-xs font-medium text-[#737373] dark:text-[#B3B0A6] uppercase tracking-wider mt-1">
+              <span className="text-[10px] sm:text-xs font-semibold text-[#444] dark:text-[#DDD9CE] uppercase tracking-wider mt-1.5">
                 {item.label}
               </span>
             </div>
