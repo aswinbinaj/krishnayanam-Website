@@ -1,26 +1,180 @@
 @import "tailwindcss";
 
+/* =========================================================================
+   KRISHNAYANAM BRAND TOKENS & COLOURS (Easily replaceable)
+   ========================================================================= */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Brand palette */
+  --saffron-yellow: #F4B400;
+  --deep-yellow: #D99A00;
+  --leaf-green: #3E7D32;
+  --forest-green: #1F4D2B;
+  --cream: #FBF7EC;
+  --cream-card: #F4EEDA;
+  --cream-alt: #EFE6CD;
+  --cream-pure: #FFFDF8;
+  --ink: #1A1A1A;
+  --ink-muted: #525252;
+  --ink-light: #737373;
+  --border-subtle: rgba(26, 26, 26, 0.08);
+  --gold-glow: rgba(244, 180, 0, 0.2);
+
+  /* Light Theme mappings */
+  --background: var(--cream);
+  --foreground: var(--ink);
+  --card-background: var(--cream-pure);
+  --card-subtle: var(--cream-card);
+  --header-glass: rgba(251, 247, 236, 0.85);
+  --header-solid: #FBF7EC;
+  --surface-border: rgba(26, 26, 26, 0.08);
+  --tag-bg: rgba(62, 125, 50, 0.1);
+  --tag-text: var(--forest-green);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.dark,
+[data-theme="dark"] {
+  --background: #111210;
+  --foreground: #F6F4EE;
+  --card-background: #181916;
+  --card-subtle: #22231F;
+  --ink: #F6F4EE;
+  --ink-muted: #B3B0A6;
+  --ink-light: #7E7C74;
+  --header-glass: rgba(17, 18, 16, 0.88);
+  --header-solid: #111210;
+  --surface-border: rgba(255, 255, 255, 0.08);
+  --tag-bg: rgba(244, 180, 0, 0.15);
+  --tag-text: #FDE047;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+@theme {
+  --color-saffron: var(--saffron-yellow);
+  --color-saffron-deep: var(--deep-yellow);
+  --color-leaf: var(--leaf-green);
+  --color-forest: var(--forest-green);
+  --color-cream: var(--cream);
+  --color-cream-card: var(--card-subtle);
+  --color-cream-pure: var(--card-background);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-ink-light: var(--ink-light);
+  --color-border-subtle: var(--surface-border);
+
+  --font-serif-en: var(--font-cormorant), Georgia, serif;
+  --font-sans-en: var(--font-inter), system-ui, -apple-system, sans-serif;
+  --font-serif-ml: var(--font-noto-malayalam), 'Noto Serif Malayalam', serif;
+  --font-sans-ml: var(--font-anek-malayalam), 'Anek Malayalam', 'Manjari', sans-serif;
+}
+
+/* Base Body Styles */
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-anek-malayalam), var(--font-inter), system-ui, sans-serif;
+  min-height: 100vh;
+  line-height: 1.7;
+  overflow-x: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Fluid Editorial Typography */
+.font-heading {
+  font-family: var(--font-noto-malayalam), var(--font-cormorant), serif;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+}
+
+.font-body {
+  font-family: var(--font-anek-malayalam), var(--font-inter), sans-serif;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(62, 125, 50, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--leaf-green);
+}
+
+/* Subtle Slow Rotating Mandala Watermark Animation */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 120s linear infinite;
+}
+
+.animate-spin-reverse-slow {
+  animation: spin-slow 160s linear infinite reverse;
+}
+
+/* Glassmorphism & Sacred Glow */
+.glass-panel {
+  background: rgba(255, 253, 248, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--surface-border);
+}
+
+.dark .glass-panel {
+  background: rgba(24, 25, 22, 0.75);
+}
+
+.sacred-glow {
+  box-shadow: 0 0 50px -10px var(--gold-glow);
+}
+
+/* Smooth Focus States for WCAG AA Accessibility */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--leaf-green);
+  outline-offset: 3px;
+}
+
+/* Fluid Hero Typography with clamp */
+.hero-title {
+  font-size: clamp(2.25rem, 5vw + 1rem, 4.75rem);
+  line-height: 1.15;
+}
+
+.section-title {
+  font-size: clamp(1.75rem, 3vw + 0.75rem, 3rem);
+  line-height: 1.2;
+}
+
+/* Respect Prefers Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
