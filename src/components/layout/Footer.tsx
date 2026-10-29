@@ -41,9 +41,16 @@ export const Footer: React.FC = () => {
 
   return (
     <footer className="relative bg-[#F4EEDA]/80 dark:bg-[#0D0E0C] text-[#1A1A1A] dark:text-[#F6F4EE] border-t border-[#1A1A1A]/8 dark:border-white/10 pt-16 pb-12 overflow-hidden">
-      {/* Subtle bottom mandala watermark */}
-      <div className="absolute -bottom-24 -left-24 w-80 h-80 opacity-[0.04] dark:opacity-[0.06] pointer-events-none select-none">
-        <Image src="/assets/logo.svg" alt="watermark" fill className="object-contain" />
+      {/* Sacred Rotating Mandala Watermark in Footer matching Hero */}
+      <div className="absolute -bottom-24 -left-24 sm:-bottom-32 sm:-left-32 w-80 h-80 sm:w-96 sm:h-96 opacity-[0.06] dark:opacity-[0.08] pointer-events-none select-none">
+        <div className="relative w-full h-full animate-spin-slow">
+          <Image
+            src="/assets/logo.svg"
+            alt="Sacred Rotating Mandala Watermark"
+            fill
+            className="object-contain"
+          />
+        </div>
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -64,7 +71,7 @@ export const Footer: React.FC = () => {
               </div>
             </Link>
 
-            <p className="text-sm text-[#525252] dark:text-[#B3B0A6] leading-relaxed max-w-sm">
+            <p className="text-sm text-[#333333] dark:text-[#DDD9CE] leading-relaxed max-w-sm">
               {t.footer.aboutText}
             </p>
 
@@ -89,7 +96,7 @@ export const Footer: React.FC = () => {
                   <Send className="w-4 h-4" />
                 </button>
               </form>
-              <p className="text-[11px] text-[#737373] dark:text-[#8E8A80] mt-1.5">
+              <p className="text-[11px] text-[#555] dark:text-[#AAA] mt-1.5">
                 {t.newsletter.privacyNote}
               </p>
             </div>
@@ -105,7 +112,7 @@ export const Footer: React.FC = () => {
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-[#525252] dark:text-[#B3B0A6] hover:text-[#3E7D32] dark:hover:text-[#F4B400] transition-colors flex items-center gap-1.5 group"
+                    className="text-[#333333] dark:text-[#DDD9CE] hover:text-[#3E7D32] dark:hover:text-[#F4B400] transition-colors flex items-center gap-1.5 group"
                   >
                     <ArrowRight className="w-3 h-3 text-[#F4B400] opacity-0 group-hover:opacity-100 -translate-x-2 group-hover:translate-x-0 transition-all" />
                     <span>{getLocalized(link.label)}</span>
@@ -125,7 +132,7 @@ export const Footer: React.FC = () => {
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-[#525252] dark:text-[#B3B0A6] hover:text-[#3E7D32] dark:hover:text-[#F4B400] transition-colors flex items-center gap-1.5 group"
+                    className="text-[#333333] dark:text-[#DDD9CE] hover:text-[#3E7D32] dark:hover:text-[#F4B400] transition-colors flex items-center gap-1.5 group"
                   >
                     <ArrowRight className="w-3 h-3 text-[#F4B400] opacity-0 group-hover:opacity-100 -translate-x-2 group-hover:translate-x-0 transition-all" />
                     <span>{getLocalized(link.label)}</span>
@@ -140,7 +147,7 @@ export const Footer: React.FC = () => {
             <h4 className="font-heading text-base font-bold text-[#1A1A1A] dark:text-[#F6F4EE]">
               {t.footer.contactInfo}
             </h4>
-            <div className="space-y-2.5 text-xs sm:text-sm text-[#525252] dark:text-[#B3B0A6]">
+            <div className="space-y-2.5 text-xs sm:text-sm text-[#333333] dark:text-[#DDD9CE]">
               <div className="flex items-start gap-2">
                 <MapPin className="w-4 h-4 text-[#3E7D32] shrink-0 mt-0.5" />
                 <span>{getLocalized(siteConfig.officeLocation.address)}</span>
