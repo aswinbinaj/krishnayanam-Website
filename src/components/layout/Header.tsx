@@ -65,7 +65,7 @@ export const Header: React.FC = () => {
       <header
         className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${
           isScrolled
-            ? "bg-[#FBF7EC]/95 dark:bg-[#111210]/95 backdrop-blur-md shadow-sm border-b border-[#1A1A1A]/8 dark:border-white/10 py-3"
+            ? "bg-[#FBF7EC]/95 dark:bg-[#111210]/95 backdrop-blur-md shadow-[0_4px_20px_-4px_rgba(0,0,0,0.06)] dark:shadow-[0_4px_24px_-4px_rgba(0,0,0,0.4)] py-3"
             : "bg-transparent py-4 sm:py-5"
         }`}
       >
