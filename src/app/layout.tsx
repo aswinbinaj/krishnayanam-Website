@@ -67,9 +67,11 @@ export default function RootLayout({
     <html
       lang="ml"
       suppressHydrationWarning
-      className={`${cormorant.variable} ${inter.variable} ${notoSerifMalayalam.variable} ${anekMalayalam.variable}`}
+      className={`dark ${cormorant.variable} ${inter.variable} ${notoSerifMalayalam.variable} ${anekMalayalam.variable}`}
+      data-theme="dark"
+      style={{ colorScheme: "dark" }}
     >
-      <body className="font-body min-h-screen bg-[#FBF7EC] dark:bg-[#111210] text-[#1A1A1A] dark:text-[#F6F4EE] antialiased selection:bg-[#F4B400]/25 selection:text-[#1F4D2B]">
+      <body className="font-body min-h-screen bg-[#111210] text-[#F6F4EE] antialiased selection:bg-[#F4B400]/25 selection:text-[#F4B400]">
         <AppProviders>{children}</AppProviders>
       </body>
     </html>

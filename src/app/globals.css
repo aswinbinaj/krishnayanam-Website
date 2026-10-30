@@ -4,35 +4,38 @@
    KRISHNAYANAM BRAND TOKENS & COLOURS (Easily replaceable)
    ========================================================================= */
 :root {
+  color-scheme: dark;
+
   /* Brand palette */
   --saffron-yellow: #F4B400;
   --deep-yellow: #D99A00;
   --leaf-green: #3E7D32;
-  --forest-green: #1F4D2B;
-  --cream: #FBF7EC;
-  --cream-card: #F4EEDA;
-  --cream-alt: #EFE6CD;
-  --cream-pure: #FFFDF8;
-  --ink: #1A1A1A;
-  --ink-muted: #525252;
-  --ink-light: #737373;
-  --border-subtle: rgba(26, 26, 26, 0.08);
+  --forest-green: #276239;
+  --cream: #111210;
+  --cream-card: #181916;
+  --cream-alt: #22231F;
+  --cream-pure: #141512;
+  --ink: #F6F4EE;
+  --ink-muted: #B3B0A6;
+  --ink-light: #7E7C74;
+  --border-subtle: rgba(255, 255, 255, 0.08);
   --gold-glow: rgba(244, 180, 0, 0.2);
 
-  /* Light Theme mappings */
-  --background: var(--cream);
-  --foreground: var(--ink);
-  --card-background: var(--cream-pure);
-  --card-subtle: var(--cream-card);
-  --header-glass: rgba(251, 247, 236, 0.85);
-  --header-solid: #FBF7EC;
-  --surface-border: rgba(26, 26, 26, 0.08);
-  --tag-bg: rgba(62, 125, 50, 0.1);
-  --tag-text: var(--forest-green);
+  /* Exclusively Dark Theme mappings */
+  --background: #111210;
+  --foreground: #F6F4EE;
+  --card-background: #181916;
+  --card-subtle: #22231F;
+  --header-glass: rgba(17, 18, 16, 0.88);
+  --header-solid: #111210;
+  --surface-border: rgba(255, 255, 255, 0.08);
+  --tag-bg: rgba(244, 180, 0, 0.15);
+  --tag-text: #FDE047;
 }
 
 .dark,
 [data-theme="dark"] {
+  color-scheme: dark;
   --background: #111210;
   --foreground: #F6F4EE;
   --card-background: #181916;
@@ -182,12 +185,13 @@ select:focus-visible {
 
 /* Fluid Hero Typography with clamp */
 .hero-title {
-  font-size: clamp(2.25rem, 5vw + 1rem, 4.75rem);
-  line-height: 1.15;
+  font-size: clamp(1.75rem, 4vw + 0.6rem, 4.5rem);
+  line-height: 1.22;
+  letter-spacing: -0.01em;
 }
 
 .section-title {
-  font-size: clamp(1.75rem, 3vw + 0.75rem, 3rem);
+  font-size: clamp(1.5rem, 3vw + 0.5rem, 3rem);
   line-height: 1.2;
 }
 

@@ -45,10 +45,10 @@ export default function HomePage() {
       {/* =========================================================================
           1. FULL-SCREEN HERO SECTION WITH SLOW MANDALA ROTATION
           ========================================================================= */}
-      <section className="relative min-h-[92vh] sm:min-h-screen flex items-center justify-center overflow-hidden pt-24 pb-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-[#FFFDF8] via-[#F4EEDA]/40 to-[#FBF7EC] dark:from-[#111210] dark:via-[#161713] dark:to-[#111210]">
+      <section className="relative min-h-[calc(100svh-4rem)] sm:min-h-screen flex items-center justify-center overflow-hidden pt-20 sm:pt-28 md:pt-36 pb-12 sm:pb-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-[#FFFDF8] via-[#F4EEDA]/40 to-[#FBF7EC] dark:from-[#111210] dark:via-[#161713] dark:to-[#111210]">
         {/* Soft Sacred Background Watermark with Slow Mandala Rotation */}
-        <div className="absolute inset-0 flex items-center justify-center pointer-events-none select-none overflow-hidden">
-          <div className="relative w-[340px] h-[340px] sm:w-[600px] sm:h-[600px] md:w-[750px] md:h-[750px] opacity-[0.06] dark:opacity-[0.08] animate-spin-slow">
+        <div className="absolute inset-0 flex items-center justify-center pointer-events-none select-none overflow-hidden [mask-image:radial-gradient(circle_at_center,black_45%,transparent_85%)]">
+          <div className="relative w-[300px] h-[300px] sm:w-[560px] sm:h-[560px] md:w-[720px] md:h-[720px] opacity-[0.05] dark:opacity-[0.07] filter contrast-75 dark:contrast-100 animate-spin-slow">
             <Image
               src="/assets/logo.svg"
               alt="Sacred Mandala Watermark"
@@ -60,30 +60,30 @@ export default function HomePage() {
         </div>
 
         {/* Ambient Warm Golden Temple Glow */}
-        <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-72 sm:w-96 h-72 sm:h-96 bg-[#F4B400]/15 dark:bg-[#F4B400]/10 rounded-full blur-3xl pointer-events-none" />
+        <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 sm:w-96 h-64 sm:h-96 bg-[#F4B400]/12 dark:bg-[#F4B400]/10 rounded-full blur-3xl pointer-events-none" />
 
         <div className="relative z-10 max-w-5xl mx-auto text-center flex flex-col items-center">
           {/* Badge */}
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold tracking-wide bg-[#3E7D32]/10 dark:bg-[#F4B400]/15 text-[#1F4D2B] dark:text-[#F4B400] mb-6 shadow-sm border border-[#3E7D32]/15 dark:border-[#F4B400]/20">
-            <Flame className="w-4 h-4 text-[#F4B400] animate-pulse" />
-            <span>{t.hero.badge}</span>
+          <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3.5 py-1.5 sm:px-4 sm:py-1.5 rounded-full text-[11px] sm:text-xs md:text-sm font-semibold tracking-wide bg-[#3E7D32]/10 dark:bg-[#F4B400]/15 text-[#1F4D2B] dark:text-[#F4B400] mb-5 sm:mb-6 shadow-sm border border-[#3E7D32]/15 dark:border-[#F4B400]/20 max-w-full">
+            <Flame className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#F4B400] shrink-0 animate-pulse" />
+            <span className="truncate">{t.hero.badge}</span>
           </div>
 
           {/* Hero Main Heading with Fluid Typography */}
-          <h1 className="font-heading hero-title font-bold text-[#1A1A1A] dark:text-[#F6F4EE] tracking-tight mb-6 max-w-4xl">
+          <h1 className="font-heading hero-title font-bold text-[#1A1A1A] dark:text-[#F6F4EE] tracking-tight mb-4 sm:mb-6 max-w-4xl px-1 sm:px-0">
             {t.hero.title}
           </h1>
 
           {/* Subtitle */}
-          <p className="font-body text-base sm:text-lg md:text-xl text-[#333333] dark:text-[#DDD9CE] max-w-2xl mb-10 leading-relaxed font-normal">
+          <p className="font-body text-sm sm:text-base md:text-lg lg:text-xl text-[#4A4A4A] dark:text-[#CFCAC0] max-w-2xl mb-8 sm:mb-10 leading-relaxed font-normal px-2 sm:px-0">
             {t.hero.subtitle}
           </p>
 
           {/* Action Buttons */}
-          <div className="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto">
+          <div className="flex flex-col sm:flex-row items-center gap-3 sm:gap-4 w-full sm:w-auto max-w-sm sm:max-w-none">
             <Link
               href="/panchamahayagam"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-2xl text-sm sm:text-base font-bold bg-[#3E7D32] hover:bg-[#1F4D2B] text-white shadow-lg hover:shadow-xl transition-all duration-300 group"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3 sm:px-7 sm:py-3.5 rounded-xl sm:rounded-2xl text-sm sm:text-base font-bold bg-[#3E7D32] hover:bg-[#1F4D2B] text-white shadow-[0_8px_20px_-6px_rgba(62,125,50,0.35)] hover:shadow-xl active:scale-[0.98] transition-all duration-200 group"
             >
               <span>{t.hero.primaryCta}</span>
               <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
@@ -91,7 +91,7 @@ export default function HomePage() {
 
             <Link
               href="/donate"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-2xl text-sm sm:text-base font-bold bg-[#F4B400] hover:bg-[#D99A00] text-[#1A1A1A] shadow-md hover:shadow-lg transition-all duration-300"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 sm:px-7 sm:py-3.5 rounded-xl sm:rounded-2xl text-sm sm:text-base font-bold bg-[#F4B400] hover:bg-[#D99A00] text-[#1A1A1A] shadow-[0_8px_20px_-6px_rgba(244,180,0,0.3)] hover:shadow-lg active:scale-[0.98] transition-all duration-200"
             >
               <Heart className="w-4 h-4 fill-current text-[#1A1A1A]" />
               <span>{t.hero.secondaryCta}</span>
@@ -99,18 +99,26 @@ export default function HomePage() {
           </div>
 
           {/* Quick trust metrics */}
-          <div className="mt-14 pt-8 border-t border-[#1A1A1A]/8 dark:border-white/10 flex flex-wrap items-center justify-center gap-6 sm:gap-12 text-xs sm:text-sm text-[#737373] dark:text-[#B3B0A6]">
-            <div className="flex items-center gap-2">
-              <span className="w-2 h-2 rounded-full bg-[#3E7D32]" />
-              <span>{locale === "ml" ? "സ്ഥാപനം: 2012" : "Est. 2012"}</span>
-            </div>
-            <div className="flex items-center gap-2">
-              <span className="w-2 h-2 rounded-full bg-[#F4B400]" />
-              <span>{locale === "ml" ? "രജിസ്ട്രേഷൻ: 2015 ഡിസംബർ 25" : "Reg. 25 Dec 2015"}</span>
-            </div>
-            <div className="flex items-center gap-2">
-              <span className="w-2 h-2 rounded-full bg-[#1F4D2B]" />
-              <span>{locale === "ml" ? "നീണ്ടകര, കൊല്ലം" : "Neendakara, Kollam"}</span>
+          <div className="mt-8 sm:mt-12 pt-6 sm:pt-8 border-t border-[#1A1A1A]/8 dark:border-white/10 w-full max-w-2xl">
+            <div className="grid grid-cols-3 gap-2 sm:gap-4 text-center items-center">
+              <div className="flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2">
+                <span className="w-1.5 h-1.5 rounded-full bg-[#3E7D32] shrink-0" />
+                <span className="text-[11px] sm:text-xs text-[#737373] dark:text-[#B3B0A6] font-medium leading-tight">
+                  {locale === "ml" ? "സ്ഥാപനം: 2012" : "Est. 2012"}
+                </span>
+              </div>
+              <div className="flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 border-x border-[#1A1A1A]/8 dark:border-white/10 px-1 sm:px-2">
+                <span className="w-1.5 h-1.5 rounded-full bg-[#F4B400] shrink-0" />
+                <span className="text-[11px] sm:text-xs text-[#737373] dark:text-[#B3B0A6] font-medium leading-tight">
+                  {locale === "ml" ? "രജി.: 2015 ഡിസം. 25" : "Reg. Dec 25, 2015"}
+                </span>
+              </div>
+              <div className="flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2">
+                <span className="w-1.5 h-1.5 rounded-full bg-[#1F4D2B] dark:bg-[#F4B400] shrink-0" />
+                <span className="text-[11px] sm:text-xs text-[#737373] dark:text-[#B3B0A6] font-medium leading-tight">
+                  {locale === "ml" ? "നീണ്ടകര, കൊല്ലം" : "Neendakara, Kollam"}
+                </span>
+              </div>
             </div>
           </div>
         </div>
