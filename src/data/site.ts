@@ -3,6 +3,10 @@ export const siteConfig = {
     ml: "കൃഷ്ണായനം",
     en: "Krishnayanam",
   },
+  fullName: {
+    ml: "കൃഷ്ണായനം സ്പിരിച്വൽ ആന്റ് ചാരിറ്റി ഓർഗനൈസേഷൻ",
+    en: "Krishnayanam Spiritual and Charity Organisation",
+  },
   tagline: {
     ml: "ആത്മീയതയും സേവനവും സമന്വയിക്കുന്ന പുണ്യതീരം",
     en: "Spiritual Upliftment and Selfless Compassion",
@@ -11,19 +15,19 @@ export const siteConfig = {
   registeredDate: "2015-12-25",
   registrationNumber: "KLM/TC/576/2015",
   trustType: {
-    ml: "രജിസ്റ്റർ ചെയ്ത ആത്മീയ ചാരിറ്റബിൾ ട്രസ്റ്റ്",
-    en: "Registered Spiritual & Charitable Trust",
+    ml: "രജിസ്റ്റർ ചെയ്ത ആത്മീയ ചാരിറ്റബിൾ ഓർഗനൈസേഷൻ",
+    en: "Registered Spiritual & Charity Organisation",
   },
   officeLocation: {
     name: {
-      ml: "കൃഷ്ണായനം ആത്മീയ ചാരിറ്റബിൾ ഓർഗനൈസേഷൻ",
-      en: "Krishnayanam Spiritual & Charity Organisation",
+      ml: "കൃഷ്ണായനം സ്പിരിച്വൽ ആന്റ് ചാരിറ്റി ഓർഗനൈസേഷൻ",
+      en: "Krishnayanam Spiritual and Charity Organisation",
     },
     address: {
-      ml: "മണ്ണൂർക്കാവ് ക്ഷേത്രത്തിനു സമീപം, തോട്ടുമുഖം, പി. ഒ. സൗത്ത് മൈനാഗപ്പള്ളി, കൊല്ലം, കേരളം - 690519",
-      en: "Near Mannoorkavu Temple, Thottamukham, South Mynagappally P.O., Kollam, Kerala - 690519",
+      ml: "മണ്ണൂർക്കാവ് ക്ഷേത്രത്തിനു സമീപം, തോട്ടുമുഖം പി. ഒ., സൗത്ത് മൈനാഗപ്പള്ളി, കൊല്ലം, Pin: 690519",
+      en: "Near Mannoorkavu Temple, Thottamukham P.O., South Mynagappally, Kollam, Pin: 690519",
     },
-    googleMapsUrl: "https://maps.google.com/?q=Mynagappally,+Kollam,+Kerala",
+    googleMapsUrl: "https://maps.google.com/?q=Mannoorkavu+Temple+South+Mynagappally+Kollam",
   },
   contacts: {
     helpline: "95620 39084",
@@ -40,11 +44,11 @@ export const siteConfig = {
     blog: "https://krishnayanam.org/blog",
   },
   bankDetails: {
-    accountName: "KRISHNAYANAM CHARITABLE TRUST",
+    accountName: "KRISHNAYANAM SPIRITUAL AND CHARITY ORGANISATION",
     accountNumber: "38290100012345",
     ifscCode: "SBIN0070054",
     bankName: "State Bank of India (SBI)",
-    branch: "Neendakara Branch, Kollam",
+    branch: "Mynagappally / Sasthamcotta, Kollam",
     upiId: "krishnayanam@sbi",
     qrCodeImage: "/assets/qr-code-placeholder.svg",
     section80GNote: {

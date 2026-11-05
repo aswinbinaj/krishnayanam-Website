@@ -118,10 +118,10 @@ export default function VaarshikamPage() {
             {locale === "ml" ? "വാർഷിക വേദി" : "Venue Location"}
           </span>
           <h3 className="font-heading text-2xl sm:text-3xl font-bold text-[#1A1A1A] dark:text-[#F6F4EE] mb-2">
-            {locale === "ml" ? "മതാതീത ആത്മീയ സംസ്ഥാൻ സാംസ്കാരിക വേദി" : "Mathaatheetha Cultural Auditorium"}
+            {locale === "ml" ? "കൃഷ്ണായനം ആത്മീയ സാംസ്കാരിക വേദി" : "Krishnayanam Cultural Venue"}
           </h3>
           <p className="text-sm text-[#525252] dark:text-[#B3B0A6] mb-6">
-            {locale === "ml" ? "ചീലന്തി മുക്ക്, നീണ്ടകര, കൊല്ലം" : "Cheelanthi Mukku, Neendakara, Kollam, Kerala"}
+            {locale === "ml" ? "മണ്ണൂർക്കാവ് ക്ഷേത്രത്തിനു സമീപം, തോട്ടുമുഖം, സൗത്ത് മൈനാഗപ്പള്ളി, കൊല്ലം" : "Near Mannoorkavu Temple, Thottamukham, South Mynagappally, Kollam, Kerala"}
           </p>
           <div className="flex justify-center gap-4">
             <Link

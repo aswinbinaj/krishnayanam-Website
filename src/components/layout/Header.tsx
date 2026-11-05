@@ -87,28 +87,20 @@ export const Header: React.FC = () => {
       >
         <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between gap-2 sm:gap-4">
-            {/* Brand Logo & Title */}
+            {/* Brand Logo Banner */}
             <Link
               href="/"
-              className="flex items-center gap-2 sm:gap-3 group focus:outline-none min-w-0 shrink"
+              className="flex items-center group focus:outline-none shrink-0"
               aria-label="Krishnayanam Home"
             >
-              <div className="relative w-9 h-9 sm:w-11 sm:h-11 shrink-0 rounded-full p-0.5 border border-[#F4B400]/30 bg-[#F4B400]/10 transition-transform duration-300 group-hover:scale-105">
+              <div className="relative h-10 sm:h-12 w-40 sm:w-48 max-w-[52vw] sm:max-w-none rounded-xl bg-white p-1 shadow-sm border border-white/20 transition-transform duration-300 group-hover:scale-[1.02] flex items-center justify-center overflow-hidden">
                 <Image
-                  src="/assets/logo.png"
-                  alt="Krishnayanam Sacred Lotus Mandala Logo"
+                  src="/assets/header-logo.png"
+                  alt="കൃഷ്ണായനം സ്പിരിച്വൽ ആന്റ് ചാരിറ്റി ഓർഗനൈസേഷൻ"
                   fill
-                  className="object-contain p-0.5"
+                  className="object-contain"
                   priority
                 />
-              </div>
-              <div className="flex flex-col min-w-0">
-                <span className="font-heading text-[15px] sm:text-xl font-bold tracking-tight text-[#F6F4EE] leading-tight truncate group-hover:text-[#F4B400] transition-colors">
-                  {locale === "ml" ? "കൃഷ്ണായനം" : "KRISHNAYANAM"}
-                </span>
-                <span className="text-[9.5px] sm:text-[11px] font-semibold tracking-wide text-[#F4B400] leading-tight truncate">
-                  {locale === "ml" ? "ആത്മീയ ചാരിറ്റബിൾ ട്രസ്റ്റ്" : "Spiritual & Charity Trust, Kollam"}
-                </span>
               </div>
             </Link>
 
@@ -209,23 +201,15 @@ export const Header: React.FC = () => {
                 <Link
                   href="/"
                   onClick={() => setMobileMenuOpen(false)}
-                  className="flex items-center gap-2.5"
+                  className="flex items-center"
                 >
-                  <div className="relative w-9 h-9 shrink-0 rounded-full p-0.5 border border-[#F4B400]/30 bg-[#F4B400]/10">
+                  <div className="relative h-11 w-44 max-w-[65vw] rounded-xl bg-white p-1 shadow-sm border border-white/20 flex items-center justify-center overflow-hidden">
                     <Image
-                      src="/assets/logo.png"
-                      alt="Krishnayanam Logo"
+                      src="/assets/header-logo.png"
+                      alt="കൃഷ്ണായനം സ്പിരിച്വൽ ആന്റ് ചാരിറ്റി ഓർഗനൈസേഷൻ"
                       fill
-                      className="object-contain p-0.5"
+                      className="object-contain"
                     />
-                  </div>
-                  <div className="flex flex-col">
-                    <span className="font-heading text-base font-bold text-[#F6F4EE] leading-tight">
-                      {locale === "ml" ? "കൃഷ്ണായനം" : "KRISHNAYANAM"}
-                    </span>
-                    <span className="text-[10px] text-[#F4B400] font-medium leading-tight">
-                      {locale === "ml" ? "കൊല്ലം, കേരളം" : "Kollam, Kerala"}
-                    </span>
                   </div>
                 </Link>
 
@@ -308,15 +292,22 @@ export const Header: React.FC = () => {
                 <span>{locale === "ml" ? "Switch to English (EN)" : "മലയാളത്തിലേക്ക് മാറ്റുക (ML)"}</span>
               </button>
 
-              <div className="pt-2 flex items-center justify-between text-[11px] text-[#B3B0A6]">
-                <a
-                  href={`tel:${siteConfig.contacts.helpline.replace(/\s+/g, "")}`}
-                  className="flex items-center gap-1.5 hover:text-[#F4B400] transition-colors"
-                >
-                  <Phone className="w-3 h-3 text-[#3E7D32]" />
-                  <span>{siteConfig.contacts.helpline}</span>
-                </a>
-                <span>{siteConfig.officeLocation.name[locale]}</span>
+              <div className="pt-2 flex flex-col gap-1 text-[10.5px] text-[#B3B0A6]">
+                <div className="flex items-center justify-between">
+                  <a
+                    href={`tel:${siteConfig.contacts.helpline.replace(/\s+/g, "")}`}
+                    className="flex items-center gap-1.5 hover:text-[#F4B400] transition-colors"
+                  >
+                    <Phone className="w-3 h-3 text-[#3E7D32]" />
+                    <span>{siteConfig.contacts.helpline}</span>
+                  </a>
+                  <span className="font-semibold text-[#F4B400]">Reg. No. KLM/TC/576/2015</span>
+                </div>
+                <div className="text-[10px] text-[#7E7C74] text-center truncate">
+                  {locale === "ml"
+                    ? "മണ്ണൂർക്കാവ് ക്ഷേത്രത്തിനു സമീപം, തോട്ടുമുഖം പി. ഒ., സൗത്ത് മൈനാഗപ്പള്ളി, കൊല്ലം"
+                    : "Near Mannoorkavu Temple, Thottamukham P.O., South Mynagappally, Kollam"}
+                </div>
               </div>
             </div>
           </div>

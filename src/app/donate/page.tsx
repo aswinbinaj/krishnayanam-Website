@@ -325,7 +325,13 @@ export default function DonatePage() {
                 <h3 className="font-heading text-xl sm:text-2xl font-bold text-[#1A1A1A] dark:text-[#F6F4EE]">
                   {locale === "ml" ? "നേരിട്ടുള്ള ബാങ്ക് വിവരങ്ങൾ" : "Official Trust Account Details"}
                 </h3>
-                <p className="text-xs text-[#525252] dark:text-[#B3B0A6] mt-1">
+                <span className="text-[11px] font-bold text-[#F4B400] block mt-0.5">
+                  {locale === "ml" ? "കൃഷ്ണായനം സ്പിരിച്വൽ ആന്റ് ചാരിറ്റി ഓർഗനൈസേഷൻ" : "Krishnayanam Spiritual and Charity Organisation"}
+                </span>
+                <span className="text-[10px] text-[#7E7C74] block">
+                  Reg. No. KLM/TC/576/2015 • {locale === "ml" ? "തോട്ടുമുഖം പി. ഒ., സൗത്ത് മൈനാഗപ്പള്ളി, കൊല്ലം, Pin: 690519" : "Thottamukham P.O., South Mynagappally, Kollam, Pin: 690519"}
+                </span>
+                <p className="text-xs text-[#525252] dark:text-[#B3B0A6] mt-2">
                   {t.donatePage.bankTransferDesc}
                 </p>
               </div>

@@ -22,7 +22,7 @@ export default function ShippingPolicyPage() {
 
         <h3>1. Processing & Handling Time</h3>
         <p>
-          All in-stock orders are carefully inspected, blessed, and dispatched from our ashram dispatch center in Neendakara, Kollam within 24 to 48 business hours.
+          All in-stock orders are carefully inspected, blessed, and dispatched from our dispatch center in South Mynagappally, Kollam (Pin: 690519) within 24 to 48 business hours.
         </p>
 
         <h3>2. Delivery Estimates</h3>

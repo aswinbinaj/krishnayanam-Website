@@ -81,9 +81,14 @@ export default function ContactPage() {
           {/* Contact Details & Map Column (5 cols) */}
           <div className="lg:col-span-5 space-y-8">
             <div className="p-6 sm:p-8 rounded-3xl bg-[#FFFDF8] dark:bg-[#181916] border border-[#1A1A1A]/8 dark:border-white/10 shadow-lg space-y-6">
-              <h3 className="font-heading text-xl sm:text-2xl font-bold text-[#1A1A1A] dark:text-[#F6F4EE]">
-                {siteConfig.officeLocation.name[locale]}
-              </h3>
+              <div>
+                <h3 className="font-heading text-xl sm:text-2xl font-bold text-[#1A1A1A] dark:text-[#F6F4EE]">
+                  {siteConfig.officeLocation.name[locale]}
+                </h3>
+                <span className="text-xs font-bold text-[#F4B400] block mt-1">
+                  Reg. No. KLM/TC/576/2015
+                </span>
+              </div>
 
               <div className="space-y-4 text-xs sm:text-sm">
                 <div className="flex items-start gap-3">
@@ -222,8 +227,11 @@ export default function ContactPage() {
               <div className="relative aspect-[16/9] w-full rounded-2xl overflow-hidden bg-stone-100 dark:bg-stone-800 border border-[#1A1A1A]/10 flex flex-col items-center justify-center p-4 text-center">
                 <MapPin className="w-6 h-6 text-[#D99A00] mb-1 animate-bounce" />
                 <span className="text-xs font-bold text-[#1A1A1A] dark:text-[#F6F4EE]">
-                  {siteConfig.officeLocation.name[locale]}, {locale === "ml" ? "സൗത്ത് മൈനാഗപ്പള്ളി" : "South Mynagappally"}
+                  {locale === "ml"
+                    ? "മണ്ണൂർക്കാവ് ക്ഷേത്രത്തിനു സമീപം, തോട്ടുമുഖം പി. ഒ., സൗത്ത് മൈനാഗപ്പള്ളി, കൊല്ലം"
+                    : "Near Mannoorkavu Temple, Thottamukham P.O., South Mynagappally, Kollam"}
                 </span>
+                <span className="text-[11px] text-[#B3B0A6]">Pin: 690519 • Reg. No. KLM/TC/576/2015</span>
                 <a
                   href={siteConfig.officeLocation.googleMapsUrl}
                   target="_blank"

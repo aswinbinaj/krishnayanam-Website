@@ -78,8 +78,8 @@ export default function AboutPage() {
         title={locale === "ml" ? "സനാതന ധർമ്മവും നിസ്വാർത്ഥ സേവനവും" : "Eternal Wisdom & Compassionate Service"}
         subtitle={
           locale === "ml"
-            ? "2012-ൽ സ്ഥാപിതമായി, 2015 ഡിസംബർ 25-ന് ഔദ്യോഗികമായി രജിസ്റ്റർ ചെയ്യപ്പെട്ട കൃഷ്ണായനം ട്രസ്റ്റിന്റെ സമർപ്പിത യാത്ര."
-            : "Founded in 2012 and officially registered on 25 December 2015 in Neendakara, Kollam, Kerala."
+            ? "2012-ൽ സ്ഥാപിതമായി, 2015 ഡിസംബർ 25-ന് ഔദ്യോഗികമായി രജിസ്റ്റർ ചെയ്യപ്പെട്ട (Reg. No. KLM/TC/576/2015) കൃഷ്ണായനം സ്പിരിച്വൽ ആന്റ് ചാരിറ്റി ഓർഗനൈസേഷന്റെ സമർപ്പിത യാത്ര."
+            : "Founded in 2012 and officially registered on 25 December 2015 (Reg. No. KLM/TC/576/2015), South Mynagappally, Kollam, Kerala."
         }
         breadcrumbs={[{ label: t.nav.about }]}
       />
@@ -101,8 +101,8 @@ export default function AboutPage() {
 
             <p className="text-base text-[#525252] dark:text-[#B3B0A6] leading-relaxed">
               {locale === "ml"
-                ? "കൊല്ലം ജില്ലയിലെ നീണ്ടകര കേന്ദ്രമായി 2012-ൽ ഒരു ചെറിയ സത്സംഗ കൂട്ടായ്മയായി ആരംഭിച്ചതാണ് കൃഷ്ണായനം. സനാതന ധർമ്മത്തിന്റെ മൂല്യങ്ങൾ കേവലം പ്രസംഗങ്ങളിൽ ഒതുങ്ങാതെ, കർമ്മരംഗത്ത് സാക്ഷാത്കരിക്കുക എന്നതായിരുന്നു ഞങ്ങളുടെ ലക്ഷ്യം. തുടർന്ന് 2015 ഡിസംബർ 25-ന് കൃഷ്ണായനം ആത്മീയ ചാരിറ്റബിൾ ട്രസ്റ്റ് എന്ന പേരിൽ രജിസ്റ്റർ ചെയ്തു."
-                : "Krishnayanam emerged in 2012 as an inspired spiritual fellowship in Neendakara, Kollam. Driven by the deep Vedic ethos that genuine spirituality must manifest as tangible compassion for living beings, the organisation was formalized as a registered trust on 25 December 2015."}
+                ? "2012-ൽ ആത്മീയ കൂട്ടായ്മയായി ആരംഭിച്ച കൃഷ്ണായനം, 2015 ഡിസംബർ 25-ന് കൃഷ്ണായനം സ്പിരിച്വൽ ആന്റ് ചാരിറ്റി ഓർഗനൈസേഷൻ എന്ന പേരിൽ (Reg. No. KLM/TC/576/2015) ഔദ്യോഗികമായി രജിസ്റ്റർ ചെയ്തു. കൊല്ലം ജില്ലയിലെ സൗത്ത് മൈനാഗപ്പള്ളി, തോട്ടുമുഖം മണ്ണൂർക്കാവ് ക്ഷേത്രത്തിനു സമീപമാണ് സംഘടനയുടെ മുഖ്യ കാര്യാലയം പ്രവർത്തിക്കുന്നത്."
+                : "Initiated in 2012, the trust was formally incorporated on 25 December 2015 as Krishnayanam Spiritual and Charity Organisation (Reg. No. KLM/TC/576/2015). Headquartered near Mannoorkavu Temple, Thottamukham P.O., South Mynagappally, Kollam."}
             </p>
 
             <p className="text-base text-[#525252] dark:text-[#B3B0A6] leading-relaxed">
@@ -148,10 +148,13 @@ export default function AboutPage() {
             <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex items-end p-8">
               <div className="text-white">
                 <div className="font-heading text-2xl font-bold mb-1">
-                  {locale === "ml" ? "കൃഷ്ണായനം ചാരിറ്റബിൾ ട്രസ്റ്റ്" : "Krishnayanam Charitable Trust"}
+                  {locale === "ml" ? "കൃഷ്ണായനം സ്പിരിച്വൽ ആന്റ് ചാരിറ്റി ഓർഗനൈസേഷൻ" : "Krishnayanam Spiritual and Charity Organisation"}
                 </div>
                 <div className="text-xs text-stone-200">
-                  {locale === "ml" ? "തോട്ടുമുഖം, സൗത്ത് മൈനാഗപ്പള്ളി, കൊല്ലം" : "Thottamukham, South Mynagappally, Kollam"}
+                  {locale === "ml" ? "മണ്ണൂർക്കാവ് ക്ഷേത്രത്തിനു സമീപം, തോട്ടുമുഖം പി. ഒ., സൗത്ത് മൈനാഗപ്പള്ളി, കൊല്ലം, Pin: 690519" : "Near Mannoorkavu Temple, Thottamukham P.O., South Mynagappally, Kollam, Pin: 690519"}
+                </div>
+                <div className="text-[11px] text-[#F4B400] font-bold mt-1">
+                  Reg. No. KLM/TC/576/2015
                 </div>
               </div>
             </div>

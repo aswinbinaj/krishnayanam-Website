@@ -217,7 +217,7 @@ export default function CheckoutPage() {
                       <input
                         {...register("city")}
                         type="text"
-                        placeholder="e.g. Neendakara"
+                        placeholder="e.g. South Mynagappally, Kollam"
                         className="w-full px-4 py-2.5 text-xs sm:text-sm rounded-xl border border-[#1A1A1A]/15 dark:border-white/15 bg-white dark:bg-black/40 focus:outline-none focus:border-[#3E7D32]"
                       />
                       {errors.city && (

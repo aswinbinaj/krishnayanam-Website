@@ -56,20 +56,22 @@ export const Footer: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 lg:gap-8 pb-12 border-b border-[#1A1A1A]/8 dark:border-white/10">
           {/* Col 1 & 2: Brand Story & Newsletter */}
-          <div className="lg:col-span-2 space-y-6">
-            <Link href="/" className="flex items-center gap-3">
-              <div className="relative w-12 h-12">
-                <Image src="/assets/logo.png" alt="Krishnayanam Logo" fill className="object-contain" />
-              </div>
-              <div>
-                <span className="font-heading text-xl font-bold tracking-tight block">
-                  {locale === "ml" ? "കൃഷ്ണായനം" : "KRISHNAYANAM"}
-                </span>
-                <span className="text-xs text-[#3E7D32] dark:text-[#F4B400] font-medium">
-                  {locale === "ml" ? "സ്ഥാപിതം 2012 • രജിസ്റ്റർ ചെയ്തത് 2015" : "Founded 2012 • Registered 2015"}
-                </span>
+          <div className="lg:col-span-2 space-y-4">
+            <Link href="/" className="inline-block group">
+              <div className="relative h-12 sm:h-14 w-48 sm:w-56 max-w-full rounded-xl bg-white p-1 sm:p-1.5 shadow-sm border border-white/20 flex items-center justify-center transition-transform group-hover:scale-[1.02] overflow-hidden">
+                <Image
+                  src="/assets/header-logo.png"
+                  alt="കൃഷ്ണായനം സ്പിരിച്വൽ ആന്റ് ചാരിറ്റി ഓർഗനൈസേഷൻ"
+                  fill
+                  className="object-contain"
+                />
               </div>
             </Link>
+            <div className="text-xs text-[#F4B400] font-bold">
+              {locale === "ml"
+                ? "കൃഷ്ണായനം സ്പിരിച്വൽ ആന്റ് ചാരിറ്റി ഓർഗനൈസേഷൻ (Reg. No. KLM/TC/576/2015)"
+                : "Krishnayanam Spiritual and Charity Organisation (Reg. No. KLM/TC/576/2015)"}
+            </div>
 
             <p className="text-sm text-[#333333] dark:text-[#DDD9CE] leading-relaxed max-w-sm">
               {t.footer.aboutText}
@@ -226,9 +228,9 @@ export const Footer: React.FC = () => {
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#737373] dark:text-[#8E8A80]">
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
             <span>
-              © 2026 {getLocalized(siteConfig.name)}. {t.footer.allRightsReserved}
+              © 2026 {locale === "ml" ? "കൃഷ്ണായനം സ്പിരിച്വൽ ആന്റ് ചാരിറ്റി ഓർഗനൈസേഷൻ" : "Krishnayanam Spiritual and Charity Organisation"}. {t.footer.allRightsReserved}
             </span>
-            <span>Reg. No: {siteConfig.registrationNumber}</span>
+            <span className="font-semibold text-[#F4B400]">Reg. No. KLM/TC/576/2015</span>
           </div>
 
           <div className="flex items-center gap-4">

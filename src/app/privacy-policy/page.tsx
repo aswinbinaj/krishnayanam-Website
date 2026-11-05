@@ -17,7 +17,7 @@ export default function PrivacyPolicyPage() {
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-20 w-full prose dark:prose-invert text-sm sm:text-base leading-relaxed text-[#525252] dark:text-[#B3B0A6]">
         <p>
-          <strong>Effective Date:</strong> 1 January 2026 | Krishnayanam Charitable Trust, Neendakara, Kollam.
+          <strong>Effective Date:</strong> 1 January 2026 | Krishnayanam Spiritual and Charity Organisation (Reg. No. KLM/TC/576/2015), Near Mannoorkavu Temple, Thottamukham P.O., South Mynagappally, Kollam - 690519.
         </p>
         <p>
           At Krishnayanam, accessible from https://krishnayanam.org, one of our main priorities is the privacy of our visitors, devotees, and donors. This Privacy Policy document outlines the types of information collected and how we use it.

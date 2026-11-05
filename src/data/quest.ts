@@ -39,10 +39,11 @@ export interface ExamTopic {
 export const questData = {
   organisation: {
     name: "Krishnayanam Spiritual and Charity Organisation",
+    fullNameMalayalam: "കൃഷ്ണായനം സ്പിരിച്വൽ ആന്റ് ചാരിറ്റി ഓർഗനൈസേഷൻ",
     regNo: "KLM/TC/576/2015",
     address: {
-      ml: "മണ്ണൂർക്കാവ് ക്ഷേത്രത്തിനു സമീപം, തോട്ടുമുഖം, പി. ഒ. സൗത്ത് മൈനാഗപ്പള്ളി, കൊല്ലം, കേരളം - 690519",
-      en: "Near Mannoorkavu Temple, Thottamukham, South Mynagappally P.O., Kollam, Kerala - 690519",
+      ml: "മണ്ണൂർക്കാവ് ക്ഷേത്രത്തിനു സമീപം, തോട്ടുമുഖം പി. ഒ., സൗത്ത് മൈനാഗപ്പള്ളി, കൊല്ലം, Pin: 690519",
+      en: "Near Mannoorkavu Temple, Thottamukham P.O., South Mynagappally, Kollam, Pin: 690519",
     },
     pin: "690519",
   },
