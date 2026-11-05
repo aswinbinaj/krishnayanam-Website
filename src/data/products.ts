@@ -521,4 +521,195 @@ export const productsData: Product[] = [
       en: "Ready to ship immediately.",
     },
   },
+  {
+    id: "prod-yaga-saraswathi-ghee",
+    slug: "saraswathi-yagam-poojicha-ghee",
+    name: {
+      ml: "സരസ്വതിയാഗത്തിലെ പൂജിച്ച നെയ്യ് (വിദ്യാർത്ഥികൾക്ക്)",
+      en: "Blessed Ghee from Saraswathi Yagam (for Students)",
+    },
+    price: 50,
+    rating: 5.0,
+    reviewsCount: 89,
+    category: "wellness",
+    categoryName: {
+      ml: "പ്രസാദവും ഔഷധങ്ങളും",
+      en: "Prasadam & Wellness",
+    },
+    images: [
+      "https://images.unsplash.com/photo-1608755728617-aefab37d2edd?auto=format&fit=crop&w=800&q=80",
+    ],
+    shortDescription: {
+      ml: "വിദ്യാർത്ഥികളുടെ ബുദ്ധിശക്തിക്കും ഓർമ്മശക്തിക്കും പഠന മികവിനുമായി സരസ്വതീ യജ്ഞത്തിൽ വിശേഷാൽ പൂജിച്ച പവിത്ര നെയ്യ്.",
+      en: "Specially consecrated in the Saraswathi fire oblations for student memory, concentration, and wisdom.",
+    },
+    longDescription: {
+      ml: "പഞ്ചമഹായാഗത്തിലെ ധാരണാ സരസ്വതി യജ്ഞാഗ്നിയിൽ മന്ത്രജപത്തോടെ സമർപ്പിച്ചു പൂജിച്ച ശുദ്ധ നാടൻ പശുവിൻ നെയ്യ്. പഠനത്തിൽ ശ്രദ്ധയും ഓർമ്മശക്തിയും വർദ്ധിപ്പിക്കാൻ നിത്യവും തുളസി ഇലയോടൊപ്പം സേവിക്കാം.",
+      en: "Consecrated pure Desi cow ghee energized during the Saraswathi Yagam with sacred Vedic mantras. Ideal for daily morning consumption for students.",
+    },
+    inStock: true,
+    stockCount: 500,
+    tags: ["saraswathi", "ghee", "students", "panchamahayagam", "prasadam"],
+    details: [
+      { label: { ml: "പൂജിച്ചത്", en: "Consecration" }, value: { ml: "സരസ്വതി യാഗം", en: "Saraswathi Yagam" } },
+      { label: { ml: "ഉള്ളടക്കം", en: "Contents" }, value: { ml: "ശുദ്ധ നാടൻ പശുവിൻ നെയ്യ്", en: "Pure Desi Cow Ghee" } },
+    ],
+    shippingInfo: {
+      ml: "യാഗശാലയിൽ നേരിട്ടോ തപാലിലൂടെയോ ലഭ്യമാണ്.",
+      en: "Available at Yagashala sanctum or dispatched by post.",
+    },
+  },
+  {
+    id: "prod-yaga-rudraksha-mala",
+    slug: "poojicha-rudraksha-mala-panchamahayagam",
+    name: {
+      ml: "പഞ്ചമഹായാഗത്തിൽ പൂജിച്ച രുദ്രാക്ഷമാല",
+      en: "Consecrated Rudraksha Mala (Panchamahayagam)",
+    },
+    price: 400,
+    compareAtPrice: 550,
+    rating: 4.9,
+    reviewsCount: 110,
+    category: "pooja",
+    categoryName: {
+      ml: "പൂജാ സാമഗ്രികൾ",
+      en: "Pooja Essentials",
+    },
+    images: [
+      "https://images.unsplash.com/photo-1608755728617-aefab37d2edd?auto=format&fit=crop&w=800&q=80",
+    ],
+    shortDescription: {
+      ml: "രുദ്രയാഗത്തിലും നവഗ്രഹയാഗത്തിലും വെച്ച് പ്രത്യേകം പൂജിച്ച നാച്ചുറൽ രുദ്രാക്ഷമാല.",
+      en: "Natural sacred Rudraksha beads mala energized through Maha Rudra fire ceremonies.",
+    },
+    longDescription: {
+      ml: "ഭഗവാൻ പരമശിവന്റെ പ്രീതിക്കായി രുദ്രയാഗത്തിലെ 121 ആവർത്തി രുദ്രമന്ത്രങ്ങളാൽ സവിശേഷമായി പൂജിച്ചു സിദ്ധിവരുത്തിയത്.",
+      en: "Sanctified amidst continuous Sri Rudram chantings and ghee oblations during the 5 days of Panchamahayagam.",
+    },
+    inStock: true,
+    stockCount: 120,
+    tags: ["rudraksha", "mala", "panchamahayagam", "shiva"],
+    details: [
+      { label: { ml: "മണികൾ", en: "Beads" }, value: { ml: "108 മണികൾ", en: "108 Sacred Beads" } },
+      { label: { ml: "പൂജിച്ചത്", en: "Consecration" }, value: { ml: "രുദ്രയാഗം", en: "Rudra Yagam" } },
+    ],
+    shippingInfo: {
+      ml: "പ്രത്യേക പവിത്ര വസ്ത്ര സഞ്ചിയോടെ അയയ്ക്കുന്നു.",
+      en: "Dispatched in consecrated fabric pouch.",
+    },
+  },
+  {
+    id: "prod-yaga-karingali-mala",
+    slug: "poojicha-karingali-mala",
+    name: {
+      ml: "പൂജിച്ച കരിങ്ങാലിമാല (രക്ഷാകവചം)",
+      en: "Consecrated Karingali Ebony Mala",
+    },
+    price: 600,
+    compareAtPrice: 750,
+    rating: 5.0,
+    reviewsCount: 76,
+    category: "pooja",
+    categoryName: {
+      ml: "പൂജാ സാമഗ്രികൾ",
+      en: "Pooja Essentials",
+    },
+    images: [
+      "https://images.unsplash.com/photo-1608755728617-aefab37d2edd?auto=format&fit=crop&w=800&q=80",
+    ],
+    shortDescription: {
+      ml: "നെഗറ്റീവ് ഊർജ്ജങ്ങളിൽ നിന്നും ദൃഷ്ടിദോഷങ്ങളിൽ നിന്നും സംരക്ഷണം നൽകുന്ന പൂജിച്ച സ്വാഭാവിക കരിങ്ങാലി മാല.",
+      en: "Pure Ebony wood (Karingali) beads energized against negative energies, evil eye, and astrological doshas.",
+    },
+    longDescription: {
+      ml: "മഹാ രുദ്രയാഗത്തിലും നവഗ്രഹ പൂജയിലും വെച്ച് പ്രത്യേക രക്ഷാമന്ത്രങ്ങളാൽ പൂജിച്ച സ്വാഭാവിക കരിങ്ങാലി തടിയിൽ നിർമ്മിച്ച മാല.",
+      en: "Natural ebony wood beads mala traditionally revered for energy shielding and grounding spiritual focus.",
+    },
+    inStock: true,
+    stockCount: 80,
+    tags: ["karingali", "ebony", "mala", "raksha"],
+    details: [
+      { label: { ml: "മെറ്റീരിയൽ", en: "Material" }, value: { ml: "സ്വാഭാവിക കരിങ്ങാലി തടി", en: "Pure Ebony Wood" } },
+    ],
+    shippingInfo: {
+      ml: "കേരളത്തിൽ ഉടനീളം 3 ദിവസത്തിനകം.",
+      en: "Delivered across Kerala within 3 days.",
+    },
+  },
+  {
+    id: "prod-yaga-shop-kubera-yantram",
+    slug: "shop-business-kubera-yantram",
+    name: {
+      ml: "കടകളിൽ സ്ഥാപിക്കുന്നതിനുള്ള കുബേരയന്ത്രം",
+      en: "Kubera Yantram for Commercial Shops & Business",
+    },
+    price: 550,
+    compareAtPrice: 700,
+    rating: 4.9,
+    reviewsCount: 94,
+    category: "pooja",
+    categoryName: {
+      ml: "പൂജാ സാമഗ്രികൾ",
+      en: "Pooja Essentials",
+    },
+    images: [
+      "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=80",
+    ],
+    shortDescription: {
+      ml: "വ്യാപാര സ്ഥാപനങ്ങളിലും കടകളിലും സ്ഥാപിക്കാവുന്ന പൂജിച്ച താമ്ര കുബേര യന്ത്രം. ധനാഭിവൃദ്ധിക്കും ഉപഭോക്തൃ ആകർഷണത്തിനും.",
+      en: "Consecrated copper Kubera Yantra designed for business counters, retail shops, and commercial offices.",
+    },
+    longDescription: {
+      ml: "കുബേരയാഗത്തിൽ ലക്ഷ്മി-കുബേര മന്ത്രങ്ങളാൽ ആവാഹിച്ചു പൂജിച്ച വിശിഷ്ട യന്ത്രം. വ്യാപാര സ്ഥാപനങ്ങളിൽ വടക്കുഭാഗത്തോ ക്യാഷ് കൗണ്ടറിലോ സ്ഥാപിക്കാം.",
+      en: "Energized during the Kubera Yagam with Lakshmi Kubera moola mantras for commercial prosperity and financial stability.",
+    },
+    inStock: true,
+    stockCount: 150,
+    tags: ["kubera", "yantram", "business", "shop", "prosperity"],
+    details: [
+      { label: { ml: "മെറ്റീരിയൽ", en: "Material" }, value: { ml: "താമ്ര തകിട് (ചെമ്പ്)", en: "Consecrated Copper Plate" } },
+    ],
+    shippingInfo: {
+      ml: "ഫ്രെയിം ചെയ്ത യന്ത്രം സുരക്ഷിതമായി അയയ്ക്കുന്നു.",
+      en: "Safely packaged and dispatched.",
+    },
+  },
+  {
+    id: "prod-yaga-brass-coin",
+    slug: "lakshmi-kubera-brass-coin",
+    name: {
+      ml: "ലക്ഷ്മി കുബേര ബ്രാസ് Coin (പേഴ്സിൽ വെക്കാൻ)",
+      en: "Lakshmi Kubera Brass Coin (Wallet Talisman)",
+    },
+    price: 100,
+    compareAtPrice: 150,
+    rating: 4.8,
+    reviewsCount: 215,
+    category: "pooja",
+    categoryName: {
+      ml: "പൂജാ സാമഗ്രികൾ",
+      en: "Pooja Essentials",
+    },
+    images: [
+      "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=80",
+    ],
+    shortDescription: {
+      ml: "പേഴ്സിലോ പണപ്പെട്ടിയിലോ വെക്കാവുന്ന പൂജിച്ച ലക്ഷ്മി കുബേര പിത്തള കോയിൻ. ഐശ്വര്യത്തിനും ധന സംരക്ഷണത്തിനും.",
+      en: "Consecrated brass coin embossed with Lakshmi and Kubera emblems for wallets, safes, and cash boxes.",
+    },
+    longDescription: {
+      ml: "കുബേരയാഗത്തിൽ പൂജിച്ച പവിത്ര ബ്രാസ് നാണയം. എപ്പോഴും പേഴ്സിലോ പോക്കറ്റിലോ കൊണ്ടുനടക്കാവുന്ന പോക്കറ്റ് യന്ത്രം പോലെ പ്രവർത്തിക്കുന്നു.",
+      en: "Sanctified during Kubera Yagam oblations to bring financial stability, positive money energy, and auspiciousness.",
+    },
+    inStock: true,
+    stockCount: 300,
+    tags: ["coin", "brass", "lakshmi", "kubera", "wallet"],
+    details: [
+      { label: { ml: "മെറ്റീരിയൽ", en: "Material" }, value: { ml: "ശുദ്ധ പിത്തള (Brass)", en: "Solid Brass" } },
+    ],
+    shippingInfo: {
+      ml: "24 മണിക്കൂറിനകം അയയ്ക്കുന്നു.",
+      en: "Dispatched within 24 hours.",
+    },
+  },
 ];

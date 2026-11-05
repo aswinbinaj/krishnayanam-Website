@@ -222,7 +222,7 @@ export default function ContactPage() {
               <div className="relative aspect-[16/9] w-full rounded-2xl overflow-hidden bg-stone-100 dark:bg-stone-800 border border-[#1A1A1A]/10 flex flex-col items-center justify-center p-4 text-center">
                 <MapPin className="w-6 h-6 text-[#D99A00] mb-1 animate-bounce" />
                 <span className="text-xs font-bold text-[#1A1A1A] dark:text-[#F6F4EE]">
-                  Mathaatheetha Sansthan, Neendakara
+                  {siteConfig.officeLocation.name[locale]}, {locale === "ml" ? "സൗത്ത് മൈനാഗപ്പള്ളി" : "South Mynagappally"}
                 </span>
                 <a
                   href={siteConfig.officeLocation.googleMapsUrl}

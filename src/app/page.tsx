@@ -22,6 +22,9 @@ import {
   Flame,
   ChevronRight,
   ChevronLeft,
+  Crown,
+  Trophy,
+  Clock,
 } from "lucide-react";
 
 export default function HomePage() {
@@ -116,7 +119,7 @@ export default function HomePage() {
               <div className="flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2">
                 <span className="w-1.5 h-1.5 rounded-full bg-[#1F4D2B] dark:bg-[#F4B400] shrink-0" />
                 <span className="text-[11px] sm:text-xs text-[#737373] dark:text-[#B3B0A6] font-medium leading-tight">
-                  {locale === "ml" ? "നീണ്ടകര, കൊല്ലം" : "Neendakara, Kollam"}
+                  {locale === "ml" ? "സൗത്ത് മൈനാഗപ്പള്ളി, കൊല്ലം" : "South Mynagappally, Kollam"}
                 </span>
               </div>
             </div>
@@ -125,10 +128,123 @@ export default function HomePage() {
       </section>
 
       {/* =========================================================================
-          2. COUNTDOWN TO PANCHAMAHAYAGAM (19 NOV 2026)
+          2. COUNTDOWN TO PANCHAMAHAYAGAM (19 NOV 2026) & INITIATIVE SPOTLIGHTS
           ========================================================================= */}
-      <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto w-full">
+      <section className="py-8 sm:py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto w-full space-y-8">
         <Countdown targetDate="2026-11-19T05:00:00+05:30" />
+
+        {/* Dual Spotlight: Panchamahayagam Offerings & Knowledge Quest 2026 */}
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 pt-4">
+          {/* Panchamahayagam Card */}
+          <div className="p-6 sm:p-8 rounded-3xl bg-[#181916] border border-[#F4B400]/40 shadow-xl flex flex-col justify-between relative overflow-hidden">
+            <div className="absolute top-0 right-0 w-32 h-32 bg-[#F4B400]/10 rounded-full blur-2xl pointer-events-none" />
+            <div>
+              <div className="flex items-center gap-2 mb-3">
+                <span className="p-1.5 rounded-lg bg-[#F4B400]/15 text-[#F4B400]">
+                  <Flame className="w-4 h-4 text-[#F4B400]" />
+                </span>
+                <span className="text-xs font-bold text-[#F4B400] uppercase tracking-wider">
+                  {locale === "ml" ? "നവംബർ 19 മുതൽ 23 വരെ" : "November 19 to 23, 2026"}
+                </span>
+              </div>
+
+              <h3 className="font-heading text-2xl sm:text-3xl font-bold text-[#F6F4EE] mb-2">
+                {locale === "ml" ? "കൃഷ്ണായനം പഞ്ചമഹായാഗം 2026" : "Krishnayanam Panchamahayagam 2026"}
+              </h3>
+              <p className="text-xs sm:text-sm text-[#B3B0A6] leading-relaxed mb-6">
+                {locale === "ml"
+                  ? "നവഗ്രഹയാഗം, പുരുഷസൂക്തയാഗം, രുദ്രയാഗം, സരസ്വതിയാഗം, കുബേരയാഗം എന്നിവയിൽ പങ്കുചേരാം."
+                  : "Participate in five Vedic Yagas in a single consecrated Yagashala."}
+              </p>
+
+              <div className="grid grid-cols-2 gap-2.5 text-xs mb-6">
+                <Link
+                  href="/panchamahayagam#yajamanan"
+                  className="p-3 rounded-xl bg-white/[0.04] border border-white/10 hover:border-[#F4B400]/50 transition-colors"
+                >
+                  <span className="font-bold text-[#F4B400] block">1️⃣ യാഗയജമാനൻ</span>
+                  <span className="text-[11px] text-[#B3B0A6]">₹4,000 മുതൽ</span>
+                </Link>
+                <Link
+                  href="/panchamahayagam#offerings"
+                  className="p-3 rounded-xl bg-white/[0.04] border border-white/10 hover:border-[#F4B400]/50 transition-colors"
+                >
+                  <span className="font-bold text-[#F4B400] block">2️⃣ പൂജകൾ</span>
+                  <span className="text-[11px] text-[#B3B0A6]">₹30 മുതൽ</span>
+                </Link>
+                <Link
+                  href="/panchamahayagam#single-day"
+                  className="p-3 rounded-xl bg-white/[0.04] border border-white/10 hover:border-[#F4B400]/50 transition-colors"
+                >
+                  <span className="font-bold text-[#F4B400] block">3️⃣ ഒരു ദിവസത്തെ യാഗം</span>
+                  <span className="text-[11px] text-[#B3B0A6]">₹300 മുതൽ</span>
+                </Link>
+                <Link
+                  href="/panchamahayagam#sarvvadhikari"
+                  className="p-3 rounded-xl bg-white/[0.04] border border-white/10 hover:border-[#F4B400]/50 transition-colors"
+                >
+                  <span className="font-bold text-[#F4B400] block">4️⃣ സർവ്വാധികാരി</span>
+                  <span className="text-[11px] text-[#B3B0A6]">₹5,00,000</span>
+                </Link>
+              </div>
+            </div>
+
+            <Link
+              href="/panchamahayagam"
+              className="w-full py-3 rounded-xl text-xs sm:text-sm font-bold bg-[#F4B400] hover:bg-[#D99A00] text-[#111210] flex items-center justify-center gap-2 transition-colors active:scale-95"
+            >
+              <span>{locale === "ml" ? "പഞ്ചമഹായാഗം വിശദാംശങ്ങൾ & രജിസ്ട്രേഷൻ" : "View Details & Register"}</span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+          </div>
+
+          {/* Knowledge Quest 2026 Card */}
+          <div className="p-6 sm:p-8 rounded-3xl bg-[#181916] border border-[#3E7D32]/50 shadow-xl flex flex-col justify-between relative overflow-hidden">
+            <div className="absolute top-0 right-0 w-32 h-32 bg-[#3E7D32]/10 rounded-full blur-2xl pointer-events-none" />
+            <div>
+              <div className="flex items-center gap-2 mb-3">
+                <span className="p-1.5 rounded-lg bg-[#3E7D32]/20 text-[#3E7D32]">
+                  <Trophy className="w-4 h-4 text-[#F4B400]" />
+                </span>
+                <span className="text-xs font-bold text-[#F4B400] uppercase tracking-wider">
+                  {locale === "ml" ? "ക്യാഷ് പ്രൈസ് ₹3 ലക്ഷത്തിലധികം" : "Over ₹3 Lakhs Cash Prizes"}
+                </span>
+              </div>
+
+              <h3 className="font-heading text-2xl sm:text-3xl font-bold text-[#F6F4EE] mb-2">
+                {locale === "ml" ? "കൃഷ്ണായനം നോളജ് ക്വസ്റ്റ് 2026" : "Krishnayanam Knowledge Quest 2026"}
+              </h3>
+              <p className="text-xs sm:text-sm text-[#B3B0A6] leading-relaxed mb-6">
+                {locale === "ml"
+                  ? "സ്കൂൾ-കോളേജ് വിദ്യാർത്ഥികൾക്കും പൊതുജനങ്ങൾക്കും PSC ഉദ്യോഗാർത്ഥികൾക്കുമായി മൊബൈൽ ഓൺലൈൻ പൊതുവിജ്ഞാന മത്സരം."
+                  : "All-Kerala mobile online general knowledge exam with 100 questions in 60 minutes across district centers."}
+              </p>
+
+              <div className="grid grid-cols-3 gap-2 text-center text-xs mb-6">
+                <div className="p-3 rounded-xl bg-black/40 border border-white/10">
+                  <span className="text-[10px] text-[#B3B0A6] block uppercase">{locale === "ml" ? "ഫീസ്" : "Fee"}</span>
+                  <span className="font-bold text-[#F4B400] text-sm">₹100</span>
+                </div>
+                <div className="p-3 rounded-xl bg-black/40 border border-white/10">
+                  <span className="text-[10px] text-[#B3B0A6] block uppercase">{locale === "ml" ? "ചോദ്യങ്ങൾ" : "Questions"}</span>
+                  <span className="font-bold text-[#F6F4EE] text-sm">100 Qns</span>
+                </div>
+                <div className="p-3 rounded-xl bg-black/40 border border-white/10">
+                  <span className="text-[10px] text-[#B3B0A6] block uppercase">{locale === "ml" ? "അവസാന തീയതി" : "Deadline"}</span>
+                  <span className="font-bold text-[#F4B400] text-xs">ഡിസം. 31</span>
+                </div>
+              </div>
+            </div>
+
+            <Link
+              href="/quest"
+              className="w-full py-3 rounded-xl text-xs sm:text-sm font-bold bg-[#3E7D32] hover:bg-[#276239] text-white flex items-center justify-center gap-2 transition-colors active:scale-95"
+            >
+              <span>{locale === "ml" ? "ക്വസ്റ്റിൽ രജിസ്റ്റർ ചെയ്യാം (₹100)" : "Register for Knowledge Quest (₹100)"}</span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+          </div>
+        </div>
       </section>
 
       {/* =========================================================================

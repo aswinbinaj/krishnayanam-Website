@@ -9,21 +9,21 @@ export const siteConfig = {
   },
   establishedYear: 2012,
   registeredDate: "2015-12-25",
-  registrationNumber: "IV-189/2015/KLM (Placeholder Reg. No)",
+  registrationNumber: "KLM/TC/576/2015",
   trustType: {
     ml: "രജിസ്റ്റർ ചെയ്ത ആത്മീയ ചാരിറ്റബിൾ ട്രസ്റ്റ്",
     en: "Registered Spiritual & Charitable Trust",
   },
   officeLocation: {
     name: {
-      ml: "മതാതീത ആത്മീയ സംസ്ഥാൻ",
-      en: "Mathaatheetha Aathmeeya Sansthan",
+      ml: "കൃഷ്ണായനം ആത്മീയ ചാരിറ്റബിൾ ഓർഗനൈസേഷൻ",
+      en: "Krishnayanam Spiritual & Charity Organisation",
     },
     address: {
-      ml: "ചീലന്തി മുക്ക്, നീണ്ടകര, കൊല്ലം, കേരളം - 691582",
-      en: "Cheelanthi Mukku, Neendakara, Kollam, Kerala - 691582",
+      ml: "മണ്ണൂർക്കാവ് ക്ഷേത്രത്തിനു സമീപം, തോട്ടുമുഖം, പി. ഒ. സൗത്ത് മൈനാഗപ്പള്ളി, കൊല്ലം, കേരളം - 690519",
+      en: "Near Mannoorkavu Temple, Thottamukham, South Mynagappally P.O., Kollam, Kerala - 690519",
     },
-    googleMapsUrl: "https://maps.google.com/?q=Neendakara,+Kollam,+Kerala",
+    googleMapsUrl: "https://maps.google.com/?q=Mynagappally,+Kollam,+Kerala",
   },
   contacts: {
     helpline: "95620 39084",

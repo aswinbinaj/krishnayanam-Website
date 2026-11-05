@@ -42,8 +42,8 @@ export const programsData: Program[] = [
       en: "19 – 23 November 2026 (05:00 AM to 09:30 PM daily)",
     },
     venue: {
-      ml: "മതാതീത ആത്മീയ സംസ്ഥാൻ, ചീലന്തി മുക്ക്, നീണ്ടകര, കൊല്ലം",
-      en: "Mathaatheetha Aathmeeya Sansthan, Cheelanthi Mukku, Neendakara, Kollam",
+      ml: "കൃഷ്ണായനം യാഗശാലാ വേദി, മണ്ണൂർക്കാവ് ക്ഷേത്രത്തിനു സമീപം, തോട്ടുമുഖം, മൈനാഗപ്പള്ളി, കൊല്ലം",
+      en: "Krishnayanam Yagashala Sanctum, Near Mannoorkavu Temple, Thottamukham, Mynagappally, Kollam",
     },
     objectives: {
       ml: [
@@ -132,8 +132,8 @@ export const programsData: Program[] = [
     id: "prog-3",
     slug: "krishnayanam-quest-knowledge",
     title: {
-      ml: "കൃഷ്ണായനം ക്വസ്റ്റ് - വിജ്ഞാന മത്സരങ്ങൾ",
-      en: "Krishnayanam Quest - All Kerala Knowledge Quiz",
+      ml: "കൃഷ്ണായനം നോളജ് ക്വസ്റ്റ് 2026",
+      en: "Krishnayanam Knowledge Quest 2026",
     },
     category: "knowledge",
     categoryLabel: {
@@ -141,12 +141,12 @@ export const programsData: Program[] = [
       en: "Knowledge Competitions",
     },
     shortDescription: {
-      ml: "കേരളത്തിലെ സ്കൂൾ-കോളേജ് വിദ്യാർത്ഥികൾക്കായി സനാതന ധർമ്മം, ഇതിഹാസങ്ങൾ, ശാസ്ത്ര ചിന്തകൾ എന്നിവ ആസ്പദമാക്കി സംസ്ഥാനതല ക്വിസ്.",
-      en: "State-wide intellectual competition for students covering Indian heritage, epics, philosophy, and scientific history.",
+      ml: "₹3 ലക്ഷത്തിലധികം ക്യാഷ് പ്രൈസ് നേടാനുള്ള അവസരം! സ്കൂൾ, കോളേജ് വിദ്യാർത്ഥികൾക്കും പൊതുജനങ്ങൾക്കുമായി മൊബൈൽ ഓൺലൈൻ പൊതുവിജ്ഞാന മത്സരം.",
+      en: "Over ₹3 Lakhs Cash Prize — All-Kerala Mobile Online General Knowledge Exam for school & college students, public, and PSC candidates.",
     },
     fullDescription: {
-      ml: "യുവതലമുറയിൽ ഭാരതീയ സംസ്കാരത്തെക്കുറിച്ചും ഇതിഹാസ പുരാണങ്ങളിലെ മാനവിക ദർശനങ്ങളെക്കുറിച്ചും ആഴത്തിലുള്ള അറിവ് വളർത്തുന്നതിനായി കൃഷ്ണായനം നടത്തുന്ന മെഗാ ക്വിസ് മത്സരമാണ് കൃഷ്ണായനം ക്വസ്റ്റ്. കേരളത്തിലെ 14 ജില്ലകളിൽ നിന്നുമുള്ള പ്രതിഭകൾ മാറ്റുരയ്ക്കുന്നു.",
-      en: "Krishnayanam Quest is an intellectually stimulating competition designed to connect Kerala's youth with their rich cultural heritage, philosophical masterpieces, and historical scientific achievements. Featuring multi-round interactive quizzes and attractive scholarships.",
+      ml: "യുവതലമുറയിൽ പൊതുവിജ്ഞാനവും ഭാരതീയ സംസ്കാരത്തെക്കുറിച്ചുള്ള അറിവും വളർത്തുന്നതിനായി കൃഷ്ണായനം സംഘടിപ്പിക്കുന്ന മൊബൈൽ ഓൺലൈൻ പൊതുവിജ്ഞാന മത്സരമാണ് നോളജ് ക്വസ്റ്റ് 2026. മൂന്ന് വിഭാഗങ്ങളിലായി (C1, C2, C3) ₹3 ലക്ഷത്തിലധികം ക്യാഷ് പ്രൈസുകൾ. രജിസ്ട്രേഷൻ ഫീസ് ₹100 മാത്രം. 100 ചോദ്യങ്ങൾ, 1 മണിക്കൂർ. രജിസ്ട്രേഷൻ അവസാന തീയതി: ഡിസംബർ 31.",
+      en: "Krishnayanam Knowledge Quest 2026 is a premier mobile online examination conducted across all 14 districts of Kerala in 3 categories (C1, C2, C3) featuring over ₹3 Lakhs cash awards. 100 questions in 60 minutes. Registration fee ₹100 only. Registration last date: December 31.",
     },
     featuredImage: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
     galleryImages: [
@@ -154,35 +154,35 @@ export const programsData: Program[] = [
       "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80",
     ],
     schedule: {
-      ml: "വർഷം തോറും (തീയതി ഉടൻ അറിയിക്കും)",
-      en: "Annual Edition (Date to be confirmed)",
+      ml: "രജിസ്ട്രേഷൻ അവസാന തീയതി: ഡിസംബർ 31 (പരീക്ഷാ തീയതി രജിസ്റ്റർ ചെയ്തവരെ നേരിട്ട് അറിയിക്കും)",
+      en: "Registration Deadline: December 31 (Exam date notified to candidates)",
     },
     venue: {
-      ml: "ഓൺലൈൻ പ്രിലിമിനറി & കൊല്ലം ഫൈനൽ ഓഡിറ്റോറിയം",
-      en: "Online Prelims & Grand Finale at Kollam Auditorium",
+      ml: "ഓരോ ജില്ലയിലെയും പരീക്ഷാ സെന്ററുകൾ (മൊബൈൽ ഓൺലൈൻ പരീക്ഷ)",
+      en: "Assigned District Examination Centers across Kerala (Mobile Online)",
     },
     objectives: {
       ml: [
-        "യുവതലമുറയിൽ ഭാരതീയ വിജ്ഞാന ശാഖകളെക്കുറിച്ചുള്ള അവബോധം സൃഷ്ടിക്കുക",
-        "വിദ്യാർത്ഥികളിൽ സദ്ചിന്തകളും ആത്മവിശ്വാസവും വളർത്തുക",
-        "മികച്ച പ്രതിഭകൾക്ക് പഠന സഹായ സ്കോളർഷിപ്പുകൾ സമ്മാനിക്കുക",
+        "കേരളത്തിലെ വിദ്യാർത്ഥികളിലും പൊതുജനങ്ങളിലും പൊതുവിജ്ഞാനവും ആത്മവിശ്വാസവും വളർത്തുക",
+        "ഭാരതീയ തത്ത്വചിന്ത, ചരിത്രം, ശാസ്ത്രം, കേരള വിജ്ഞാനം എന്നിവയെക്കുറിച്ചുള്ള അറിവ് പകരുക",
+        "മെരിറ്റ് അടിസ്ഥാനത്തിൽ ₹3 ലക്ഷത്തിലധികം വിലമതിക്കുന്ന ക്യാഷ് പ്രൈസുകൾ നൽകുക",
       ],
       en: [
-        "Ignite curiosity about classical Indian literature and scientific contributions",
-        "Encourage ethical thinking and intellectual pride among students",
-        "Award valuable academic merit scholarships and trophies",
+        "Foster general knowledge and intellectual confidence across students and candidates",
+        "Ignite curiosity about Kerala heritage, Indian philosophy, civics, and modern science",
+        "Award over ₹3 Lakhs in merit cash prizes across 3 competition categories",
       ],
     },
     keyHighlights: {
       ml: [
-        "കേരളത്തിലെ എല്ലാ സ്കൂളുകൾക്കും കോളേജുകൾക്കും സൗജന്യ പ്രവേശനം",
-        "പ്രമുഖ ക്വിസ് മാസ്റ്റർമാർ നയിക്കുന്ന സവിശേഷ റൗണ്ടുകൾ",
-        "ആകർഷകമായ ക്യാഷ് അവാർഡുകളും സർട്ടിഫിക്കറ്റുകളും",
+        "3 വിഭാഗങ്ങൾ: C1 (5–10 ക്ലാസ്), C2 (+1, +2, കോളേജ്), C3 (PG & Above, പൊതുജനം, PSC)",
+        "ആകെ 100 ചോദ്യങ്ങൾ | 1 മണിക്കൂർ സമയം | തെറ്റായ ഉത്തരങ്ങൾക്ക് നെഗറ്റീവ് മാർക്ക്",
+        "രജിസ്ട്രേഷൻ ഫീസ് ₹100 മാത്രം | ഹാളിൽ കയറാൻ confirmation code നിർബന്ധം",
       ],
       en: [
-        "Open to all registered schools and colleges across Kerala",
-        "Curated by renowned quiz masters with audio-visual rounds",
-        "Cash prizes up to ₹1,00,000, mementos, and merit certificates",
+        "3 categories: C1 (Class 5–10), C2 (+1, +2, College), C3 (PG+, Public & PSC)",
+        "100 multiple-choice questions in 60 minutes with negative marking",
+        "Nominal fee of ₹100 | Hall entry requires confirmed code",
       ],
     },
   },

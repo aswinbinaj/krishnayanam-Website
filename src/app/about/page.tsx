@@ -148,10 +148,10 @@ export default function AboutPage() {
             <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex items-end p-8">
               <div className="text-white">
                 <div className="font-heading text-2xl font-bold mb-1">
-                  {locale === "ml" ? "മതാതീത ആത്മീയ സംസ്ഥാൻ" : "Mathaatheetha Aathmeeya Sansthan"}
+                  {locale === "ml" ? "കൃഷ്ണായനം ചാരിറ്റബിൾ ട്രസ്റ്റ്" : "Krishnayanam Charitable Trust"}
                 </div>
                 <div className="text-xs text-stone-200">
-                  {locale === "ml" ? "ചീലന്തി മുക്ക്, നീണ്ടകര, കൊല്ലം" : "Cheelanthi Mukku, Neendakara, Kollam"}
+                  {locale === "ml" ? "തോട്ടുമുഖം, സൗത്ത് മൈനാഗപ്പള്ളി, കൊല്ലം" : "Thottamukham, South Mynagappally, Kollam"}
                 </div>
               </div>
             </div>
