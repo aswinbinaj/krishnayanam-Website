@@ -29,8 +29,8 @@ export default function VaarshikamPage() {
     },
     {
       time: "12:30 PM",
-      title: { ml: "മഹാ അന്നദാന വിതരണം", en: "Maha Annadanam Community Feast" },
-      desc: { ml: "പങ്കെടുക്കുന്ന എല്ലാ ഭക്തർക്കും പ്രസാദ സദ്യ.", en: "Traditional satvik feast served to all attendees." },
+      title: { ml: "പ്രസാദ വിതരണവും സ്നേഹസംഗമവും", en: "Sacred Prasadam & Fellowship" },
+      desc: { ml: "പങ്കെടുക്കുന്ന എല്ലാ ഭക്തർക്കും സ്നേഹസദ്യയും പ്രസാദ വിതരണവും.", en: "Traditional satvik prasadam and fellowship for attendees." },
     },
     {
       time: "02:30 PM",
@@ -51,7 +51,7 @@ export default function VaarshikamPage() {
     },
     {
       url: "https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=800&q=80",
-      caption: { ml: "അന്നദാന വിതരണ വേള", en: "Annadanam Feast Seva" },
+      caption: { ml: "സേവന പ്രവർത്തനങ്ങൾ", en: "Community Seva Gathering" },
     },
     {
       url: "https://images.unsplash.com/photo-1545239351-ef35f43d514b?auto=format&fit=crop&w=800&q=80",

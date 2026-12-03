@@ -9,8 +9,6 @@ import { useLanguage } from "@/i18n/LanguageContext";
 import { PageHero } from "@/components/ui/PageHero";
 import { ProgramCard } from "@/components/ui/ProgramCard";
 import {
-  Calendar,
-  MapPin,
   CheckCircle,
   Sparkles,
   PhoneCall,
@@ -127,40 +125,20 @@ export default function ProgramDetailClient({ slug }: { slug: string }) {
             )}
           </div>
 
-          {/* Right Sidebar: Schedule, Venue, Contribution CTA */}
+          {/* Right Sidebar: Support & Contribution CTA */}
           <div className="space-y-6">
             <div className="p-6 sm:p-8 rounded-3xl bg-[#FFFDF8] dark:bg-[#181916] border border-[#1A1A1A]/8 dark:border-white/10 shadow-lg space-y-6 sticky top-28">
               <h3 className="font-heading text-xl font-bold text-[#1A1A1A] dark:text-[#F6F4EE] pb-3 border-b border-[#1A1A1A]/8 dark:border-white/10">
-                {locale === "ml" ? "വിവരങ്ങൾ" : "Quick Info"}
+                {locale === "ml" ? "പങ്കാളിയാകാം" : "Get Involved"}
               </h3>
 
-              <div className="space-y-4 text-xs sm:text-sm">
-                <div className="flex items-start gap-3">
-                  <Calendar className="w-5 h-5 text-[#3E7D32] shrink-0 mt-0.5" />
-                  <div>
-                    <span className="font-semibold block text-[#1A1A1A] dark:text-[#F6F4EE]">
-                      {locale === "ml" ? "സമയക്രമം" : "Schedule"}
-                    </span>
-                    <span className="text-[#737373] dark:text-[#B3B0A6]">
-                      {getLocalized(program.schedule)}
-                    </span>
-                  </div>
-                </div>
+              <p className="text-xs sm:text-sm text-[#737373] dark:text-[#B3B0A6] leading-relaxed">
+                {locale === "ml"
+                  ? "കൃഷ്ണായനത്തിന്റെ ആത്മീയവും ജീവകാരുണ്യപരവുമായ പ്രവർത്തനങ്ങളിൽ നിങ്ങൾക്കും പങ്കാളികളാകാം."
+                  : "Support and participate in Krishnayanam's spiritual and community service initiatives."}
+              </p>
 
-                <div className="flex items-start gap-3">
-                  <MapPin className="w-5 h-5 text-[#3E7D32] shrink-0 mt-0.5" />
-                  <div>
-                    <span className="font-semibold block text-[#1A1A1A] dark:text-[#F6F4EE]">
-                      {locale === "ml" ? "വേദി" : "Venue"}
-                    </span>
-                    <span className="text-[#737373] dark:text-[#B3B0A6]">
-                      {getLocalized(program.venue)}
-                    </span>
-                  </div>
-                </div>
-              </div>
-
-              <div className="pt-4 border-t border-[#1A1A1A]/8 dark:border-white/10 space-y-3">
+              <div className="pt-2 space-y-3">
                 <Link
                   href="/donate"
                   className="w-full flex items-center justify-center gap-2 py-3.5 px-4 rounded-xl text-sm font-bold bg-[#3E7D32] hover:bg-[#1F4D2B] text-white transition-colors shadow-md text-center"

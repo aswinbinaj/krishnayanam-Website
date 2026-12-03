@@ -44,10 +44,10 @@ export const en = {
     menu: "Menu",
   },
   hero: {
-    badge: "19 – 23 November 2026 • Neendakara, Kollam",
+    badge: "Est. 2012 • South Mynagappally, Kollam",
     title: "Where Sacred Vedic Wisdom Meets Pure Compassion",
     subtitle: "A spiritual and charity mission founded in 2012 in Kollam, Kerala, upholding Sanatana Dharma through selfless community seva, medical care, and sacred Vedic traditions.",
-    primaryCta: "Join Panchamahayagam",
+    primaryCta: "Explore Programs",
     secondaryCta: "Make a Donation",
     exploreStore: "Explore Sacred Store",
   },
@@ -85,7 +85,7 @@ export const en = {
   galleryPreview: {
     sectionPre: "Visual Chronicles",
     title: "Sacred Moments in Time",
-    subtitle: "Glimpses of sacred yagas, mass annadanam, free healthcare camps, and cultural journeys.",
+    subtitle: "Glimpses of sacred yagas, community service, free healthcare camps, and cultural journeys.",
   },
   newsletter: {
     title: "Stay Connected to Spiritual Updates",
@@ -187,7 +187,7 @@ export const en = {
     upiId: "UPI ID",
     scanQr: "Scan UPI QR Code",
     transparencyHeading: "Absolute Transparency & Trust",
-    transparencyText: "Every contribution received by Krishnayanam Charitable Trust is utilized with strict accounting discipline towards public spiritual yagas, educational quiz sponsorships, free eye/health checkup camps, and daily feeding (Annadanam).",
+    transparencyText: "Every contribution received by Krishnayanam Spiritual & Charity Organisation is utilized with strict accounting discipline towards public spiritual yagas, educational quiz sponsorships, free eye/health checkup camps, and community welfare.",
   },
   panchamahayagamPage: {
     heroTag: "A Transcendental Vedic Conclave for World Peace",

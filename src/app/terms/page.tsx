@@ -27,7 +27,7 @@ export default function TermsPage() {
 
         <h3>2. Voluntary Contributions</h3>
         <p>
-          Donations made to Krishnayanam are voluntary offerings toward charitable purposes including Annadanam, medical camps, educational scholarships, and temple conclaves.
+          Donations made to Krishnayanam are voluntary offerings toward charitable purposes including medical camps, educational scholarships, and spiritual initiatives.
         </p>
 
         <h3>3. Intellectual Property</h3>

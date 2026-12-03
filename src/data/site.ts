@@ -60,7 +60,7 @@ export const siteConfig = {
     { href: "/about", label: { ml: "ഞങ്ങളെക്കുറിച്ച്", en: "About" } },
     { href: "/programs", label: { ml: "പദ്ധതികൾ", en: "Programs" } },
     { href: "/events", label: { ml: "പരിപാടികൾ", en: "Events" } },
-    { href: "/panchamahayagam", label: { ml: "പഞ്ചമഹായജ്ഞം", en: "Panchamahayagam" } },
+    { href: "/quest", label: { ml: "ക്വസ്റ്റ് (ക്വിസ്)", en: "Quest (Quiz)" } },
     { href: "/store", label: { ml: "സ്റ്റോർ", en: "Store" } },
     { href: "/gallery", label: { ml: "ചിത്രശാല", en: "Gallery" } },
     { href: "/blog", label: { ml: "വാർത്തകൾ", en: "News & Blog" } },
@@ -69,7 +69,7 @@ export const siteConfig = {
   footerLinks: {
     quickLinks: [
       { href: "/about", label: { ml: "ഞങ്ങളുടെ ചരിത്രം", en: "Our Story" } },
-      { href: "/panchamahayagam", label: { ml: "പഞ്ചമഹായജ്ഞം 2026", en: "Panchamahayagam 2026" } },
+      { href: "/programs", label: { ml: "പദ്ധതികൾ", en: "Programs" } },
       { href: "/vaarshikam", label: { ml: "കൃഷ്ണായനം വാർഷികം", en: "Krishnayanam Vaarshikam" } },
       { href: "/quest", label: { ml: "കൃഷ്ണായനം ക്വസ്റ്റ് (ക്വിസ്)", en: "Krishnayanam Quest" } },
       { href: "/donate", label: { ml: "സംഭാവന നൽകാം", en: "Donate" } },
@@ -90,28 +90,28 @@ export const siteConfig = {
   },
   impactStats: [
     {
-      value: "14+",
-      suffix: "വർഷം / Yrs",
+      value: "2012",
+      suffix: "സ്ഥാപിതം",
       label: { ml: "ആത്മീയ സാംസ്കാരിക സേവനം", en: "Years of Dedicated Service" },
       desc: { ml: "2012 മുതൽ നിസ്വാർത്ഥ സേവന പാരമ്പര്യം", en: "Founded in 2012, serving society with devotion" },
     },
     {
-      value: "50,000+",
-      suffix: "ഭക്തർ",
-      label: { ml: "അന്നദാനം സ്വീകരിച്ചവർ", en: "Meals Served (Annadanam)" },
-      desc: { ml: "വിശപ്പില്ലാത്ത സമൂഹത്തിനായി നിത്യ അന്നദാനം", en: "Nourishing bodies and souls across community centers" },
+      value: "2024",
+      suffix: "യോഗം",
+      label: { ml: "ശ്രീസൂക്ത യോഗം", en: "Sree Sooktha Yogam" },
+      desc: { ml: "2024-ൽ ഭക്തിനിർഭരമായി നടന്ന പുണ്യയോഗം", en: "Sacred Sree Sooktha Yogam held in 2024" },
     },
     {
-      value: "12,000+",
-      suffix: "പേർക്ക്",
-      label: { ml: "സൗജന്യ വൈദ്യസഹായം", en: "Free Medical Care Provided" },
-      desc: { ml: "ഗ്രാമീണ ആരോഗ്യ സംരക്ഷണ ക്യാമ്പുകളിലൂടെ", en: "Medical diagnostics, medicines and eye checkups" },
+      value: "2026",
+      suffix: "യാഗം",
+      label: { ml: "പഞ്ചമഹായാഗം", en: "Panchamahayagam" },
+      desc: { ml: "2026-ൽ നടന്ന പഞ്ചമഹായാഗം", en: "Historic Panchamahayagam conducted in 2026" },
     },
     {
       value: "100+",
       suffix: "വേദികൾ",
-      label: { ml: "സാംസ്കാരിക വിജ്ഞാന പരിപാടികൾ", en: "Cultural & Value Programs" },
-      desc: { ml: "സനാതന മൂല്യ പ്രചാരണവും വിദ്യാർത്ഥി ക്വിസുകളും", en: "Spreading eternal values and student youth seminars" },
+      label: { ml: "വൈജ്ഞാനിക & മെഡിക്കൽ ക്യാമ്പുകൾ", en: "Knowledge & Medical Initiatives" },
+      desc: { ml: "സൗജന്യ ആരോഗ്യ ക്യാമ്പുകളും വിദ്യാർത്ഥി ക്വിസുകളും", en: "Free health screenings and student knowledge quests" },
     },
   ],
 };

@@ -22,8 +22,8 @@ export default function ProgramsPage() {
         title={locale === "ml" ? "കൃഷ്ണായനം സമഗ്ര പദ്ധതികൾ" : "Krishnayanam Seva Programs"}
         subtitle={
           locale === "ml"
-            ? "ആത്മീയത, ജീവകാരുണ്യം, വിജ്ഞാനം, സംസ്കാരം, സൗജന്യ ചികിത്സ, പുണ്യയാത്രകൾ എന്നീ ആറ് മേഖലകളിലൂടെ."
-            : "Spiritual Yagas, Community Annadanam, Scholastic Competitions, Classical Culture, Healthcare Camps, and Pilgrimages."
+            ? "ആത്മീയത, ജീവകാരുണ്യം, വിജ്ഞാനം, സൗജന്യ ചികിത്സ, പുണ്യയാത്രകൾ എന്നീ മേഖലകളിലൂടെ."
+            : "Spiritual Yagas, Charity & Food Seva, Scholastic Competitions, Healthcare Camps, and Pilgrimages."
         }
         breadcrumbs={[{ label: t.nav.programs }]}
       />

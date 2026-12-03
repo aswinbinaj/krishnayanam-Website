@@ -34,11 +34,11 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://krishnayanam.org"),
   title: "കൃഷ്ണായനം | Krishnayanam - Spiritual & Charity Organisation Kollam",
   description: "കൃഷ്ണായനം ആത്മീയ ചാരിറ്റബിൾ ട്രസ്റ്റ്, കൊല്ലം, കേരളം. സമഗ്ര ആത്മീയ-സാംസ്കാരിക-സാമൂഹിക പ്രവർത്തനങ്ങൾ. Founded 2012, Registered 2015.",
-  keywords: ["Krishnayanam", "കൃഷ്ണായനം", "Kollam", "Kerala", "Spiritual", "Charity", "Panchamahayagam", "Mathaatheetha Aathmeeya Sansthan"],
+  keywords: ["Krishnayanam", "കൃഷ്ണായനം", "Kollam", "Kerala", "Spiritual", "Charity", "Vedic Yagas", "Mathaatheetha Aathmeeya Sansthan"],
   authors: [{ name: "Krishnayanam" }],
   openGraph: {
     title: "കൃഷ്ണായനം | Krishnayanam - Spiritual & Charity Organisation Kollam",
-    description: "Spiritual and charity organisation based in Kollam, Kerala. Panchamahayagam, Annadanam, Medical Camps, Cultural and Spiritual initiatives.",
+    description: "Spiritual and charity organisation based in Kollam, Kerala. Vedic Yagas, Medical Camps, Knowledge Quest, and Spiritual initiatives.",
     url: "https://krishnayanam.org",
     siteName: "Krishnayanam",
     images: [

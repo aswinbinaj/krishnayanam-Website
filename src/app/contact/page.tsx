@@ -70,8 +70,8 @@ export default function ContactPage() {
         title={locale === "ml" ? "ഞങ്ങളുമായി ബന്ധപ്പെടാം" : "Contact Krishnayanam"}
         subtitle={
           locale === "ml"
-            ? "പഞ്ചമഹായജ്ഞം, അന്നദാനം, മെഡിക്കൽ ക്യാമ്പുകൾ, സത്സംഗങ്ങൾ എന്നിവയെക്കുറിച്ചുള്ള അന്വേഷണങ്ങൾക്ക്."
-            : "Reach out for Yagam registrations, Annadanam sponsorships, medical volunteering, or general inquiries."
+            ? "നോളജ് ക്വസ്റ്റ്, മെഡിക്കൽ ക്യാമ്പുകൾ, സത്സംഗങ്ങൾ, ജീവകാരുണ്യ പ്രവർത്തനങ്ങൾ എന്നിവയെക്കുറിച്ചുള്ള അന്വേഷണങ്ങൾക്ക്."
+            : "Reach out for Knowledge Quest, medical volunteering, spiritual initiatives, or general inquiries."
         }
         breadcrumbs={[{ label: t.nav.contact }]}
       />
@@ -339,7 +339,7 @@ export default function ContactPage() {
                       <input
                         {...register("subject")}
                         type="text"
-                        placeholder="e.g. Yagam Inquiry"
+                        placeholder="e.g. Program Inquiry"
                         className="w-full px-4 py-2.5 text-xs sm:text-sm rounded-xl border border-[#1A1A1A]/15 dark:border-white/15 bg-white dark:bg-black/40 focus:outline-none focus:border-[#3E7D32]"
                       />
                       {errors.subject && (

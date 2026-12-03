@@ -15,7 +15,6 @@ export default function EventsPage() {
 
   const categories = [
     { id: "all", label: { ml: "എല്ലാ പരിപാടികളും", en: "All Events" } },
-    { id: "yagam", label: { ml: "മഹാ യജ്ഞങ്ങൾ", en: "Vedic Yagas" } },
     { id: "celebration", label: { ml: "വാർഷികാഘോഷം", en: "Celebrations" } },
     { id: "competition", label: { ml: "വിജ്ഞാന മത്സരങ്ങൾ", en: "Competitions" } },
     { id: "camp", label: { ml: "മെഡിക്കൽ ക്യാമ്പുകൾ", en: "Medical Camps" } },
@@ -34,8 +33,8 @@ export default function EventsPage() {
         title={locale === "ml" ? "പരിപാടികളും നാൾവഴികളും" : "Events & Gatherings"}
         subtitle={
           locale === "ml"
-            ? "പഞ്ചമഹായജ്ഞം, വാർഷിക ദിനാഘോഷം, ക്വിസ് മത്സരങ്ങൾ, പ്രതിമാസ സത്സംഗങ്ങൾ എന്നിവയുടെ വിശദാംശങ്ങൾ."
-            : "Join us in our upcoming Vedic rituals, health camps, youth festivals, and daily community satsangs."
+            ? "നോളജ് ക്വസ്റ്റ് 2026, വാർഷിക ദിനാഘോഷം, പ്രതിമാസ സത്സംഗങ്ങൾ, മെഡിക്കൽ ക്യാമ്പുകൾ എന്നിവയുടെ വിശദാംശങ്ങൾ."
+            : "Join us in Knowledge Quest 2026, annual celebrations, health camps, and community satsangs."
         }
         breadcrumbs={[{ label: t.nav.events }]}
       />
@@ -171,6 +170,48 @@ export default function EventsPage() {
             ))}
           </div>
         )}
+
+        {/* Completed Sacred Yagas Archive */}
+        <div className="mt-16 pt-12 border-t border-[#1A1A1A]/8 dark:border-white/10">
+          <div className="mb-8">
+            <span className="text-xs font-semibold uppercase tracking-wider text-[#F4B400] block mb-1">
+              {locale === "ml" ? "പൂർത്തിയായ ആത്മീയ യജ്ഞങ്ങൾ" : "Completed Spiritual Conclaves"}
+            </span>
+            <h2 className="font-heading text-2xl sm:text-3xl font-bold text-[#1A1A1A] dark:text-[#F6F4EE]">
+              {locale === "ml" ? "കഴിഞ്ഞ പ്രധാന യാഗങ്ങൾ" : "Past Sacred Yagas"}
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="p-6 rounded-2xl bg-[#181916] border border-[#F4B400]/30 space-y-2">
+              <span className="inline-block px-2.5 py-0.5 rounded-md text-xs font-bold bg-[#F4B400]/15 text-[#F4B400]">
+                2026
+              </span>
+              <h3 className="font-heading text-xl font-bold text-[#F6F4EE]">
+                {locale === "ml" ? "പഞ്ചമഹായാഗം 2026" : "Panchamahayagam (2026)"}
+              </h3>
+              <p className="text-xs sm:text-sm text-[#B3B0A6] leading-relaxed">
+                {locale === "ml"
+                  ? "2026-ൽ കൃഷ്ണായനത്തിന്റെ ആഭിമുഖ്യത്തിൽ ഭക്തിനിർഭരമായി പഞ്ചമഹായാഗം നടന്നു."
+                  : "Sacred Panchamahayagam was successfully conducted under Krishnayanam in 2026."}
+              </p>
+            </div>
+
+            <div className="p-6 rounded-2xl bg-[#181916] border border-[#3E7D32]/40 space-y-2">
+              <span className="inline-block px-2.5 py-0.5 rounded-md text-xs font-bold bg-[#3E7D32]/20 text-[#F4B400]">
+                2024
+              </span>
+              <h3 className="font-heading text-xl font-bold text-[#F6F4EE]">
+                {locale === "ml" ? "ശ്രീസൂക്ത യോഗം 2024" : "Sree Sooktha Yogam (2024)"}
+              </h3>
+              <p className="text-xs sm:text-sm text-[#B3B0A6] leading-relaxed">
+                {locale === "ml"
+                  ? "2024-ൽ കൃഷ്ണായനത്തിന്റെ ആഭിമുഖ്യത്തിൽ ശ്രീസൂക്ത യോഗം വിജയകരമായി നടന്നു."
+                  : "Sacred Sree Sooktha Yogam was successfully conducted under Krishnayanam in 2024."}
+              </p>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   );

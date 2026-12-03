@@ -11,12 +11,12 @@ export interface Program {
   title: LocalizedString;
   shortDescription: LocalizedString;
   fullDescription: LocalizedString;
-  category: 'spiritual' | 'charity' | 'knowledge' | 'cultural' | 'medical' | 'pilgrimage';
+  category: 'spiritual' | 'charity' | 'knowledge' | 'medical' | 'pilgrimage';
   categoryLabel: LocalizedString;
   featuredImage: string;
   galleryImages: string[];
-  schedule: LocalizedString;
-  venue: LocalizedString;
+  schedule?: LocalizedString;
+  venue?: LocalizedString;
   objectives: {
     ml: string[];
     en: string[];
@@ -99,7 +99,7 @@ export interface CartItem {
 export interface GalleryItem {
   id: string;
   title: LocalizedString;
-  category: 'all' | 'panchamahayagam' | 'annadanam' | 'medical_camp' | 'cultural' | 'theerthayathra';
+  category: 'all' | 'yagam' | 'charity' | 'medical_camp' | 'cultural' | 'theerthayathra';
   categoryLabel: LocalizedString;
   imageUrl: string;
   caption: LocalizedString;

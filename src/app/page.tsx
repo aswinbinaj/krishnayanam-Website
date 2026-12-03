@@ -5,7 +5,6 @@ import Link from "next/link";
 import Image from "next/image";
 import { useLanguage } from "@/i18n/LanguageContext";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { Countdown } from "@/components/ui/Countdown";
 import { ProgramCard } from "@/components/ui/ProgramCard";
 import { EventCard } from "@/components/ui/EventCard";
 import { ProductCard } from "@/components/ui/ProductCard";
@@ -16,7 +15,6 @@ import { galleryItems } from "@/data/gallery";
 import { siteConfig } from "@/data/site";
 import {
   ArrowRight,
-  Sparkles,
   Heart,
   Calendar,
   Flame,
@@ -67,8 +65,8 @@ export default function HomePage() {
 
         <div className="relative z-10 max-w-5xl mx-auto text-center flex flex-col items-center">
           {/* Badge */}
-          <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3.5 py-1.5 sm:px-4 sm:py-1.5 rounded-full text-[11px] sm:text-xs md:text-sm font-semibold tracking-wide bg-[#3E7D32]/10 dark:bg-[#F4B400]/15 text-[#1F4D2B] dark:text-[#F4B400] mb-5 sm:mb-6 shadow-sm border border-[#3E7D32]/15 dark:border-[#F4B400]/20 max-w-full">
-            <Flame className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#F4B400] shrink-0 animate-pulse" />
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs sm:text-[13px] font-medium tracking-wide bg-[#F4B400]/10 text-[#F4B400] mb-5 sm:mb-6 border border-[#F4B400]/25">
+            <Flame className="w-3.5 h-3.5 text-[#F4B400] shrink-0" />
             <span className="truncate">{t.hero.badge}</span>
           </div>
 
@@ -85,8 +83,8 @@ export default function HomePage() {
           {/* Action Buttons */}
           <div className="flex flex-col sm:flex-row items-center gap-3 sm:gap-4 w-full sm:w-auto max-w-sm sm:max-w-none">
             <Link
-              href="/panchamahayagam"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3 sm:px-7 sm:py-3.5 rounded-xl sm:rounded-2xl text-sm sm:text-base font-bold bg-[#3E7D32] hover:bg-[#1F4D2B] text-white shadow-[0_8px_20px_-6px_rgba(62,125,50,0.35)] hover:shadow-xl active:scale-[0.98] transition-all duration-200 group"
+              href="/programs"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3.5 sm:px-7 sm:py-3.5 rounded-xl text-sm sm:text-base font-bold bg-[#3E7D32] hover:bg-[#1F4D2B] text-white shadow-md hover:shadow-lg transition-all duration-200 group"
             >
               <span>{t.hero.primaryCta}</span>
               <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
@@ -94,32 +92,38 @@ export default function HomePage() {
 
             <Link
               href="/donate"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 sm:px-7 sm:py-3.5 rounded-xl sm:rounded-2xl text-sm sm:text-base font-bold bg-[#F4B400] hover:bg-[#D99A00] text-[#1A1A1A] shadow-[0_8px_20px_-6px_rgba(244,180,0,0.3)] hover:shadow-lg active:scale-[0.98] transition-all duration-200"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 sm:px-7 sm:py-3.5 rounded-xl text-sm sm:text-base font-bold bg-[#F4B400] hover:bg-[#D99A00] text-[#111210] shadow-md hover:shadow-lg transition-all duration-200"
             >
-              <Heart className="w-4 h-4 fill-current text-[#1A1A1A]" />
+              <Heart className="w-4 h-4 fill-current text-[#111210]" />
               <span>{t.hero.secondaryCta}</span>
             </Link>
           </div>
 
-          {/* Quick trust metrics */}
-          <div className="mt-8 sm:mt-12 pt-6 sm:pt-8 border-t border-[#1A1A1A]/8 dark:border-white/10 w-full max-w-2xl">
+          {/* Institutional Trust Highlights */}
+          <div className="mt-8 sm:mt-12 pt-6 sm:pt-8 border-t border-stone-200 dark:border-stone-850 w-full max-w-2xl">
             <div className="grid grid-cols-3 gap-2 sm:gap-4 text-center items-center">
-              <div className="flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2">
-                <span className="w-1.5 h-1.5 rounded-full bg-[#3E7D32] shrink-0" />
-                <span className="text-[11px] sm:text-xs text-[#737373] dark:text-[#B3B0A6] font-medium leading-tight">
-                  {locale === "ml" ? "സ്ഥാപനം: 2012" : "Est. 2012"}
+              <div>
+                <span className="text-[10px] sm:text-[11px] text-[#737373] dark:text-[#8E8B82] uppercase tracking-wider block font-medium">
+                  {locale === "ml" ? "സ്ഥാപിതം" : "Established"}
+                </span>
+                <span className="text-xs sm:text-sm font-semibold text-[#1A1A1A] dark:text-[#F6F4EE]">
+                  2012
                 </span>
               </div>
-              <div className="flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 border-x border-[#1A1A1A]/8 dark:border-white/10 px-1 sm:px-2">
-                <span className="w-1.5 h-1.5 rounded-full bg-[#F4B400] shrink-0" />
-                <span className="text-[11px] sm:text-xs text-[#737373] dark:text-[#B3B0A6] font-medium leading-tight">
-                  {locale === "ml" ? "രജി.: 2015 ഡിസം. 25" : "Reg. Dec 25, 2015"}
+              <div className="border-x border-stone-200 dark:border-stone-850 px-1 sm:px-2">
+                <span className="text-[10px] sm:text-[11px] text-[#737373] dark:text-[#8E8B82] uppercase tracking-wider block font-medium">
+                  {locale === "ml" ? "രജിസ്ട്രേഷൻ" : "Reg. No."}
+                </span>
+                <span className="text-xs sm:text-sm font-semibold text-[#3E7D32] dark:text-[#F4B400]">
+                  KLM/TC/576/2015
                 </span>
               </div>
-              <div className="flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2">
-                <span className="w-1.5 h-1.5 rounded-full bg-[#1F4D2B] dark:bg-[#F4B400] shrink-0" />
-                <span className="text-[11px] sm:text-xs text-[#737373] dark:text-[#B3B0A6] font-medium leading-tight">
-                  {locale === "ml" ? "സൗത്ത് മൈനാഗപ്പള്ളി, കൊല്ലം" : "South Mynagappally, Kollam"}
+              <div>
+                <span className="text-[10px] sm:text-[11px] text-[#737373] dark:text-[#8E8B82] uppercase tracking-wider block font-medium">
+                  {locale === "ml" ? "ആസ്ഥാനം" : "Headquarters"}
+                </span>
+                <span className="text-xs sm:text-sm font-semibold text-[#1A1A1A] dark:text-[#F6F4EE]">
+                  {locale === "ml" ? "സൗത്ത് മൈനാഗപ്പള്ളി" : "South Mynagappally"}
                 </span>
               </div>
             </div>
@@ -128,14 +132,12 @@ export default function HomePage() {
       </section>
 
       {/* =========================================================================
-          2. COUNTDOWN TO PANCHAMAHAYAGAM (19 NOV 2026) & INITIATIVE SPOTLIGHTS
+          2. INITIATIVE SPOTLIGHTS: SACRED YAGA MILESTONES & KNOWLEDGE QUEST 2026
           ========================================================================= */}
-      <section className="py-8 sm:py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto w-full space-y-8">
-        <Countdown targetDate="2026-11-19T05:00:00+05:30" />
-
-        {/* Dual Spotlight: Panchamahayagam Offerings & Knowledge Quest 2026 */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 pt-4">
-          {/* Panchamahayagam Card */}
+      <section className="py-8 sm:py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto w-full">
+        {/* Dual Spotlight: Sacred Yaga Milestones & Knowledge Quest 2026 */}
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          {/* Sacred Yaga Milestones Card */}
           <div className="p-6 sm:p-8 rounded-3xl bg-[#181916] border border-[#F4B400]/40 shadow-xl flex flex-col justify-between relative overflow-hidden">
             <div className="absolute top-0 right-0 w-32 h-32 bg-[#F4B400]/10 rounded-full blur-2xl pointer-events-none" />
             <div>
@@ -144,56 +146,55 @@ export default function HomePage() {
                   <Flame className="w-4 h-4 text-[#F4B400]" />
                 </span>
                 <span className="text-xs font-bold text-[#F4B400] uppercase tracking-wider">
-                  {locale === "ml" ? "നവംബർ 19 മുതൽ 23 വരെ" : "November 19 to 23, 2026"}
+                  {locale === "ml" ? "ആത്മീയ നാഴികക്കല്ലുകൾ" : "Sacred Milestones"}
                 </span>
               </div>
 
               <h3 className="font-heading text-2xl sm:text-3xl font-bold text-[#F6F4EE] mb-2">
-                {locale === "ml" ? "കൃഷ്ണായനം പഞ്ചമഹായാഗം 2026" : "Krishnayanam Panchamahayagam 2026"}
+                {locale === "ml" ? "കൃഷ്ണായനം വൈദിക യാഗങ്ങൾ" : "Krishnayanam Sacred Yagas"}
               </h3>
               <p className="text-xs sm:text-sm text-[#B3B0A6] leading-relaxed mb-6">
                 {locale === "ml"
-                  ? "നവഗ്രഹയാഗം, പുരുഷസൂക്തയാഗം, രുദ്രയാഗം, സരസ്വതിയാഗം, കുബേരയാഗം എന്നിവയിൽ പങ്കുചേരാം."
-                  : "Participate in five Vedic Yagas in a single consecrated Yagashala."}
+                  ? "വിശ്വശാന്തിക്കും ആത്മീയ ഉണർവ്വിനുമായി കൃഷ്ണായനം സംഘടിപ്പിച്ച ചരിത്രപരമായ മഹായാഗങ്ങൾ."
+                  : "Historic Vedic yagas and spiritual gatherings conducted by Krishnayanam for universal harmony."}
               </p>
 
-              <div className="grid grid-cols-2 gap-2.5 text-xs mb-6">
-                <Link
-                  href="/panchamahayagam#yajamanan"
-                  className="p-3 rounded-xl bg-white/[0.04] border border-white/10 hover:border-[#F4B400]/50 transition-colors"
-                >
-                  <span className="font-bold text-[#F4B400] block">1️⃣ യാഗയജമാനൻ</span>
-                  <span className="text-[11px] text-[#B3B0A6]">₹4,000 മുതൽ</span>
-                </Link>
-                <Link
-                  href="/panchamahayagam#offerings"
-                  className="p-3 rounded-xl bg-white/[0.04] border border-white/10 hover:border-[#F4B400]/50 transition-colors"
-                >
-                  <span className="font-bold text-[#F4B400] block">2️⃣ പൂജകൾ</span>
-                  <span className="text-[11px] text-[#B3B0A6]">₹30 മുതൽ</span>
-                </Link>
-                <Link
-                  href="/panchamahayagam#single-day"
-                  className="p-3 rounded-xl bg-white/[0.04] border border-white/10 hover:border-[#F4B400]/50 transition-colors"
-                >
-                  <span className="font-bold text-[#F4B400] block">3️⃣ ഒരു ദിവസത്തെ യാഗം</span>
-                  <span className="text-[11px] text-[#B3B0A6]">₹300 മുതൽ</span>
-                </Link>
-                <Link
-                  href="/panchamahayagam#sarvvadhikari"
-                  className="p-3 rounded-xl bg-white/[0.04] border border-white/10 hover:border-[#F4B400]/50 transition-colors"
-                >
-                  <span className="font-bold text-[#F4B400] block">4️⃣ സർവ്വാധികാരി</span>
-                  <span className="text-[11px] text-[#B3B0A6]">₹5,00,000</span>
-                </Link>
+              <div className="grid grid-cols-1 gap-3 text-xs mb-6">
+                <div className="flex items-center justify-between p-4 rounded-xl bg-[#131411] border border-[#F4B400]/25">
+                  <div>
+                    <span className="font-semibold text-[#F6F4EE] block text-sm sm:text-base">
+                      {locale === "ml" ? "പഞ്ചമഹായാഗം" : "Panchamahayagam"}
+                    </span>
+                    <span className="text-[11px] sm:text-xs text-[#8E8B82]">
+                      {locale === "ml" ? "2026-ൽ ഭക്തിനിർഭരമായി നടന്നു" : "Successfully conducted in 2026"}
+                    </span>
+                  </div>
+                  <span className="text-xs font-bold text-[#F4B400] bg-[#F4B400]/10 px-3 py-1 rounded-md border border-[#F4B400]/20 shrink-0">
+                    2026
+                  </span>
+                </div>
+
+                <div className="flex items-center justify-between p-4 rounded-xl bg-[#131411] border border-[#F4B400]/25">
+                  <div>
+                    <span className="font-semibold text-[#F6F4EE] block text-sm sm:text-base">
+                      {locale === "ml" ? "ശ്രീസൂക്ത യോഗം" : "Sree Sooktha Yogam"}
+                    </span>
+                    <span className="text-[11px] sm:text-xs text-[#8E8B82]">
+                      {locale === "ml" ? "2024-ൽ വിജയകരമായി നടന്നു" : "Successfully conducted in 2024"}
+                    </span>
+                  </div>
+                  <span className="text-xs font-bold text-[#F4B400] bg-[#F4B400]/10 px-3 py-1 rounded-md border border-[#F4B400]/20 shrink-0">
+                    2024
+                  </span>
+                </div>
               </div>
             </div>
 
             <Link
-              href="/panchamahayagam"
+              href="/about"
               className="w-full py-3 rounded-xl text-xs sm:text-sm font-bold bg-[#F4B400] hover:bg-[#D99A00] text-[#111210] flex items-center justify-center gap-2 transition-colors active:scale-95"
             >
-              <span>{locale === "ml" ? "പഞ്ചമഹായാഗം വിശദാംശങ്ങൾ & രജിസ്ട്രേഷൻ" : "View Details & Register"}</span>
+              <span>{locale === "ml" ? "കൃഷ്ണായനം ചരിത്രം അറിയാം" : "Explore Our Journey"}</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
@@ -220,18 +221,18 @@ export default function HomePage() {
                   : "All-Kerala mobile online general knowledge exam with 100 questions in 60 minutes across district centers."}
               </p>
 
-              <div className="grid grid-cols-3 gap-2 text-center text-xs mb-6">
-                <div className="p-3 rounded-xl bg-black/40 border border-white/10">
-                  <span className="text-[10px] text-[#B3B0A6] block uppercase">{locale === "ml" ? "ഫീസ്" : "Fee"}</span>
-                  <span className="font-bold text-[#F4B400] text-sm">₹100</span>
+              <div className="grid grid-cols-3 gap-2.5 text-center text-xs mb-6">
+                <div className="p-3 rounded-xl bg-[#131411] border border-stone-800">
+                  <span className="text-[10px] text-[#8E8B82] block uppercase tracking-wider font-medium">{locale === "ml" ? "രജി. ഫീസ്" : "Entry Fee"}</span>
+                  <span className="font-bold text-[#F4B400] text-sm sm:text-base">₹100</span>
                 </div>
-                <div className="p-3 rounded-xl bg-black/40 border border-white/10">
-                  <span className="text-[10px] text-[#B3B0A6] block uppercase">{locale === "ml" ? "ചോദ്യങ്ങൾ" : "Questions"}</span>
-                  <span className="font-bold text-[#F6F4EE] text-sm">100 Qns</span>
+                <div className="p-3 rounded-xl bg-[#131411] border border-stone-800">
+                  <span className="text-[10px] text-[#8E8B82] block uppercase tracking-wider font-medium">{locale === "ml" ? "പരീക്ഷ" : "Exam"}</span>
+                  <span className="font-bold text-[#F6F4EE] text-sm sm:text-base">100 Q / 60 Min</span>
                 </div>
-                <div className="p-3 rounded-xl bg-black/40 border border-white/10">
-                  <span className="text-[10px] text-[#B3B0A6] block uppercase">{locale === "ml" ? "അവസാന തീയതി" : "Deadline"}</span>
-                  <span className="font-bold text-[#F4B400] text-xs">ഡിസം. 31</span>
+                <div className="p-3 rounded-xl bg-[#131411] border border-stone-800">
+                  <span className="text-[10px] text-[#8E8B82] block uppercase tracking-wider font-medium">{locale === "ml" ? "അവസാന തീയതി" : "Deadline"}</span>
+                  <span className="font-bold text-[#F4B400] text-sm sm:text-base">{locale === "ml" ? "ഡിസം. 31" : "Dec 31"}</span>
                 </div>
               </div>
             </div>

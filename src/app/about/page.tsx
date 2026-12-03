@@ -21,8 +21,8 @@ export default function AboutPage() {
         en: "Inception of Spiritual Seva Mission",
       },
       desc: {
-        ml: "കൊല്ലം നീണ്ടകരയിൽ ചെറിയ കൂട്ടായ്മയായി അന്നദാനവും സത്സംഗങ്ങളും ആരംഭിച്ചു.",
-        en: "Commenced modest grassroots community prayer satsangs and weekly annadanam in Neendakara.",
+        ml: "കൊല്ലത്ത് ആത്മീയ സത്സംഗങ്ങളും സാമൂഹിക ഭക്ഷണ-ജീവകാരുണ്യ സേവന പ്രവർത്തനങ്ങളും ആരംഭിച്ചു.",
+        en: "Commenced grassroots community prayer satsangs, meal seva, and charitable initiatives in Kollam.",
       },
     },
     {
@@ -32,8 +32,8 @@ export default function AboutPage() {
         en: "Official Trust Registration (25 Dec 2015)",
       },
       desc: {
-        ml: "കൃഷ്ണായനം ആത്മീയ ചാരിറ്റബിൾ ട്രസ്റ്റ് എന്ന പേരിൽ നിയമപരമായി രജിസ്റ്റർ ചെയ്തു.",
-        en: "Officially registered as Krishnayanam Spiritual & Charitable Trust with broader humanitarian mandates.",
+        ml: "കൃഷ്ണായനം സ്പിരിച്വൽ ആന്റ് ചാരിറ്റി ഓർഗനൈസേഷൻ എന്ന പേരിൽ നിയമപരമായി രജിസ്റ്റർ ചെയ്തു.",
+        en: "Officially registered as Krishnayanam Spiritual & Charity Organisation with broader humanitarian mandates.",
       },
     },
     {
@@ -59,14 +59,25 @@ export default function AboutPage() {
       },
     },
     {
-      year: "2026",
+      year: "2024",
       title: {
-        ml: "പഞ്ചമഹായജ്ഞം - വിശ്വ ശാന്തി യജ്ഞം",
-        en: "Panchamahayagam Conclave (19-23 Nov 2026)",
+        ml: "ശ്രീസൂക്ത യോഗം (2024)",
+        en: "Sree Sooktha Yogam (2024)",
       },
       desc: {
-        ml: "കൊല്ലൂർ മൂകാംബിക തന്ത്രിയുടെ മുഖ്യ കാർമ്മികത്വത്തിൽ അഞ്ച് മഹാ യജ്ഞങ്ങൾ ഒരൊറ്റ വേദിയിൽ.",
-        en: "Historic spiritual milestone uniting 5 monumental Vedic Yagas under Dr. Ramachandra Adiga.",
+        ml: "2024-ൽ കൃഷ്ണായനത്തിന്റെ ആഭിമുഖ്യത്തിൽ ഭക്തിനിർഭരമായി ശ്രീസൂക്ത യോഗം നടന്നു.",
+        en: "Successfully conducted the sacred Sree Sooktha Yogam spiritual conclave in 2024.",
+      },
+    },
+    {
+      year: "2026",
+      title: {
+        ml: "പഞ്ചമഹായാഗം (2026)",
+        en: "Panchamahayagam (2026)",
+      },
+      desc: {
+        ml: "2026-ൽ കൃഷ്ണായനത്തിന്റെ ആഭിമുഖ്യത്തിൽ പഞ്ചമഹായാഗം നടന്നു.",
+        en: "Successfully conducted the historic Panchamahayagam spiritual conclave in 2026.",
       },
     },
   ];
@@ -107,8 +118,8 @@ export default function AboutPage() {
 
             <p className="text-base text-[#525252] dark:text-[#B3B0A6] leading-relaxed">
               {locale === "ml"
-                ? "ഇന്ന് നിത്യ അന്നദാനം, സൗജന്യ മെഡിക്കൽ ക്യാമ്പുകൾ, യുവജനങ്ങൾക്കായുള്ള വിജ്ഞാന മത്സരങ്ങൾ, ക്ഷേത്രകലകളുടെ പ്രോത്സാഹനം, വേദ തന്ത്ര യജ്ഞങ്ങൾ എന്നിവയിലൂടെ ആയിരക്കണക്കിന് ആളുകളിലേക്ക് കൃഷ്ണായനത്തിന്റെ തണൽ വ്യാപിച്ചിരിക്കുന്നു."
-                : "Today, Krishnayanam has touched tens of thousands of lives through uninterrupted daily Annadanam, multi-specialty medical clinics, youth scholastic quiz festivals, and historic Vedic conclaves."}
+                ? "ഇന്ന് ജീവകാരുണ്യ ഭക്ഷണ സേവനങ്ങൾ, സൗജന്യ മെഡിക്കൽ ക്യാമ്പുകൾ, യുവജനങ്ങൾക്കായുള്ള വിജ്ഞാന മത്സരങ്ങൾ, തീർത്ഥയാത്രകൾ, 2024-ലെ ശ്രീസൂക്ത യോഗവും 2026-ലെ പഞ്ചമഹായാഗവും പോലുള്ള ആത്മീയ യജ്ഞങ്ങൾ എന്നിവയിലൂടെ ആയിരക്കണക്കിന് ആളുകളിലേക്ക് കൃഷ്ണായനത്തിന്റെ തണൽ വ്യാപിച്ചിരിക്കുന്നു."
+                : "Today, Krishnayanam has touched thousands of lives through community charity and meal seva, multi-specialty medical clinics, youth scholastic quiz festivals, sacred pilgrimages, and spiritual conclaves such as Sree Sooktha Yogam (2024) and Panchamahayagam (2026)."}
             </p>
 
             <div className="pt-4 grid grid-cols-2 gap-4">

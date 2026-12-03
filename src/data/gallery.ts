@@ -2,8 +2,8 @@ import { GalleryItem, VideoItem } from "@/types";
 
 export const galleryCategories = [
   { id: "all", label: { ml: "എല്ലാം", en: "All Moments" } },
-  { id: "panchamahayagam", label: { ml: "പഞ്ചമഹായജ്ഞം", en: "Panchamahayagam" } },
-  { id: "annadanam", label: { ml: "അന്നദാനം", en: "Annadanam Seva" } },
+  { id: "yagam", label: { ml: "വൈദിക യാഗങ്ങൾ", en: "Sacred Yagas" } },
+  { id: "charity", label: { ml: "ജീവകാരുണ്യം", en: "Charity Seva" } },
   { id: "medical_camp", label: { ml: "മെഡിക്കൽ ക്യാമ്പുകൾ", en: "Healthcare Camps" } },
   { id: "cultural", label: { ml: "സാംസ്കാരികം & വാർഷികം", en: "Cultural Events" } },
   { id: "theerthayathra", label: { ml: "തീർത്ഥ യാത്രകൾ", en: "Pilgrim Journeys" } },
@@ -13,45 +13,60 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "gal-1",
     title: {
-      ml: "പഞ്ചമഹായജ്ഞ വേദിയുടെ ആത്മീയ ദീപ്തി",
-      en: "Radiance of the Consecrated Yagashala",
+      ml: "പഞ്ചമഹായാഗം 2026 - ആത്മീയ ദീപ്തി",
+      en: "Panchamahayagam 2026 - Sacred Flame",
     },
-    category: "panchamahayagam",
-    categoryLabel: { ml: "പഞ്ചമഹായജ്ഞം", en: "Panchamahayagam" },
+    category: "yagam",
+    categoryLabel: { ml: "വൈദിക യാഗം", en: "Sacred Yagam" },
     imageUrl: "https://images.unsplash.com/photo-1608755728617-aefab37d2edd?auto=format&fit=crop&w=1200&q=80",
     caption: {
-      ml: "യാഗശാലയിൽ അഗ്നിഹോത്രവും വേദമന്ത്രാലപനവും നടക്കുന്നു.",
-      en: "Sacred flames rising during the Vedic chanting in the consecrated yagashala.",
+      ml: "2026-ൽ നടന്ന പഞ്ചമഹായാഗത്തിൽ നിന്നുള്ള ആത്മീയ ദൃശ്യം.",
+      en: "Sacred flames and Vedic chanting during Panchamahayagam 2026.",
     },
-    year: 2025,
+    year: 2026,
   },
   {
     id: "gal-2",
     title: {
-      ml: "അന്നപൂർണ്ണ സേവനം - സ്നേഹത്തോടെ വിളമ്പിയ അന്നദാനം",
-      en: "Annadanam Seva - Nourishing Devotees",
+      ml: "സാത്വിക ഭക്ഷണ സേവനവും ജീവകാരുണ്യ പ്രവർത്തനങ്ങളും",
+      en: "Community Charity & Satvik Meal Seva",
     },
-    category: "annadanam",
-    categoryLabel: { ml: "അന്നദാനം", en: "Annadanam" },
+    category: "charity",
+    categoryLabel: { ml: "ജീവകാരുണ്യം", en: "Charity Seva" },
     imageUrl: "https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=1200&q=80",
     caption: {
-      ml: "ആയിരക്കണക്കിന് ഭക്തജനങ്ങൾക്ക് തൂശനിലയിൽ വിളമ്പിയ സാത്വിക സദ്യ.",
-      en: "Satvik meals served on fresh plantain leaves to thousands of visiting pilgrims.",
+      ml: "നിർദ്ധന കുടുംബങ്ങൾക്കും ഭക്തജനങ്ങൾക്കും സ്നേഹപൂർവ്വം വിളമ്പിയ സാത്വിക സദ്യ.",
+      en: "Satvik meals served with love and devotion to community members and devotees.",
     },
     year: 2025,
   },
   {
+    id: "gal-6",
+    title: {
+      ml: "ശ്രീസൂക്ത യോഗം 2024 - ദീപാരാധനയും നാമജപവും",
+      en: "Sree Sooktha Yogam 2024 - Deeparadhana & Chanting",
+    },
+    category: "yagam",
+    categoryLabel: { ml: "വൈദിക യോഗം", en: "Sacred Yogam" },
+    imageUrl: "https://images.unsplash.com/photo-1545239351-ef35f43d514b?auto=format&fit=crop&w=1200&q=80",
+    caption: {
+      ml: "2024-ൽ നടന്ന ശ്രീസൂക്ത യോഗത്തിലെ സമൂഹ നാമജപവും ദീപാരാധനയും.",
+      en: "Collective devotional prayer and oil lamp illumination during Sree Sooktha Yogam 2024.",
+    },
+    year: 2024,
+  },
+  {
     id: "gal-3",
     title: {
-      ml: "സൗജന്യ നേത്ര പരിശോധനാ ക്യാമ്പ്, നീണ്ടകര",
-      en: "Free Eye Care Diagnostics at Neendakara",
+      ml: "സൗജന്യ നേത്ര പരിശോധനാ ക്യാമ്പ്",
+      en: "Free Eye Care Diagnostics Camp",
     },
     category: "medical_camp",
     categoryLabel: { ml: "മെഡിക്കൽ ക്യാമ്പുകൾ", en: "Medical Camps" },
     imageUrl: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80",
     caption: {
-      ml: "തീരദേശത്തെ മുതിർന്ന പൗരന്മാർക്ക് സ്പെഷ്യലിസ്റ്റ് ഡോക്ടർമാരുടെ പരിശോധന.",
-      en: "Specialist consultations and vision screenings provided to elderly coastal residents.",
+      ml: "മുതിർന്ന പൗരന്മാർക്ക് സ്പെഷ്യലിസ്റ്റ് ഡോക്ടർമാരുടെ പരിശോധന.",
+      en: "Specialist consultations and vision screenings provided to elderly community residents.",
     },
     year: 2024,
   },
@@ -86,27 +101,12 @@ export const galleryItems: GalleryItem[] = [
     year: 2024,
   },
   {
-    id: "gal-6",
-    title: {
-      ml: "സാന്ധ്യ ദീപാരാധനയും സമൂഹ നാമജപവും",
-      en: "Evening Deeparadhana & Collective Chanting",
-    },
-    category: "panchamahayagam",
-    categoryLabel: { ml: "പഞ്ചമഹായജ്ഞം", en: "Panchamahayagam" },
-    imageUrl: "https://images.unsplash.com/photo-1545239351-ef35f43d514b?auto=format&fit=crop&w=1200&q=80",
-    caption: {
-      ml: "നൂറുകണക്കിന് നിലവിളക്കുകൾ തെളിയിച്ച് നടത്തിയ മഹാ ദീപാരാധന.",
-      en: "Illuminating hundreds of traditional brass oil lamps during the collective prayer.",
-    },
-    year: 2025,
-  },
-  {
     id: "gal-7",
     title: {
       ml: "വിദ്യാർത്ഥികൾക്കായി പുസ്തക വിതരണം",
       en: "Educational Book Distribution for Students",
     },
-    category: "annadanam",
+    category: "charity",
     categoryLabel: { ml: "ചാരിറ്റി", en: "Charity" },
     imageUrl: "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1200&q=80",
     caption: {
@@ -136,10 +136,10 @@ export const youtubeVideos: VideoItem[] = [
   {
     id: "vid-1",
     title: {
-      ml: "പഞ്ചമഹായജ്ഞം - തന്ത്രി ഡോ. രാമചന്ദ്ര അഡിഗയുടെ അനുഗ്രഹ പ്രഭാഷണം",
-      en: "Panchamahayagam - Blessings Address by Tantri Dr. Ramachandra Adiga",
+      ml: "കൃഷ്ണായനം വൈദിക സത്സംഗവും പ്രഭാഷണവും",
+      en: "Krishnayanam Vedic Satsang & Spiritual Discourse",
     },
-    youtubeId: "dQw4w9WgXcQ", // Standard embed placeholder for channel @krishnayanamyagamyogamnjanam
+    youtubeId: "dQw4w9WgXcQ",
     thumbnail: "https://images.unsplash.com/photo-1608755728617-aefab37d2edd?auto=format&fit=crop&w=800&q=80",
     duration: "24:18",
   },

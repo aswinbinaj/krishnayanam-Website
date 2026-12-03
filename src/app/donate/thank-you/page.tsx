@@ -30,7 +30,7 @@ export default function DonateThankYouPage() {
         setDonationData({
           amount: 1000,
           donorName: "Bhakta Devotee",
-          purpose: "panchamahayagam",
+          purpose: "general",
           date: new Date().toLocaleDateString(),
           referenceNo: "DON-928174",
         });
@@ -57,8 +57,8 @@ export default function DonateThankYouPage() {
             </h1>
             <p className="text-sm text-[#525252] dark:text-[#B3B0A6] max-w-md mx-auto">
               {locale === "ml"
-                ? "നിങ്ങളുടെ സമർപ്പണം വിശക്കുന്നവർക്ക് അന്നമായും, ആതുരർക്ക് വൈദ്യസഹായമായും, സനാതന ധർമ്മ സംരക്ഷണമായും മാറും."
-                : "Your generous contribution brings daily sustenance, free healthcare, and sustains our sacred Vedic missions."}
+                ? "നിങ്ങളുടെ സമർപ്പണം ആതുരർക്ക് വൈദ്യസഹായമായും, വിദ്യാഭ്യാസ പിന്തുണയായും, സനാതന ധർമ്മ സംരക്ഷണമായും മാറും."
+                : "Your generous contribution supports free healthcare camps, youth education, and our sacred spiritual missions."}
             </p>
           </div>
 
@@ -102,10 +102,10 @@ export default function DonateThankYouPage() {
             </Link>
 
             <Link
-              href="/panchamahayagam"
+              href="/programs"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-xs sm:text-sm font-semibold border border-[#1A1A1A]/15 dark:border-white/15 hover:bg-black/5 dark:hover:bg-white/5 transition-colors"
             >
-              <span>{t.common.joinPanchamahayagam}</span>
+              <span>{t.nav.programs}</span>
             </Link>
           </div>
         </div>

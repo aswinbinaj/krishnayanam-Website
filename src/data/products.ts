@@ -13,10 +13,10 @@ export const productCategories = [
 export const productsData: Product[] = [
   {
     id: "prod-1",
-    slug: "panchamahayagam-special-bhasmam",
+    slug: "consecrated-temple-bhasmam",
     name: {
-      ml: "പഞ്ചമഹായജ്ഞ പവിത്ര ഭസ്മം (സവിശേഷ പ്രസാദം)",
-      en: "Panchamahayagam Consecrated Bhasmam (Sacred Ash)",
+      ml: "പവിത്ര ക്ഷേത്ര ഭസ്മം (സവിശേഷ പ്രസാദം)",
+      en: "Consecrated Temple Bhasmam (Sacred Ash)",
     },
     price: 150,
     compareAtPrice: 200,
@@ -318,10 +318,10 @@ export const productsData: Product[] = [
   },
   {
     id: "prod-8",
-    slug: "panchamahayagam-chants-vedic-audio-pen-drive",
+    slug: "sacred-vedic-chants-audio-pen-drive",
     name: {
-      ml: "പഞ്ചമഹായജ്ഞ വേദമന്ത്രങ്ങൾ & സ്തോത്രമാല (ഓഡിയോ ആൽബം)",
-      en: "Panchamahayagam Sacred Chants & Vedic Stotras (Lossless Audio USB)",
+      ml: "വേദമന്ത്രങ്ങൾ & സ്തോത്രമാല (ഓഡിയോ ആൽബം)",
+      en: "Sacred Chants & Vedic Stotras (Lossless Audio USB)",
     },
     price: 499,
     compareAtPrice: 650,
@@ -544,27 +544,27 @@ export const productsData: Product[] = [
       en: "Specially consecrated in the Saraswathi fire oblations for student memory, concentration, and wisdom.",
     },
     longDescription: {
-      ml: "പഞ്ചമഹായാഗത്തിലെ ധാരണാ സരസ്വതി യജ്ഞാഗ്നിയിൽ മന്ത്രജപത്തോടെ സമർപ്പിച്ചു പൂജിച്ച ശുദ്ധ നാടൻ പശുവിൻ നെയ്യ്. പഠനത്തിൽ ശ്രദ്ധയും ഓർമ്മശക്തിയും വർദ്ധിപ്പിക്കാൻ നിത്യവും തുളസി ഇലയോടൊപ്പം സേവിക്കാം.",
-      en: "Consecrated pure Desi cow ghee energized during the Saraswathi Yagam with sacred Vedic mantras. Ideal for daily morning consumption for students.",
+      ml: "പവിത്രമായ സരസ്വതി മന്ത്രജപത്തോടെ പൂജിച്ച ശുദ്ധ നാടൻ പശുവിൻ നെയ്യ്. പഠനത്തിൽ ശ്രദ്ധയും ഓർമ്മശക്തിയും വർദ്ധിപ്പിക്കാൻ നിത്യവും തുളസി ഇലയോടൊപ്പം സേവിക്കാം.",
+      en: "Consecrated pure Desi cow ghee energized with sacred Saraswathi mantras. Ideal for daily morning consumption for students.",
     },
     inStock: true,
     stockCount: 500,
-    tags: ["saraswathi", "ghee", "students", "panchamahayagam", "prasadam"],
+    tags: ["saraswathi", "ghee", "students", "prasadam"],
     details: [
-      { label: { ml: "പൂജിച്ചത്", en: "Consecration" }, value: { ml: "സരസ്വതി യാഗം", en: "Saraswathi Yagam" } },
+      { label: { ml: "പൂജിച്ചത്", en: "Consecration" }, value: { ml: "സരസ്വതി പൂജ", en: "Saraswathi Pooja" } },
       { label: { ml: "ഉള്ളടക്കം", en: "Contents" }, value: { ml: "ശുദ്ധ നാടൻ പശുവിൻ നെയ്യ്", en: "Pure Desi Cow Ghee" } },
     ],
     shippingInfo: {
-      ml: "യാഗശാലയിൽ നേരിട്ടോ തപാലിലൂടെയോ ലഭ്യമാണ്.",
-      en: "Available at Yagashala sanctum or dispatched by post.",
+      ml: "ആശ്രമത്തിൽ നേരിട്ടോ തപാലിലൂടെയോ ലഭ്യമാണ്.",
+      en: "Available at the center or dispatched by post.",
     },
   },
   {
     id: "prod-yaga-rudraksha-mala",
-    slug: "poojicha-rudraksha-mala-panchamahayagam",
+    slug: "poojicha-rudraksha-mala",
     name: {
-      ml: "പഞ്ചമഹായാഗത്തിൽ പൂജിച്ച രുദ്രാക്ഷമാല",
-      en: "Consecrated Rudraksha Mala (Panchamahayagam)",
+      ml: "പൂജിച്ച രുദ്രാക്ഷമാല",
+      en: "Consecrated Rudraksha Mala",
     },
     price: 400,
     compareAtPrice: 550,
@@ -579,16 +579,16 @@ export const productsData: Product[] = [
       "https://images.unsplash.com/photo-1608755728617-aefab37d2edd?auto=format&fit=crop&w=800&q=80",
     ],
     shortDescription: {
-      ml: "രുദ്രയാഗത്തിലും നവഗ്രഹയാഗത്തിലും വെച്ച് പ്രത്യേകം പൂജിച്ച നാച്ചുറൽ രുദ്രാക്ഷമാല.",
-      en: "Natural sacred Rudraksha beads mala energized through Maha Rudra fire ceremonies.",
+      ml: "രുദ്രമന്ത്രങ്ങളാൽ പ്രത്യേകം പൂജിച്ച നാച്ചുറൽ രുദ്രാക്ഷമാല.",
+      en: "Natural sacred Rudraksha beads mala energized through Vedic Rudra ceremonies.",
     },
     longDescription: {
-      ml: "ഭഗവാൻ പരമശിവന്റെ പ്രീതിക്കായി രുദ്രയാഗത്തിലെ 121 ആവർത്തി രുദ്രമന്ത്രങ്ങളാൽ സവിശേഷമായി പൂജിച്ചു സിദ്ധിവരുത്തിയത്.",
-      en: "Sanctified amidst continuous Sri Rudram chantings and ghee oblations during the 5 days of Panchamahayagam.",
+      ml: "ഭഗവാൻ പരമശിവന്റെ പ്രീതിക്കായി രുദ്രമന്ത്രങ്ങളാൽ സവിശേഷമായി പൂജിച്ചു സിദ്ധിവരുത്തിയത്.",
+      en: "Sanctified amidst continuous Sri Rudram chantings and traditional Vedic offerings.",
     },
     inStock: true,
     stockCount: 120,
-    tags: ["rudraksha", "mala", "panchamahayagam", "shiva"],
+    tags: ["rudraksha", "mala", "shiva"],
     details: [
       { label: { ml: "മണികൾ", en: "Beads" }, value: { ml: "108 മണികൾ", en: "108 Sacred Beads" } },
       { label: { ml: "പൂജിച്ചത്", en: "Consecration" }, value: { ml: "രുദ്രയാഗം", en: "Rudra Yagam" } },

@@ -17,7 +17,7 @@ import {
   Info,
   Sparkles,
   Calendar,
-  Flame,
+  Trophy,
   Image as ImageIcon,
   PhoneCall,
   Phone,
@@ -64,11 +64,11 @@ export const Header: React.FC = () => {
     };
   }, [mobileMenuOpen]);
 
-  const navLinks = [
+  const navLinks: { href: string; label: string; icon: React.ComponentType<{ className?: string }>; highlight?: boolean }[] = [
     { href: "/about", label: t.nav.about, icon: Info },
     { href: "/programs", label: t.nav.programs, icon: Sparkles },
     { href: "/events", label: t.nav.events, icon: Calendar },
-    { href: "/panchamahayagam", label: t.nav.panchamahayagam, icon: Flame, highlight: true },
+    { href: "/quest", label: t.nav.quest, icon: Trophy },
     { href: "/store", label: t.nav.store, icon: ShoppingBag },
     { href: "/gallery", label: t.nav.gallery, icon: ImageIcon },
     { href: "/contact", label: t.nav.contact, icon: PhoneCall },

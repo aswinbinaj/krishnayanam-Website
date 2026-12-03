@@ -40,11 +40,11 @@ export default function NotFound() {
           </Link>
 
           <Link
-            href="/panchamahayagam"
+            href="/programs"
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl text-xs sm:text-sm font-semibold border border-[#1A1A1A]/15 dark:border-white/15 hover:bg-black/5 dark:hover:bg-white/5 transition-colors"
           >
             <Compass className="w-4 h-4" />
-            <span>പഞ്ചമഹായജ്ഞം 2026</span>
+            <span>പദ്ധതികൾ / Programs</span>
           </Link>
         </div>
       </div>

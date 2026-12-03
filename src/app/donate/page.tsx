@@ -52,10 +52,10 @@ export default function DonatePage() {
 
   const purposes = [
     { id: "general", label: { ml: "പൊതുവായ ജീവകാരുണ്യ പ്രവർത്തനം", en: "General Spiritual & Charity Fund" } },
-    { id: "panchamahayagam", label: { ml: "പഞ്ചമഹായജ്ഞം 2026 സമർപ്പണം", en: "Panchamahayagam 2026 Seva" } },
-    { id: "annadanam", label: { ml: "നിത്യ അന്നദാന സേവനം (ഭക്ഷണ വിതരണം)", en: "Nitya Annadanam (Food for Devotees)" } },
+    { id: "charity_seva", label: { ml: "ജീവകാരുണ്യ & ഭക്ഷണ സേവനം", en: "Charity & Food Seva Support" } },
     { id: "medical_camp", label: { ml: "സൗജന്യ മെഡിക്കൽ & നേത്ര ക്യാമ്പ്", en: "Free Medical & Eye Healthcare Camps" } },
     { id: "education", label: { ml: "വിദ്യാഭ്യാസ സഹായവും ക്വിസ് സ്കോളർഷിപ്പും", en: "Youth Education & Quiz Scholarships" } },
+    { id: "pilgrimage", label: { ml: "തീർത്ഥാടനവും ആത്മീയ സത്സംഗങ്ങളും", en: "Sacred Pilgrimages & Spiritual Satsangs" } },
   ];
 
   const {
@@ -67,7 +67,7 @@ export default function DonatePage() {
     resolver: zodResolver(donateSchema),
     defaultValues: {
       amount: 1000,
-      purpose: "panchamahayagam",
+      purpose: "general",
       frequency: "one_time",
       isAnonymous: false,
     },

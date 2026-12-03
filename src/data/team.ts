@@ -59,14 +59,14 @@ export const teamData: TeamMember[] = [
       en: "Jyothilakshmi P.",
     },
     role: {
-      ml: "ജനറൽ സെക്രട്ടറി & അന്നപൂർണ്ണ സേവാ കൺവീനർ",
-      en: "General Secretary & Annapoorna Seva Convenor",
+      ml: "ജനറൽ സെക്രട്ടറി & സേവാ കൺവീനർ",
+      en: "General Secretary & Seva Convenor",
     },
     category: "trustee",
     image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80",
     bio: {
-      ml: "നിത്യ അന്നദാന പദ്ധതികളുടെ ഏകോപനവും ട്രസ്റ്റിന്റെ ദൈനംദിന സാമൂഹിക ക്ഷേമ പ്രവർത്തനങ്ങളും നിർവ്വഹിക്കുന്നു.",
-      en: "Supervises daily food relief operations, women empowerment workshops, and volunteer logistics.",
+      ml: "ജീവകാരുണ്യ പദ്ധതികളുടെ ഏകോപനവും ട്രസ്റ്റിന്റെ ദൈനംദിന സാമൂഹിക ക്ഷേമ പ്രവർത്തനങ്ങളും നിർവ്വഹിക്കുന്നു.",
+      en: "Supervises community welfare operations, outreach initiatives, and volunteer logistics.",
     },
   },
   {

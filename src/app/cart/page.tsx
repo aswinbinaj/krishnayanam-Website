@@ -35,7 +35,7 @@ export default function CartPage() {
     e.preventDefault();
     if (!couponCode.trim()) return;
 
-    if (couponCode.toUpperCase() === "YAGAM2026" || couponCode.toUpperCase() === "KRISHNA") {
+    if (couponCode.toUpperCase() === "KRISHNA") {
       const discount = Math.round(subtotal * 0.1);
       setDiscountAmount(discount);
       setCouponApplied(true);
@@ -47,7 +47,7 @@ export default function CartPage() {
       );
     } else {
       showToast(
-        locale === "ml" ? "സാധുതയില്ലാത്ത കൂപ്പൺ കോഡ് (Try: YAGAM2026)" : "Invalid coupon code (Try: YAGAM2026)",
+        locale === "ml" ? "സാധുതയില്ലാത്ത കൂപ്പൺ കോഡ് (Try: KRISHNA)" : "Invalid coupon code (Try: KRISHNA)",
         "error"
       );
     }
@@ -191,7 +191,7 @@ export default function CartPage() {
                       type="text"
                       value={couponCode}
                       onChange={(e) => setCouponCode(e.target.value)}
-                      placeholder="e.g. YAGAM2026"
+                      placeholder="e.g. KRISHNA"
                       className="w-full pl-9 pr-3 py-2 text-xs uppercase font-mono rounded-xl border border-[#1A1A1A]/15 dark:border-white/15 bg-white dark:bg-black/40 focus:outline-none focus:border-[#3E7D32]"
                     />
                   </div>
@@ -204,7 +204,7 @@ export default function CartPage() {
                 </div>
                 {couponApplied && (
                   <span className="text-[11px] text-[#3E7D32] font-semibold block">
-                    ✓ YAGAM2026 (10% Discount applied)
+                    ✓ KRISHNA (10% Discount applied)
                   </span>
                 )}
               </form>
