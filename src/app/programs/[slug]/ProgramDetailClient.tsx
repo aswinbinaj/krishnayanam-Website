@@ -88,7 +88,7 @@ export default function ProgramDetailClient({ slug }: { slug: string }) {
               <h3 className="font-heading text-xl sm:text-2xl font-bold text-[#1A1A1A] dark:text-[#F6F4EE]">
                 {locale === "ml" ? "സവിശേഷതകൾ" : "Key Highlights"}
               </h3>
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 {program.keyHighlights[locale].map((hl, i) => (
                   <div
                     key={i}

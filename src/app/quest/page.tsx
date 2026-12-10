@@ -30,6 +30,8 @@ import {
   BookOpen,
   ArrowRight,
   ShieldAlert,
+  Scale,
+  FileCheck2,
 } from "lucide-react";
 
 const questSchema = z.object({
@@ -80,7 +82,7 @@ export default function QuestPage() {
     <div className="flex flex-col min-h-screen bg-[#111210] text-[#F6F4EE]">
       {/* Page Hero */}
       <PageHero
-        badge={locale === "ml" ? "ഓൺലൈൻ പൊതുവിജ്ഞാന മത്സരം • സമ്മാനം ₹3 ലക്ഷത്തിലധികം" : "Statewide Mobile Online Quiz • ₹3 Lakhs+ Prizes"}
+        badge={locale === "ml" ? "ഓൺലൈൻ പൊതുവിജ്ഞാന മത്സരം • സമ്മാനം ₹3 ലക്ഷത്തിലധികം" : "Statewide Online Quiz • ₹3 Lakhs+ Prizes"}
         title={getLocalized(questData.title)}
         subtitle={getLocalized(questData.tagline)}
         breadcrumbs={[{ label: locale === "ml" ? "നോളജ് ക്വസ്റ്റ്" : "Knowledge Quest" }]}
@@ -102,8 +104,12 @@ export default function QuestPage() {
         {/* Quick Highlights Bar */}
         <div className="flex flex-wrap items-center gap-2 sm:gap-3 mt-6">
           <div className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white/[0.06] border border-white/10 text-xs font-semibold">
-            <Clock className="w-3.5 h-3.5 text-[#F4B400]" />
-            <span>100 {locale === "ml" ? "ചോദ്യങ്ങൾ" : "Questions"} | 1 {locale === "ml" ? "മണിക്കൂർ" : "Hour"}</span>
+            <BookOpen className="w-3.5 h-3.5 text-[#F4B400]" />
+            <span>
+              {locale === "ml"
+                ? "Cat 1 & 2: 500 ചോദ്യങ്ങൾ | Cat 3: 1000 ചോദ്യങ്ങൾ"
+                : "Cat 1 & 2: 500 Qns | Cat 3: 1,000 Qns"}
+            </span>
           </div>
 
           <div className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white/[0.06] border border-white/10 text-xs font-semibold">
@@ -122,6 +128,14 @@ export default function QuestPage() {
           >
             <span>{locale === "ml" ? "ഇപ്പോൾ രജിസ്റ്റർ ചെയ്യാം" : "Register Now"}</span>
             <ArrowRight className="w-4 h-4" />
+          </a>
+
+          <a
+            href="#exam-rules"
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-red-950/70 hover:bg-red-900/80 text-red-100 border border-red-500/60 shadow-md transition-all active:scale-95"
+          >
+            <ShieldAlert className="w-4 h-4 text-red-400" />
+            <span>{locale === "ml" ? "പരീക്ഷാ നിയമങ്ങൾ വായിക്കുക" : "Exam Rules & Warnings"}</span>
           </a>
         </div>
       </PageHero>
@@ -161,6 +175,12 @@ export default function QuestPage() {
                 <h3 className="font-heading text-xl sm:text-2xl font-bold text-[#F6F4EE] mb-2">
                   {getLocalized(cat.name)}
                 </h3>
+                <div className="mb-3 inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-[#3E7D32]/20 border border-[#3E7D32]/40 text-xs font-bold text-[#F6F4EE]">
+                  <BookOpen className="w-3.5 h-3.5 text-[#F4B400]" />
+                  <span>
+                    {cat.questionsCount.toLocaleString()} {locale === "ml" ? "ചോദ്യങ്ങൾ (MCQ)" : "MCQ Questions"}
+                  </span>
+                </div>
                 <p className="text-xs text-[#DDD9CE] font-medium mb-6 p-2.5 rounded-xl bg-white/[0.04] border border-white/[0.06]">
                   🎯 {getLocalized(cat.targetGroup)}
                 </p>
@@ -253,13 +273,13 @@ export default function QuestPage() {
           preTitle={locale === "ml" ? "പരീക്ഷാ സിലബസ്" : "Exam Syllabus"}
           title={
             locale === "ml"
-              ? "പരീക്ഷാ വിഷയങ്ങൾ (100 ചോദ്യങ്ങൾ)"
-              : "Syllabus Breakdown (100 Questions across 11 Topics)"
+              ? "പരീക്ഷാ വിഷയങ്ങൾ (11 വിഷയങ്ങൾ)"
+              : "Syllabus Breakdown Across 11 Topics"
           }
           subtitle={
             locale === "ml"
-              ? "പൊതുവിജ്ഞാനത്തെ അടിസ്ഥാനമാക്കി 11 വിഷയങ്ങളിൽ നിന്നായി 100 ചോദ്യങ്ങൾ."
-              : "1 hour examination covering Kerala, history, science, philosophy, civics, and culture."
+              ? "Category 1: 500 ചോദ്യങ്ങൾ • Category 2: 500 ചോദ്യങ്ങൾ • Category 3: 1000 ചോദ്യങ്ങൾ (11 വിഷയങ്ങളിൽ നിന്ന്)."
+              : "Category 1: 500 Questions • Category 2: 500 Questions • Category 3: 1,000 Questions across 11 topics."
           }
         />
 
@@ -267,9 +287,9 @@ export default function QuestPage() {
           {questData.syllabusTopics.map((topic) => (
             <div
               key={topic.number}
-              className="p-4 rounded-xl bg-[#181916] border border-white/10 flex items-center justify-between"
+              className="p-4 rounded-xl bg-[#181916] border border-white/10 flex items-center justify-between gap-2"
             >
-              <div className="flex items-center gap-3">
+              <div className="flex items-center gap-3 min-w-0">
                 <span className="w-6 h-6 rounded-md bg-white/[0.08] text-[11px] font-bold text-[#F4B400] flex items-center justify-center shrink-0">
                   {topic.number}
                 </span>
@@ -277,8 +297,8 @@ export default function QuestPage() {
                   {getLocalized(topic.name)}
                 </span>
               </div>
-              <span className="px-2.5 py-1 rounded-full text-xs font-bold bg-[#F4B400]/15 text-[#F4B400] border border-[#F4B400]/30 shrink-0">
-                {topic.questionsCount} {locale === "ml" ? "ചോദ്യം" : "Qns"}
+              <span className="px-2.5 py-1 rounded-full text-[11px] font-bold bg-[#F4B400]/15 text-[#F4B400] border border-[#F4B400]/30 shrink-0 whitespace-nowrap">
+                {topic.c1c2Questions} / {topic.c3Questions} {locale === "ml" ? "ചോദ്യം" : "Qns"}
               </span>
             </div>
           ))}
@@ -287,33 +307,126 @@ export default function QuestPage() {
         <div className="mt-6 p-4 rounded-xl bg-black/40 border border-white/10 flex flex-wrap items-center justify-between gap-4 text-xs font-semibold text-[#DDD9CE]">
           <div className="flex items-center gap-2">
             <CheckCircle className="w-4 h-4 text-[#3E7D32]" />
-            <span>{locale === "ml" ? "ആകെ: 100 ചോദ്യങ്ങൾ" : "Total: 100 Questions"}</span>
+            <span>
+              {locale === "ml"
+                ? "Cat 1: 500 ചോദ്യങ്ങൾ | Cat 2: 500 ചോദ്യങ്ങൾ | Cat 3: 1000 ചോദ്യങ്ങൾ"
+                : "Cat 1: 500 Qns | Cat 2: 500 Qns | Cat 3: 1,000 Qns"}
+            </span>
           </div>
           <div className="flex items-center gap-2">
             <Clock className="w-4 h-4 text-[#F4B400]" />
-            <span>{locale === "ml" ? "സമയം: 1 മണിക്കൂർ (60 മിനിറ്റ്)" : "Duration: 60 Minutes"}</span>
+            <span>{locale === "ml" ? "MCQ പരീക്ഷ • 1/3 നെഗറ്റീവ് മാർക്ക്" : "MCQ Format • 1/3 Negative Mark"}</span>
           </div>
           <div className="flex items-center gap-2">
             <Smartphone className="w-4 h-4 text-[#3E7D32]" />
-            <span>{locale === "ml" ? "മൊബൈൽ വഴി ഓൺലൈൻ പരീക്ഷ" : "Online on Mobile Phone"}</span>
+            <span>{locale === "ml" ? "ഓൺലൈൻ പരീക്ഷ (മൊബൈൽ / കമ്പ്യൂട്ടർ / ടാബ്‌ലെറ്റ്)" : "Online Exam (Mobile / Desktop / Tablet)"}</span>
           </div>
         </div>
       </section>
 
-      {/* Key Guidelines */}
-      <section className="py-14 sm:py-20 bg-[#141512] border-y border-white/[0.08]">
+      {/* Key Guidelines & Strict Examination Rules */}
+      <section id="exam-rules" className="py-14 sm:py-20 bg-[#141512] border-y border-white/[0.08]">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
-            preTitle="Instructions"
-            title={locale === "ml" ? "പ്രധാന നിർദേശങ്ങൾ" : "Key Examination Guidelines"}
+            preTitle={locale === "ml" ? "നിയമങ്ങളും നിർദേശങ്ങളും" : "Exam Rules & Regulations"}
+            title={locale === "ml" ? "പ്രധാന പരീക്ഷാ നിയമങ്ങളും നിർദേശങ്ങളും" : "Mandatory Examination Rules & Guidelines"}
             subtitle={
               locale === "ml"
-                ? "പരീക്ഷയിൽ പങ്കെടുക്കുന്ന എല്ലാ സ്ഥാനാർത്ഥികളും ശ്രദ്ധിക്കേണ്ട കാര്യങ്ങൾ."
-                : "Essential instructions regarding timing, hall credentials, negative marking, and centers."
+                ? "പരീക്ഷാ പോർട്ടലിൽ ലോഗിൻ ചെയ്യുന്നതിന് മുൻപ് എല്ലാ സ്ഥാനാർത്ഥികളും താഴെ പറയുന്ന നിയമങ്ങൾ നിർബന്ധമായും വായിച്ചു മനസ്സിലാക്കണം."
+                : "All candidates must carefully review these rules, negative marking policy, and anti-malpractice warnings before logging into the exam portal."
             }
           />
 
-          <div className="space-y-3 mt-8">
+          {/* HIGHLIGHT 1: SCREEN CLOSE / MINIMIZE AUTO-EXIT WARNING */}
+          <div className="mt-8 p-5 sm:p-6 rounded-2xl bg-gradient-to-br from-red-950/90 to-red-900/60 border-2 border-red-500 shadow-[0_0_25px_-5px_rgba(239,68,68,0.4)]">
+            <div className="flex items-start gap-3.5">
+              <div className="p-2.5 rounded-xl bg-red-500 text-white shrink-0 mt-0.5">
+                <ShieldAlert className="w-5 h-5 sm:w-6 sm:h-6" />
+              </div>
+              <div className="space-y-1.5">
+                <span className="inline-block px-2.5 py-0.5 rounded text-[11px] font-extrabold uppercase tracking-wider bg-red-500 text-white">
+                  {locale === "ml" ? "അതീവ പ്രധാന മുന്നറിയിപ്പ്" : "IMPORTANT SCREEN LOCK RULE"}
+                </span>
+                <p className="text-sm sm:text-base font-bold text-white leading-relaxed">
+                  {locale === "ml"
+                    ? "exam ന് login ചെയ്ത് കഴിഞ്ഞാൽ പരീക്ഷ കഴിയുന്നത് വരെ screen close ചെയ്യാനോ minimize ചെയ്യാനോ പാടില്ല. അങ്ങനെ ചെയ്താൽ exam ൽ നിന്ന് exit ആക്കും."
+                    : "Once logged into the exam, you must NOT close or minimize the screen until the exam completes. Doing so will automatically exit you from the exam."}
+                </p>
+              </div>
+            </div>
+          </div>
+
+          {/* HIGHLIGHT 2: MALPRACTICE LEGAL ACTION NOTICE */}
+          <div className="mt-4 p-5 sm:p-6 rounded-2xl bg-gradient-to-br from-amber-950/75 to-[#181916] border-2 border-[#F4B400] shadow-[0_0_20px_-5px_rgba(244,180,0,0.25)]">
+            <div className="flex items-start gap-3.5">
+              <div className="p-2.5 rounded-xl bg-[#F4B400] text-[#111210] shrink-0 mt-0.5">
+                <Scale className="w-5 h-5 sm:w-6 sm:h-6" />
+              </div>
+              <div className="space-y-1.5">
+                <span className="inline-block px-2.5 py-0.5 rounded text-[11px] font-extrabold uppercase tracking-wider bg-[#F4B400] text-[#111210]">
+                  {locale === "ml" ? "നിയമപരമായ മുന്നറിയിപ്പ്" : "ANTI-MALPRACTICE LEGAL NOTICE"}
+                </span>
+                <p className="text-sm sm:text-base font-bold text-[#FAF7F0] leading-relaxed">
+                  {locale === "ml"
+                    ? "പരീക്ഷയിൽ എന്തെങ്കിലും തരത്തിലുള്ള ക്രമക്കേടുകൾ (Malpractice) ഉണ്ടായാൽ കർശനമായ നിയമപരമായ നടപടികൾ ഉണ്ടാകുന്നതാണ്."
+                    : "Strict legal action will be initiated against any malpractice during the examination."}
+                </p>
+              </div>
+            </div>
+          </div>
+
+          {/* KEY FORMAT & RESULT HIGHLIGHTS GRID */}
+          <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div className="p-4 sm:p-5 rounded-2xl bg-[#181916] border border-white/10 space-y-1.5">
+              <div className="flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-[#F4B400]">
+                <FileCheck2 className="w-4 h-4" />
+                <span>{locale === "ml" ? "പരീക്ഷയ്ക്ക് മുൻപുള്ള സത്യപ്രസ്താവന" : "Pre-Exam Declaration"}</span>
+              </div>
+              <p className="text-sm text-[#EAE6DD] leading-relaxed">
+                {locale === "ml"
+                  ? "പരീക്ഷ ആരംഭിക്കുന്നതിന് മുൻപ് തന്നെ പരീക്ഷയുടെ Rules & Regulations ഒരു Declaration സഹിതം സ്ക്രീനിൽ പ്രദർശിപ്പിക്കും."
+                  : "Before the exam starts, all rules & regulations will be shown on screen with a mandatory Declaration."}
+              </p>
+            </div>
+
+            <div className="p-4 sm:p-5 rounded-2xl bg-[#181916] border border-white/10 space-y-1.5">
+              <div className="flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-red-400">
+                <AlertCircle className="w-4 h-4" />
+                <span>{locale === "ml" ? "MCQ രീതി & 1/3 നെഗറ്റീവ് മാർക്ക്" : "MCQ Only & 1/3 Negative Mark"}</span>
+              </div>
+              <p className="text-sm text-[#EAE6DD] leading-relaxed">
+                {locale === "ml"
+                  ? "MCQ (Multiple Choice Questions) രീതിയിലുള്ള ചോദ്യങ്ങൾ മാത്രമേ ഉണ്ടാകൂ. ഒരു wrong answer-ന് 1/3 നെഗറ്റീവ് മാർക്ക് ഉണ്ടായിരിക്കും."
+                  : "Only MCQ type questions will be asked. Every wrong answer carries a 1/3 negative mark."}
+              </p>
+            </div>
+
+            <div className="p-4 sm:p-5 rounded-2xl bg-[#181916] border border-white/10 space-y-1.5">
+              <div className="flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-[#F4B400]">
+                <GraduationCap className="w-4 h-4" />
+                <span>{locale === "ml" ? "3 വിഭാഗങ്ങൾ — വ്യത്യസ്ത ചോദ്യരീതി" : "3 Categories — Distinct Qn Sets"}</span>
+              </div>
+              <p className="text-sm text-[#EAE6DD] leading-relaxed">
+                {locale === "ml"
+                  ? "Category 1 (5–10 ക്ലാസ്: 500 ചോദ്യങ്ങൾ), Category 2 (+1/+2/കോളേജ്: 500 ചോദ്യങ്ങൾ), Category 3 (PSC/പൊതുജനം: 1000 ചോദ്യങ്ങൾ) എന്നിങ്ങനെ മൂന്ന് വിഭാഗങ്ങളിലും വ്യത്യസ്ത Qn type ആയിരിക്കും. ഒരേ സമയം വ്യത്യസ്ത കാറ്റഗറിയിൽ ലോഗിൻ ചെയ്യുമ്പോൾ അതാത് വിഭാഗത്തിനുള്ള കൃത്യമായ Qn set ലഭിക്കും."
+                  : "Category 1 (Class 5–10: 500 Qns), Category 2 (+1/+2/College: 500 Qns), and Category 3 (PSC/Public: 1,000 Qns) each have different question types. Simultaneous logins across categories receive their exact category Qn set."}
+              </p>
+            </div>
+
+            <div className="p-4 sm:p-5 rounded-2xl bg-[#181916] border border-white/10 space-y-1.5">
+              <div className="flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-[#F4B400]">
+                <Smartphone className="w-4 h-4" />
+                <span>{locale === "ml" ? "പരീക്ഷ കഴിഞ്ഞയുടൻ സ്ക്രീനിൽ ഫലം" : "Instant On-Screen Result"}</span>
+              </div>
+              <p className="text-sm text-[#EAE6DD] leading-relaxed">
+                {locale === "ml"
+                  ? "പരീക്ഷ കഴിയുമ്പോൾ തന്നെ Total Qn Attended, Total Mark, Total Time Taken, Negative Marks എന്നിവ സ്ക്രീനിൽ കാണിക്കും."
+                  : "Immediately upon completion, Total Qn Attended, Total Mark, Total Time Taken, and Negative Marks will appear on your screen."}
+              </p>
+            </div>
+          </div>
+
+          <div className="space-y-3 mt-6">
             {questData.keyGuidelines.map((guide, idx) => (
               <div
                 key={idx}

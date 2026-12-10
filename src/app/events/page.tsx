@@ -153,18 +153,22 @@ export default function EventsPage() {
                     {getLocalized(evt.description)}
                   </p>
 
-                  <div className="flex flex-wrap items-center gap-4 text-xs text-[#737373] dark:text-[#B3B0A6]">
-                    <span className="flex items-center gap-1">
-                      <MapPin className="w-3.5 h-3.5 text-[#3E7D32]" />
-                      {getLocalized(evt.venueName)}
-                    </span>
-                    {evt.startTime && (
-                      <span className="flex items-center gap-1">
-                        <Clock className="w-3.5 h-3.5 text-[#3E7D32]" />
-                        {evt.startTime}
-                      </span>
-                    )}
-                  </div>
+                  {!evt.dateOnly && !evt.hideScheduleAndVenue && (
+                    <div className="flex flex-wrap items-center gap-4 text-xs text-[#737373] dark:text-[#B3B0A6]">
+                      {evt.venueName && (
+                        <span className="flex items-center gap-1">
+                          <MapPin className="w-3.5 h-3.5 text-[#3E7D32]" />
+                          {getLocalized(evt.venueName)}
+                        </span>
+                      )}
+                      {evt.startTime && (
+                        <span className="flex items-center gap-1">
+                          <Clock className="w-3.5 h-3.5 text-[#3E7D32]" />
+                          {evt.startTime}
+                        </span>
+                      )}
+                    </div>
+                  )}
                 </div>
               </div>
             ))}

@@ -32,7 +32,10 @@ export const EventCard: React.FC<EventCardProps> = ({ event, viewMode = "card" }
     try {
       const title = getLocalized(event.title);
       const description = getLocalized(event.description);
-      const venue = `${getLocalized(event.venueName)}, ${getLocalized(event.venueAddress)}`;
+      const venue =
+        event.venueName && event.venueAddress && !event.dateOnly && !event.hideScheduleAndVenue
+          ? `${getLocalized(event.venueName)}, ${getLocalized(event.venueAddress)}`
+          : "";
 
       const start = event.startDate.replace(/-/g, "") + "T090000";
       const end = (event.endDate ? event.endDate.replace(/-/g, "") : event.startDate.replace(/-/g, "")) + "T180000";
@@ -109,14 +112,22 @@ export const EventCard: React.FC<EventCardProps> = ({ event, viewMode = "card" }
               </h3>
             </Link>
             <div className="flex flex-wrap items-center gap-3 text-xs sm:text-[13px] text-[#555] dark:text-[#B3B0A6] mt-1.5">
-              <span className="flex items-center gap-1">
-                <MapPin className="w-3.5 h-3.5 text-[#3E7D32] dark:text-[#F4B400]" />
-                {getLocalized(event.venueName)}
-              </span>
-              {event.startTime && (
+              {!event.dateOnly && !event.hideScheduleAndVenue && event.venueName && (
+                <span className="flex items-center gap-1">
+                  <MapPin className="w-3.5 h-3.5 text-[#3E7D32] dark:text-[#F4B400]" />
+                  {getLocalized(event.venueName)}
+                </span>
+              )}
+              {!event.dateOnly && !event.hideScheduleAndVenue && event.startTime && (
                 <span className="flex items-center gap-1">
                   <Clock className="w-3.5 h-3.5 text-[#3E7D32] dark:text-[#F4B400]" />
                   {event.startTime}
+                </span>
+              )}
+              {event.dateOnly && (
+                <span className="flex items-center gap-1 font-medium text-[#1F4D2B] dark:text-[#F4B400]">
+                  <Calendar className="w-3.5 h-3.5" />
+                  {formattedDate}
                 </span>
               )}
             </div>
@@ -185,18 +196,22 @@ export const EventCard: React.FC<EventCardProps> = ({ event, viewMode = "card" }
             {getLocalized(event.description)}
           </p>
 
-          <div className="space-y-2 text-xs sm:text-[13px] text-[#555] dark:text-[#B3B0A6] mb-5">
-            <div className="flex items-center gap-2">
-              <Calendar className="w-3.5 h-3.5 text-[#3E7D32] dark:text-[#F4B400] shrink-0" />
-              <span className="font-medium text-[#222] dark:text-[#EAE6DD]">
-                {formattedDate} {event.endDate ? `– ${new Date(event.endDate).toLocaleDateString(locale === "ml" ? "ml-IN" : "en-US", { month: "short", day: "numeric" })}` : ""}
-              </span>
+          {!event.hideScheduleAndVenue && (
+            <div className="space-y-2 text-xs sm:text-[13px] text-[#555] dark:text-[#B3B0A6] mb-5">
+              <div className="flex items-center gap-2">
+                <Calendar className="w-3.5 h-3.5 text-[#3E7D32] dark:text-[#F4B400] shrink-0" />
+                <span className="font-medium text-[#222] dark:text-[#EAE6DD]">
+                  {formattedDate} {event.endDate ? `– ${new Date(event.endDate).toLocaleDateString(locale === "ml" ? "ml-IN" : "en-US", { month: "short", day: "numeric" })}` : ""}
+                </span>
+              </div>
+              {!event.dateOnly && event.venueName && (
+                <div className="flex items-center gap-2">
+                  <MapPin className="w-3.5 h-3.5 text-[#3E7D32] dark:text-[#F4B400] shrink-0" />
+                  <span className="truncate">{getLocalized(event.venueName)}</span>
+                </div>
+              )}
             </div>
-            <div className="flex items-center gap-2">
-              <MapPin className="w-3.5 h-3.5 text-[#3E7D32] dark:text-[#F4B400] shrink-0" />
-              <span className="truncate">{getLocalized(event.venueName)}</span>
-            </div>
-          </div>
+          )}
         </div>
 
         {/* Actions */}

@@ -44,8 +44,14 @@ export interface EventItem {
   endDate?: string;
   startTime?: string;
   endTime?: string;
-  venueName: LocalizedString;
-  venueAddress: LocalizedString;
+  venueName?: LocalizedString;
+  venueAddress?: LocalizedString;
+  dateOnly?: boolean;
+  hideScheduleAndVenue?: boolean;
+  highlights?: {
+    ml: string[];
+    en: string[];
+  };
   featuredImage: string;
   galleryImages: string[];
   isHighlighted?: boolean;

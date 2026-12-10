@@ -233,7 +233,7 @@ export const Footer: React.FC = () => {
             <span className="font-semibold text-[#F4B400]">Reg. No. KLM/TC/576/2015</span>
           </div>
 
-          <div className="flex items-center gap-4">
+          <div className="flex flex-wrap items-center gap-4">
             {siteConfig.footerLinks.legal.map((item) => (
               <Link
                 key={item.href}
@@ -243,6 +243,12 @@ export const Footer: React.FC = () => {
                 {getLocalized(item.label)}
               </Link>
             ))}
+            <Link
+              href="/admin"
+              className="hover:text-[#3E7D32] dark:hover:text-[#F4B400] transition-colors font-semibold text-[#F4B400]/80"
+            >
+              {locale === "ml" ? "അഡ്മിൻ" : "Admin"}
+            </Link>
           </div>
         </div>
       </div>

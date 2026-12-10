@@ -15,6 +15,7 @@ import {
   Download,
   PhoneCall,
   ArrowRight,
+  CheckCircle2,
 } from "lucide-react";
 
 export default function EventDetailClient({ slug }: { slug: string }) {
@@ -31,7 +32,10 @@ export default function EventDetailClient({ slug }: { slug: string }) {
     try {
       const title = getLocalized(event.title);
       const description = getLocalized(event.description);
-      const venue = `${getLocalized(event.venueName)}, ${getLocalized(event.venueAddress)}`;
+      const venue =
+        event.venueName && event.venueAddress && !event.dateOnly && !event.hideScheduleAndVenue
+          ? `${getLocalized(event.venueName)}, ${getLocalized(event.venueAddress)}`
+          : "";
 
       const start = event.startDate.replace(/-/g, "") + "T090000";
       const end = (event.endDate ? event.endDate.replace(/-/g, "") : event.startDate.replace(/-/g, "")) + "T180000";
@@ -115,8 +119,28 @@ export default function EventDetailClient({ slug }: { slug: string }) {
               </p>
             </div>
 
+            {/* Highlights / Additional Services */}
+            {event.highlights && event.highlights[locale].length > 0 && (
+              <div className="p-6 sm:p-8 rounded-3xl bg-[#FFFDF8] dark:bg-[#181916] border border-[#1A1A1A]/8 dark:border-white/10 space-y-4">
+                <h3 className="font-heading text-xl sm:text-2xl font-bold text-[#1A1A1A] dark:text-[#F6F4EE]">
+                  {locale === "ml" ? "പ്രധാന സേവനങ്ങൾ" : "Included Services & Specialties"}
+                </h3>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                  {event.highlights[locale].map((item, idx) => (
+                    <div
+                      key={idx}
+                      className="p-4 rounded-2xl bg-black/30 border border-white/10 flex items-start gap-3 text-sm font-medium text-[#F6F4EE]"
+                    >
+                      <CheckCircle2 className="w-4 h-4 text-[#F4B400] shrink-0 mt-0.5" />
+                      <span>{item}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+
             {/* Schedule Timeline */}
-            {event.scheduleTimeline && event.scheduleTimeline.length > 0 && (
+            {!event.dateOnly && !event.hideScheduleAndVenue && event.scheduleTimeline && event.scheduleTimeline.length > 0 && (
               <div className="p-6 sm:p-8 rounded-3xl bg-[#FFFDF8] dark:bg-[#181916] border border-[#1A1A1A]/8 dark:border-white/10 space-y-6">
                 <h3 className="font-heading text-xl sm:text-2xl font-bold text-[#1A1A1A] dark:text-[#F6F4EE]">
                   {locale === "ml" ? "ദിവസേനയുള്ള ചടങ്ങുകൾ" : "Program Schedule Flow"}
@@ -152,55 +176,73 @@ export default function EventDetailClient({ slug }: { slug: string }) {
           <div className="space-y-6">
             <div className="p-6 sm:p-8 rounded-3xl bg-[#FFFDF8] dark:bg-[#181916] border border-[#1A1A1A]/8 dark:border-white/10 shadow-lg space-y-6 sticky top-28">
               <h3 className="font-heading text-xl font-bold text-[#1A1A1A] dark:text-[#F6F4EE] pb-3 border-b border-[#1A1A1A]/8 dark:border-white/10">
-                {locale === "ml" ? "സമയവും വേദിയും" : "Time & Venue"}
+                {event.dateOnly
+                  ? locale === "ml"
+                    ? "വാർഷിക തീയതി"
+                    : "Anniversary Date"
+                  : event.hideScheduleAndVenue
+                  ? locale === "ml"
+                    ? "പങ്കാളിയാകാം"
+                    : "Get Involved"
+                  : locale === "ml"
+                  ? "സമയവും വേദിയും"
+                  : "Time & Venue"}
               </h3>
 
-              <div className="space-y-4 text-xs sm:text-sm">
-                <div className="flex items-start gap-3">
-                  <Calendar className="w-5 h-5 text-[#3E7D32] shrink-0 mt-0.5" />
-                  <div>
-                    <span className="font-semibold block text-[#1A1A1A] dark:text-[#F6F4EE]">
-                      {locale === "ml" ? "തീയതി" : "Date"}
-                    </span>
-                    <span className="text-[#737373] dark:text-[#B3B0A6]">{formattedDate}</span>
-                  </div>
-                </div>
-
-                {event.startTime && (
+              {!event.hideScheduleAndVenue && (
+                <div className="space-y-4 text-xs sm:text-sm">
                   <div className="flex items-start gap-3">
-                    <Clock className="w-5 h-5 text-[#3E7D32] shrink-0 mt-0.5" />
+                    <Calendar className="w-5 h-5 text-[#3E7D32] shrink-0 mt-0.5" />
                     <div>
                       <span className="font-semibold block text-[#1A1A1A] dark:text-[#F6F4EE]">
-                        {locale === "ml" ? "സമയം" : "Time"}
+                        {locale === "ml" ? "തീയതി" : "Date"}
                       </span>
-                      <span className="text-[#737373] dark:text-[#B3B0A6]">
-                        {event.startTime} {event.endTime ? `– ${event.endTime}` : ""}
-                      </span>
+                      <span className="text-[#737373] dark:text-[#B3B0A6]">{formattedDate}</span>
                     </div>
                   </div>
-                )}
 
-                <div className="flex items-start gap-3">
-                  <MapPin className="w-5 h-5 text-[#3E7D32] shrink-0 mt-0.5" />
-                  <div>
-                    <span className="font-semibold block text-[#1A1A1A] dark:text-[#F6F4EE]">
-                      {getLocalized(event.venueName)}
-                    </span>
-                    <span className="text-[#737373] dark:text-[#B3B0A6]">
-                      {getLocalized(event.venueAddress)}
-                    </span>
-                  </div>
+                  {!event.dateOnly && event.startTime && (
+                    <div className="flex items-start gap-3">
+                      <Clock className="w-5 h-5 text-[#3E7D32] shrink-0 mt-0.5" />
+                      <div>
+                        <span className="font-semibold block text-[#1A1A1A] dark:text-[#F6F4EE]">
+                          {locale === "ml" ? "സമയം" : "Time"}
+                        </span>
+                        <span className="text-[#737373] dark:text-[#B3B0A6]">
+                          {event.startTime} {event.endTime ? `– ${event.endTime}` : ""}
+                        </span>
+                      </div>
+                    </div>
+                  )}
+
+                  {!event.dateOnly && event.venueName && (
+                    <div className="flex items-start gap-3">
+                      <MapPin className="w-5 h-5 text-[#3E7D32] shrink-0 mt-0.5" />
+                      <div>
+                        <span className="font-semibold block text-[#1A1A1A] dark:text-[#F6F4EE]">
+                          {getLocalized(event.venueName)}
+                        </span>
+                        {event.venueAddress && (
+                          <span className="text-[#737373] dark:text-[#B3B0A6]">
+                            {getLocalized(event.venueAddress)}
+                          </span>
+                        )}
+                      </div>
+                    </div>
+                  )}
                 </div>
-              </div>
+              )}
 
-              <div className="pt-4 border-t border-[#1A1A1A]/8 dark:border-white/10 space-y-3">
-                <button
-                  onClick={handleDownloadICS}
-                  className="w-full flex items-center justify-center gap-2 py-3.5 px-4 rounded-xl text-xs sm:text-sm font-semibold border-2 border-[#3E7D32] text-[#1F4D2B] dark:text-[#F4B400] dark:border-[#F4B400] hover:bg-[#3E7D32] hover:text-white dark:hover:bg-[#F4B400] dark:hover:text-black transition-colors"
-                >
-                  <Download className="w-4 h-4" />
-                  <span>{t.common.addToCalendar}</span>
-                </button>
+              <div className={`${!event.hideScheduleAndVenue ? "pt-4 border-t border-[#1A1A1A]/8 dark:border-white/10" : ""} space-y-3`}>
+                {!event.hideScheduleAndVenue && (
+                  <button
+                    onClick={handleDownloadICS}
+                    className="w-full flex items-center justify-center gap-2 py-3.5 px-4 rounded-xl text-xs sm:text-sm font-semibold border-2 border-[#3E7D32] text-[#1F4D2B] dark:text-[#F4B400] dark:border-[#F4B400] hover:bg-[#3E7D32] hover:text-white dark:hover:bg-[#F4B400] dark:hover:text-black transition-colors"
+                  >
+                    <Download className="w-4 h-4" />
+                    <span>{t.common.addToCalendar}</span>
+                  </button>
+                )}
 
                 {event.registrationUrl && (
                   <Link

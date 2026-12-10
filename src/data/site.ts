@@ -76,7 +76,6 @@ export const siteConfig = {
     ],
     initiatives: [
       { href: "/programs#spiritual", label: { ml: "ആത്മീയ പരിപാടികൾ", en: "Spiritual Programs" } },
-      { href: "/programs#charity", label: { ml: "ചാരിറ്റി പ്രവർത്തനങ്ങൾ", en: "Charity Initiatives" } },
       { href: "/programs#medical", label: { ml: "മെഡിക്കൽ ക്യാമ്പുകൾ", en: "Medical Camps" } },
       { href: "/programs#knowledge", label: { ml: "വിജ്ഞാന മത്സരങ്ങൾ", en: "Knowledge Competitions" } },
       { href: "/programs#pilgrimage", label: { ml: "തീർത്ഥ യാത്രകൾ", en: "Pilgrimages" } },

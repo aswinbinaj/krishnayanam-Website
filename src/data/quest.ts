@@ -14,6 +14,7 @@ export interface PrizeTier {
 export interface QuestCategory {
   id: string;
   code: string;
+  questionsCount: number;
   name: {
     ml: string;
     en: string;
@@ -33,7 +34,8 @@ export interface ExamTopic {
     ml: string;
     en: string;
   };
-  questionsCount: number;
+  c1c2Questions: number;
+  c3Questions: number;
 }
 
 export const questData = {
@@ -53,17 +55,20 @@ export const questData = {
   },
   tagline: {
     ml: "₹3 ലക്ഷത്തിലധികം ക്യാഷ് പ്രൈസ് നേടാനുള്ള സുവർണ്ണാവസരം!",
-    en: "Over ₹3 Lakhs Cash Prize — All-Kerala Mobile Online Quiz Competition",
+    en: "Over ₹3 Lakhs Cash Prize — All-Kerala Online Quiz Competition",
   },
   mode: {
-    ml: "മൊബൈൽ ഓൺലൈൻ പൊതുവിജ്ഞാന മത്സരം",
-    en: "Mobile Online General Knowledge Examination",
+    ml: "ഓൺലൈൻ പൊതുവിജ്ഞാന മത്സരം (മൊബൈൽ / കമ്പ്യൂട്ടർ)",
+    en: "Online General Knowledge Examination (Mobile / Desktop / Tablet)",
   },
   registrationFee: 100,
   registrationFeeText: "₹100 മാത്രം",
-  totalQuestions: 100,
+  categoryQuestions: {
+    c1: 500,
+    c2: 500,
+    c3: 1000,
+  },
   durationMinutes: 60,
-  secondsPerQuestion: 36,
   registrationLastDate: {
     ml: "ഡിസംബർ 31",
     en: "December 31",
@@ -75,6 +80,7 @@ export const questData = {
     {
       id: "c1",
       code: "C1",
+      questionsCount: 500,
       name: {
         ml: "വിഭാഗം 1 (Category 1)",
         en: "Category 1 (C1)",
@@ -117,6 +123,7 @@ export const questData = {
     {
       id: "c2",
       code: "C2",
+      questionsCount: 500,
       name: {
         ml: "വിഭാഗം 2 (Category 2)",
         en: "Category 2 (C2)",
@@ -159,6 +166,7 @@ export const questData = {
     {
       id: "c3",
       code: "C3",
+      questionsCount: 1000,
       name: {
         ml: "വിഭാഗം 3 (Category 3)",
         en: "Category 3 (C3)",
@@ -177,7 +185,7 @@ export const questData = {
         },
         {
           place: { ml: "രണ്ടാം സമ്മാനം", en: "2nd Prize" },
-          amount: "₹5,00,0 വീതം",
+          amount: "₹5,000 വീതം",
           countText: { ml: "2 പേർക്ക് (ആകെ ₹10,000)", en: "2 Winners" },
         },
         {
@@ -200,19 +208,19 @@ export const questData = {
     },
   ],
 
-  // 11 Exam Subjects / Topics (100 Questions)
+  // 11 Exam Subjects / Topics (C1 & C2: 500 Questions, C3: 1000 Questions)
   syllabusTopics: [
-    { number: 1, name: { ml: "പൊതുവിജ്ഞാനം", en: "General Knowledge" }, questionsCount: 15 },
-    { number: 2, name: { ml: "ചരിത്രം", en: "History" }, questionsCount: 10 },
-    { number: 3, name: { ml: "ശാസ്ത്രവും ബഹിരാകാശവും", en: "Science & Space" }, questionsCount: 10 },
-    { number: 4, name: { ml: "കേരള വിജ്ഞാനം", en: "Kerala Knowledge & Heritage" }, questionsCount: 15 },
-    { number: 5, name: { ml: "ഭരണഘടനയും പൗരബോധവും", en: "Constitution & Civics" }, questionsCount: 10 },
-    { number: 6, name: { ml: "ലോക വിജ്ഞാനവും ഭൂമിശാസ്ത്രവും", en: "World & Geography" }, questionsCount: 10 },
-    { number: 7, name: { ml: "സാഹിത്യവും കലയും സംസ്കാരവും", en: "Literature, Art & Culture" }, questionsCount: 10 },
-    { number: 8, name: { ml: "ഇന്ത്യൻ തത്ത്വചിന്തയും ആത്മീയ വിജ്ഞാനവും", en: "Indian Philosophy & Spiritual Heritage" }, questionsCount: 10 },
-    { number: 9, name: { ml: "സമകാലിക സംഭവങ്ങൾ", en: "Current Affairs" }, questionsCount: 5 },
-    { number: 10, name: { ml: "കമ്പ്യൂട്ടറും സാങ്കേതികവിദ്യയും", en: "Computers & Information Technology" }, questionsCount: 3 },
-    { number: 11, name: { ml: "പരിസ്ഥിതിയും പ്രകൃതിയും", en: "Environment & Ecology" }, questionsCount: 2 },
+    { number: 1, name: { ml: "പൊതുവിജ്ഞാനം", en: "General Knowledge" }, c1c2Questions: 75, c3Questions: 150 },
+    { number: 2, name: { ml: "ചരിത്രം", en: "History" }, c1c2Questions: 50, c3Questions: 100 },
+    { number: 3, name: { ml: "ശാസ്ത്രവും ബഹിരാകാശവും", en: "Science & Space" }, c1c2Questions: 50, c3Questions: 100 },
+    { number: 4, name: { ml: "കേരള വിജ്ഞാനം", en: "Kerala Knowledge & Heritage" }, c1c2Questions: 75, c3Questions: 150 },
+    { number: 5, name: { ml: "ഭരണഘടനയും പൗരബോധവും", en: "Constitution & Civics" }, c1c2Questions: 50, c3Questions: 100 },
+    { number: 6, name: { ml: "ലോക വിജ്ഞാനവും ഭൂമിശാസ്ത്രവും", en: "World & Geography" }, c1c2Questions: 50, c3Questions: 100 },
+    { number: 7, name: { ml: "സാഹിത്യവും കലയും സംസ്കാരവും", en: "Literature, Art & Culture" }, c1c2Questions: 50, c3Questions: 100 },
+    { number: 8, name: { ml: "ഇന്ത്യൻ തത്ത്വചിന്തയും ആത്മീയ വിജ്ഞാനവും", en: "Indian Philosophy & Spiritual Heritage" }, c1c2Questions: 50, c3Questions: 100 },
+    { number: 9, name: { ml: "സമകാലിക സംഭവങ്ങൾ", en: "Current Affairs" }, c1c2Questions: 25, c3Questions: 50 },
+    { number: 10, name: { ml: "കമ്പ്യൂട്ടറും സാങ്കേതികവിദ്യയും", en: "Computers & Information Technology" }, c1c2Questions: 15, c3Questions: 30 },
+    { number: 11, name: { ml: "പരിസ്ഥിതിയും പ്രകൃതിയും", en: "Environment & Ecology" }, c1c2Questions: 10, c3Questions: 20 },
   ],
 
   // 7-Step Registration & Exam Process
@@ -260,10 +268,10 @@ export const questData = {
     },
     {
       step: 6,
-      title: { ml: "സെന്ററിൽ റിപ്പോർട്ട് ചെയ്യുക", en: "Report at Center with Mobile" },
+      title: { ml: "സെന്ററിൽ റിപ്പോർട്ട് ചെയ്യുക", en: "Report & Access Exam Portal" },
       desc: {
-        ml: "പരീക്ഷാദിവസം നിശ്ചിത സെന്ററിൽ എത്തി സ്വന്തം മൊബൈൽ ഫോൺ ഉപയോഗിച്ച് ക്വിസ് വെബ്സൈറ്റിൽ പ്രവേശിക്കുക.",
-        en: "Arrive at your district center with your charged mobile smartphone and access the test portal.",
+        ml: "പരീക്ഷാദിവസം നിശ്ചിത സെന്ററിൽ എത്തി മൊബൈലോ കമ്പ്യൂട്ടറോ മറ്റ് ഉപകരണങ്ങളോ ഉപയോഗിച്ച് ക്വിസ് വെബ്സൈറ്റിൽ പ്രവേശിക്കുക.",
+        en: "Arrive at your district center on exam day and access the quiz portal using your mobile, tablet, or computer.",
       },
     },
     {
@@ -283,32 +291,36 @@ export const questData = {
       en: "Registration Fee: ₹100 only.",
     },
     {
-      ml: "പരീക്ഷയിൽ 100 ഒബ്ജക്റ്റീവ് ചോദ്യങ്ങൾ ഉണ്ടായിരിക്കും.",
-      en: "Total of 100 multiple-choice questions.",
+      ml: "പരീക്ഷ ആരംഭിക്കുന്നതിന് മുൻപ് തന്നെ പരീക്ഷയുടെ Rules & Regulations സത്യപ്രസ്താവന (Declaration) ഉൾപ്പെടെ സ്ക്രീനിൽ കാണിക്കും.",
+      en: "Before starting the exam, complete Rules & Regulations with a mandatory Declaration will be displayed on your screen.",
     },
     {
-      ml: "പരീക്ഷാസമയം: കൃത്യം 60 മിനിറ്റ് (1 മണിക്കൂർ).",
-      en: "Total exam duration: 60 minutes (1 hour).",
+      ml: "പരീക്ഷയിൽ MCQ (Multiple Choice Questions) രീതിയിലുള്ള ചോദ്യങ്ങൾ മാത്രമേ ഉണ്ടായിരിക്കൂ — Category 1: 500 ചോദ്യങ്ങൾ, Category 2: 500 ചോദ്യങ്ങൾ, Category 3: 1000 ചോദ്യങ്ങൾ.",
+      en: "Only Multiple Choice Questions (MCQ type) will be asked — Category 1: 500 Questions, Category 2: 500 Questions, Category 3: 1,000 Questions.",
     },
     {
-      ml: "ഓരോ ചോദ്യത്തിനും ശരാശരി 36 സെക്കൻഡ് സമയം ലഭിക്കും.",
-      en: "Average time available per question: 36 seconds.",
+      ml: "ഓരോ വിഭാഗത്തിനുമുള്ള നിശ്ചിത സമയക്രമം പരീക്ഷാ ഹാളിലും പോർട്ടലിലും ലഭ്യമാക്കുന്നതാണ്.",
+      en: "Category-specific exam timing and schedule instructions are provided on the exam portal.",
     },
     {
-      ml: "പരീക്ഷ മൊബൈൽ ഫോൺ ഉപയോഗിച്ച് നിശ്ചിത ജില്ലാ സെന്ററിൽ വെച്ച് ഓൺലൈനായി എഴുതണം.",
-      en: "Exam must be taken on mobile phone at the assigned district center.",
+      ml: "മൂന്ന് വിഭാഗങ്ങളിലായാണ് പരീക്ഷ നടക്കുന്നത് — Category 1 (5 മുതൽ 10-ാം ക്ലാസ് വരെ), Category 2 (+1, +2, കോളേജ് വിദ്യാർത്ഥികൾ), Category 3 (PSC ഉദ്യോഗാർത്ഥികൾ, പൊതുജനങ്ങൾ). ഓരോ വിഭാഗത്തിനും ചോദ്യങ്ങളുടെ രീതി വ്യത്യസ്തമായിരിക്കും; ഒരേ സമയത്ത് വ്യത്യസ്ത വിഭാഗങ്ങളിലുള്ളവർ ലോഗിൻ ചെയ്യുമ്പോൾ അതാത് വിഭാഗത്തിനുള്ള കൃത്യമായ ചോദ്യസെറ്റായിരിക്കും ലഭിക്കുക.",
+      en: "Exam is conducted in 3 Categories — C1 (Class 5–10), C2 (+1/+2 & College), and C3 (PSC Candidates & General Public). Each category has a distinct question type; candidates logging in simultaneously across different categories receive the exact question set for their category.",
     },
     {
-      ml: "പരീക്ഷയ്ക്കുള്ള ലിങ്കിൽ ID, പാസ്വേഡ് എന്നിവ നൽകി (exam ഹാളിൽ നൽകുന്നതാണ്) വെബ്സൈറ്റിൽ പ്രവേശിക്കണം.",
-      en: "Exam hall access ID and password will be handed out directly in the hall.",
+      ml: "exam-ന് login ചെയ്ത് കഴിഞ്ഞാൽ പരീക്ഷ കഴിയുന്നത് വരെ screen close ചെയ്യാനോ minimize ചെയ്യാനോ പാടില്ല. അങ്ങനെ ചെയ്താൽ exam-ൽ നിന്ന് exit ആക്കും.",
+      en: "Once logged into the exam, you must NOT close or minimize the screen until the exam finishes; doing so will immediately exit you from the exam.",
     },
     {
-      ml: "തെറ്റായ ഉത്തരങ്ങൾക്ക് നെഗറ്റീവ് മാർക്ക് ഉണ്ടായിരിക്കും.",
-      en: "Negative marking applies for wrong answers.",
+      ml: "പരീക്ഷയിൽ എന്തെങ്കിലും തരത്തിലുള്ള ക്രമക്കേടുകൾ (Malpractice) ഉണ്ടായാൽ കർശനമായ നിയമപരമായ നടപടികൾ ഉണ്ടാകുന്നതാണ്.",
+      en: "Any malpractice during the examination will lead to strict legal action.",
     },
     {
-      ml: "പരീക്ഷ പൂർത്തിയാക്കിയശേഷം വെബ്സൈറ്റിൽ സ്വന്തം മാർക്ക് തത്സമയം കാണാൻ സാധിക്കും.",
-      en: "Instant display of candidate marks on screen upon exam completion.",
+      ml: "ഒരു wrong answer-ന് 1/3 നെഗറ്റീവ് മാർക്ക് ഉണ്ടായിരിക്കും.",
+      en: "Each wrong answer carries a 1/3 negative mark.",
+    },
+    {
+      ml: "പരീക്ഷ കഴിയുമ്പോൾ തന്നെ സ്ക്രീനിൽ Total Qn Attended, Total Mark, Total Time Taken, Negative Marks എന്നിവ കാണിക്കും.",
+      en: "Immediately upon finishing the exam, Total Questions Attended, Total Mark, Total Time Taken, and Negative Marks will be displayed on your screen.",
     },
     {
       ml: "തുല്യ മാർക്ക് ലഭിക്കുന്ന സാഹചര്യത്തിൽ വിജയിയെ തീരുമാനിക്കുന്ന രീതി ഔദ്യോഗിക മത്സരനിയമങ്ങളിൽ വ്യക്തമാക്കുന്നതാണ്.",

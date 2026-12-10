@@ -3,7 +3,6 @@ import { Program } from "@/types";
 export const programCategories = [
   { id: "all", label: { ml: "എല്ലാ പദ്ധതികളും", en: "All Programs" } },
   { id: "spiritual", label: { ml: "ആത്മീയ പരിപാടികൾ", en: "Spiritual Programs" } },
-  { id: "charity", label: { ml: "ചാരിറ്റി പ്രവർത്തനങ്ങൾ", en: "Charity Activities" } },
   { id: "knowledge", label: { ml: "വിജ്ഞാന മത്സരങ്ങൾ", en: "Knowledge Competitions" } },
   { id: "medical", label: { ml: "മെഡിക്കൽ ക്യാമ്പ്", en: "Medical Camps" } },
   { id: "pilgrimage", label: { ml: "തീർത്ഥ യാത്രകൾ", en: "Pilgrimages" } },
@@ -62,56 +61,6 @@ export const programsData: Program[] = [
     },
   },
   {
-    id: "prog-2",
-    slug: "charity-social-seva",
-    title: {
-      ml: "ജീവകാരുണ്യ പ്രവർത്തനങ്ങൾ - സ്നേഹസ്പർശം",
-      en: "Charity Activities - Food & Compassionate Seva",
-    },
-    category: "charity",
-    categoryLabel: {
-      ml: "ചാരിറ്റി പ്രവർത്തനങ്ങൾ",
-      en: "Charity Activities",
-    },
-    shortDescription: {
-      ml: "നിരാലംബരായ കുടുംബങ്ങൾക്കും രോഗികൾക്കും വൃദ്ധജനങ്ങൾക്കും സ്നേഹപൂർവ്വം സാത്വിക ഭക്ഷണവും ജീവകാരുണ്യ സഹായങ്ങളും എത്തിക്കുന്ന സേവനം.",
-      en: "Serving wholesome vegetarian meals and compassionate social support with love to underserved families, patients, and elder homes.",
-    },
-    fullDescription: {
-      ml: "'അതിഥി ദേവോ ഭവ' എന്ന ഭാരതീയ ദർശനം ഉൾക്കൊണ്ട് അശരണരായ വൃദ്ധജനങ്ങൾക്കും നിർദ്ധന കുടുംബങ്ങൾക്കും രോഗികൾക്കും കൃഷ്ണായനം ട്രസ്റ്റ് സ്നേഹപൂർവ്വം സാത്വിക ഭക്ഷണവും അവശ്യ സഹായങ്ങളും എത്തിക്കുന്നു. ശുചിത്വവും പോഷകഗുണവും ഉറപ്പാക്കിയാണ് ഓരോ സേവനവും നിർവ്വഹിക്കുന്നത്.",
-      en: "Embodying the sacred Vedic precept of 'Atithi Devo Bhava', Krishnayanam's charity initiative provides fresh, wholesome vegetarian meals and essential welfare assistance to palliative care patients, elderly residents, and underserved families.",
-    },
-    featuredImage: "https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=1200&q=80",
-    galleryImages: [
-      "https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=800&q=80",
-    ],
-    objectives: {
-      ml: [
-        "വിശപ്പുരഹിതവും കരുണാർദ്രവുമായ ഒരു സമൂഹ നിർമ്മിതി",
-        "ഗുണനിലവാരവും ശുചിത്വവുമുള്ള പോഷകാഹാരം ഉറപ്പാക്കുക",
-        "സാമൂഹിക സഹാനുഭൂതിയും സേവന സംസ്കാരവും വളർത്തുക",
-      ],
-      en: [
-        "A hunger-free and empathetic community",
-        "Guaranteed hygienic, nutritious meals for the under-privileged",
-        "Cultivating grassroots spirit of voluntary community service",
-      ],
-    },
-    keyHighlights: {
-      ml: [
-        "സ്നേഹപൂർവ്വമായ ഭക്ഷണ വിതരണവും ക്ഷേമ സഹായവും",
-        "പൂർണ്ണമായും സാത്വിക പച്ചക്കറി വിഭവങ്ങൾ",
-        "പരിസ്ഥിതി സൗഹൃദ പായ്ക്കിംഗ്",
-      ],
-      en: [
-        "Compassionate warm meal and community welfare support",
-        "100% vegetarian satvik preparations",
-        "Biodegradable leaf & paper eco-friendly food packaging",
-      ],
-    },
-  },
-  {
     id: "prog-3",
     slug: "krishnayanam-quest-knowledge",
     title: {
@@ -124,12 +73,12 @@ export const programsData: Program[] = [
       en: "Knowledge Competitions",
     },
     shortDescription: {
-      ml: "₹3 ലക്ഷത്തിലധികം ക്യാഷ് പ്രൈസ് നേടാനുള്ള അവസരം! സ്കൂൾ, കോളേജ് വിദ്യാർത്ഥികൾക്കും പൊതുജനങ്ങൾക്കുമായി മൊബൈൽ ഓൺലൈൻ പൊതുവിജ്ഞാന മത്സരം.",
-      en: "Over ₹3 Lakhs Cash Prize — All-Kerala Mobile Online General Knowledge Exam for school & college students, public, and PSC candidates.",
+      ml: "₹3 ലക്ഷത്തിലധികം ക്യാഷ് പ്രൈസ് നേടാനുള്ള അവസരം! സ്കൂൾ, കോളേജ് വിദ്യാർത്ഥികൾക്കും പൊതുജനങ്ങൾക്കുമായി ഓൺലൈൻ പൊതുവിജ്ഞാന മത്സരം.",
+      en: "Over ₹3 Lakhs Cash Prize — All-Kerala Online General Knowledge Exam for school & college students, public, and PSC candidates.",
     },
     fullDescription: {
-      ml: "യുവതലമുറയിൽ പൊതുവിജ്ഞാനവും ഭാരതീയ സംസ്കാരത്തെക്കുറിച്ചുള്ള അറിവും വളർത്തുന്നതിനായി കൃഷ്ണായനം സംഘടിപ്പിക്കുന്ന മൊബൈൽ ഓൺലൈൻ പൊതുവിജ്ഞാന മത്സരമാണ് നോളജ് ക്വസ്റ്റ് 2026. മൂന്ന് വിഭാഗങ്ങളിലായി (C1, C2, C3) ₹3 ലക്ഷത്തിലധികം ക്യാഷ് പ്രൈസുകൾ. രജിസ്ട്രേഷൻ ഫീസ് ₹100 മാത്രം.",
-      en: "Krishnayanam Knowledge Quest 2026 is a premier mobile online examination conducted across Kerala in 3 categories (C1, C2, C3) featuring over ₹3 Lakhs cash awards. 100 questions in 60 minutes. Registration fee ₹100 only.",
+      ml: "യുവതലമുറയിൽ പൊതുവിജ്ഞാനവും ഭാരതീയ സംസ്കാരത്തെക്കുറിച്ചുള്ള അറിവും വളർത്തുന്നതിനായി കൃഷ്ണായനം സംഘടിപ്പിക്കുന്ന ഓൺലൈൻ പൊതുവിജ്ഞാന മത്സരമാണ് നോളജ് ക്വസ്റ്റ് 2026. മൂന്ന് വിഭാഗങ്ങളിലായി (C1: 500 ചോദ്യങ്ങൾ, C2: 500 ചോദ്യങ്ങൾ, C3: 1000 ചോദ്യങ്ങൾ) ₹3 ലക്ഷത്തിലധികം ക്യാഷ് പ്രൈസുകൾ. രജിസ്ട്രേഷൻ ഫീസ് ₹100 മാത്രം.",
+      en: "Krishnayanam Knowledge Quest 2026 is a premier online examination conducted across Kerala in 3 categories (C1: 500 Qns, C2: 500 Qns, C3: 1,000 Qns) featuring over ₹3 Lakhs cash awards. Registration fee ₹100 only.",
     },
     featuredImage: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
     galleryImages: [
@@ -150,13 +99,13 @@ export const programsData: Program[] = [
     },
     keyHighlights: {
       ml: [
-        "3 വിഭാഗങ്ങൾ: C1 (5–10 ക്ലാസ്), C2 (+1, +2, കോളേജ്), C3 (PG & Above, പൊതുജനം, PSC)",
-        "ആകെ 100 ചോദ്യങ്ങൾ | 1 മണിക്കൂർ സമയം | നെഗറ്റീവ് മാർക്ക്",
+        "3 വിഭാഗങ്ങൾ: C1 (5–10 ക്ലാസ്: 500 ചോദ്യങ്ങൾ), C2 (+1, +2, കോളേജ്: 500 ചോദ്യങ്ങൾ), C3 (PG+, പൊതുജനം, PSC: 1000 ചോദ്യങ്ങൾ)",
+        "MCQ ചോദ്യരീതി | 1/3 നെഗറ്റീവ് മാർക്ക്",
         "രജിസ്ട്രേഷൻ ഫീസ് ₹100 മാത്രം | confirmation code നിർബന്ധം",
       ],
       en: [
-        "3 categories: C1 (Class 5–10), C2 (+1, +2, College), C3 (PG+, Public & PSC)",
-        "100 multiple-choice questions in 60 minutes with negative marking",
+        "3 categories: C1 (Class 5–10: 500 Qns), C2 (+1/+2/College: 500 Qns), C3 (PG+, Public & PSC: 1,000 Qns)",
+        "MCQ format questions with 1/3 negative marking",
         "Nominal fee of ₹100 | Hall entry requires confirmed code",
       ],
     },
@@ -174,12 +123,12 @@ export const programsData: Program[] = [
       en: "Medical Camps",
     },
     shortDescription: {
-      ml: "വിദഗ്ദ്ധ ഡോക്ടർമാരുടെ നേതൃത്വത്തിൽ സൗജന്യ നേത്ര പരിശോധന, പ്രമേഹ നിർണ്ണയം, ആയുർവേദ മരുന്ന് വിതരണം.",
-      en: "Comprehensive health screenings, free eye care support, diabetes clinics, and natural Ayurvedic consultations.",
+      ml: "വിദഗ്ദ്ധ ഡോക്ടർമാരുടെ നേതൃത്വത്തിൽ സൗജന്യ നേത്ര പരിശോധന, പ്രമേഹ നിർണ്ണയം, ആയുർവേദ & പ്രകൃതിചികിത്സ (Naturopathy) കൺസൾട്ടേഷൻ.",
+      en: "Comprehensive health screenings, free eye care support, diabetes clinics, Ayurvedic consultations, and Naturopathy care.",
     },
     fullDescription: {
-      ml: "തീരദേശ-ഗ്രാമപ്രദേശങ്ങളിലെ പാവപ്പെട്ട ജനങ്ങൾക്ക് സൗജന്യവും മികച്ചതുമായ ആരോഗ്യ പരിചരണം എത്തിക്കുകയാണ് കൃഷ്ണായനത്തിന്റെ മെഡിക്കൽ ക്യാമ്പുകളുടെ ലക്ഷ്യം. പ്രമുഖ ഹോസ്പിറ്റലുകളുമായി സഹകരിച്ച് സ്പെഷ്യലിസ്റ്റ് ഡോക്ടർമാരുടെ സേവനവും സൗജന്യ മരുന്നുകളും കണ്ണടകളും വിതരണം ചെയ്യുന്നു.",
-      en: "Health is the true foundation of spiritual growth. Krishnayanam conducts multi-specialty health camps in rural and coastal pockets, partnering with healthcare institutions to provide free diagnosis, medications, and vision support.",
+      ml: "തീരദേശ-ഗ്രാമപ്രദേശങ്ങളിലെ പാവപ്പെട്ട ജനങ്ങൾക്ക് സൗജന്യവും മികച്ചതുമായ ആരോഗ്യ പരിചരണം എത്തിക്കുകയാണ് കൃഷ്ണായനത്തിന്റെ മെഡിക്കൽ ക്യാമ്പുകളുടെ ലക്ഷ്യം. പ്രമുഖ ഹോസ്പിറ്റലുകളുമായി സഹകരിച്ച് സ്പെഷ്യലിസ്റ്റ് ഡോക്ടർമാരുടെ സേവനവും ആയുർവേദ-പ്രകൃതിചികിത്സ (Naturopathy) വിദഗ്ദ്ധ നിർദേശങ്ങളും സൗജന്യ മരുന്നുകളും വിതരണം ചെയ്യുന്നു.",
+      en: "Health is the true foundation of spiritual growth. Krishnayanam conducts multi-specialty health camps in rural and coastal pockets, partnering with healthcare institutions to provide free diagnosis, Ayurvedic care, Naturopathy guidance, medications, and vision support.",
     },
     featuredImage: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80",
     galleryImages: [
@@ -191,11 +140,13 @@ export const programsData: Program[] = [
         "സാമ്പത്തിക പ്രതിസന്ധി മൂലം ചികിത്സ ലഭിക്കാത്ത രോഗികൾക്ക് തുണയാവുക",
         "ജീവിതശൈലീ രോഗങ്ങൾ മുൻകൂട്ടി കണ്ടെത്തി പ്രതിരോധം ഉറപ്പാക്കുക",
         "സൗജന്യ നേത്ര പരിശോധനകളും കണ്ണടകളും ലഭ്യമാക്കുക",
+        "ആയുർവേദവും പ്രകൃതിചികിത്സയും (Naturopathy) വഴി സമ്പൂർണ്ണ ആരോഗ്യം പ്രോത്സാഹിപ്പിക്കുക",
       ],
       en: [
         "Provide direct medical relief to elderly and underprivileged residents",
         "Early detection and guidance for chronic lifestyle ailments",
         "Free eye screening and sponsorship of necessary corrective lenses",
+        "Promote holistic natural wellness through Naturopathy and Ayurveda",
       ],
     },
     keyHighlights: {
@@ -203,11 +154,13 @@ export const programsData: Program[] = [
         "സൗജന്യ രക്തപരിശോധനയും ആയുർവേദ മരുന്നുകളും",
         "വിദഗ്ദ്ധ ഡോക്ടർമാരുടെ വ്യക്തിഗത കൺസൾട്ടേഷൻ",
         "സൗജന്യ നേത്ര പരിശോധനയും ചികിത്സാ സഹായവും",
+        "പ്രകൃതിചികിത്സ (Naturopathy)",
       ],
       en: [
         "Complimentary diagnostic blood panels and essential medicines",
         "One-on-one specialist consultations in cardiology, ophthalmology, and ayurveda",
         "Vision screening and corrective lens distribution",
+        "Naturopathy",
       ],
     },
   },
@@ -231,9 +184,9 @@ export const programsData: Program[] = [
       ml: "തീർത്ഥാടനം മനസ്സിനെ ശുദ്ധീകരിക്കുകയും ഈശ്വരീയ ചിന്തകളിലേക്ക് നയിക്കുകയും ചെയ്യുന്നു. കൃഷ്ണായനം ട്രസ്റ്റ് മുതിർന്ന പൗരന്മാർക്കും സാധാരണക്കാർക്കും തികച്ചും സാത്വികമായ അന്തരീക്ഷത്തിൽ തീർത്ഥയാത്രകൾ ഒരുക്കുന്നു. യാത്രാവേളകളിൽ ഭജന, സത്സംഗം, ക്ഷേത്ര ദർശന ചിട്ടകൾ എന്നിവ പാലിക്കപ്പെടുന്നു.",
       en: "A pilgrimage is an inner quest manifested physically. Krishnayanam organizes devotional pilgrimages designed with care for elders and families, creating a spiritually elevated ambiance with collective prayers, devotional chanting, and guided shrine darshans.",
     },
-    featuredImage: "https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=1200&q=80",
+    featuredImage: "/assets/punniya-theertha-yathra.jpg",
     galleryImages: [
-      "https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80",
+      "/assets/punniya-theertha-yathra.jpg",
       "https://images.unsplash.com/photo-1608755728617-aefab37d2edd?auto=format&fit=crop&w=800&q=80",
     ],
     objectives: {

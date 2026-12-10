@@ -93,7 +93,7 @@ export const galleryItems: GalleryItem[] = [
     },
     category: "theerthayathra",
     categoryLabel: { ml: "തീർത്ഥ യാത്രകൾ", en: "Pilgrimages" },
-    imageUrl: "https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=1200&q=80",
+    imageUrl: "/assets/punniya-theertha-yathra.jpg",
     caption: {
       ml: "കൃഷ്ണായനം ഭക്തസംഘത്തിന്റെ കർണാടക സൗപർണ്ണികാ തീര തീർത്ഥാടനം.",
       en: "Devotee group by the banks of river Souparnika during the annual pilgrimage.",

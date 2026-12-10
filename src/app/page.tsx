@@ -8,6 +8,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ProgramCard } from "@/components/ui/ProgramCard";
 import { EventCard } from "@/components/ui/EventCard";
 import { ProductCard } from "@/components/ui/ProductCard";
+import { PunniyaTheerthaSection } from "@/components/home/PunniyaTheerthaSection";
 import { programsData } from "@/data/programs";
 import { eventsData } from "@/data/events";
 import { productsData } from "@/data/products";
@@ -217,8 +218,8 @@ export default function HomePage() {
               </h3>
               <p className="text-xs sm:text-sm text-[#B3B0A6] leading-relaxed mb-6">
                 {locale === "ml"
-                  ? "സ്കൂൾ-കോളേജ് വിദ്യാർത്ഥികൾക്കും പൊതുജനങ്ങൾക്കും PSC ഉദ്യോഗാർത്ഥികൾക്കുമായി മൊബൈൽ ഓൺലൈൻ പൊതുവിജ്ഞാന മത്സരം."
-                  : "All-Kerala mobile online general knowledge exam with 100 questions in 60 minutes across district centers."}
+                  ? "സ്കൂൾ-കോളേജ് വിദ്യാർത്ഥികൾക്കും പൊതുജനങ്ങൾക്കും PSC ഉദ്യോഗാർത്ഥികൾക്കുമായി ഓൺലൈൻ പൊതുവിജ്ഞാന മത്സരം (Cat 1: 500, Cat 2: 500, Cat 3: 1000 ചോദ്യങ്ങൾ)."
+                  : "All-Kerala online general knowledge exam across 3 categories (Cat 1: 500 Qns, Cat 2: 500 Qns, Cat 3: 1,000 Qns)."}
               </p>
 
               <div className="grid grid-cols-3 gap-2.5 text-center text-xs mb-6">
@@ -227,8 +228,8 @@ export default function HomePage() {
                   <span className="font-bold text-[#F4B400] text-sm sm:text-base">₹100</span>
                 </div>
                 <div className="p-3 rounded-xl bg-[#131411] border border-stone-800">
-                  <span className="text-[10px] text-[#8E8B82] block uppercase tracking-wider font-medium">{locale === "ml" ? "പരീക്ഷ" : "Exam"}</span>
-                  <span className="font-bold text-[#F6F4EE] text-sm sm:text-base">100 Q / 60 Min</span>
+                  <span className="text-[10px] text-[#8E8B82] block uppercase tracking-wider font-medium">{locale === "ml" ? "ചോദ്യങ്ങൾ" : "Questions"}</span>
+                  <span className="font-bold text-[#F6F4EE] text-sm sm:text-base">500 / 1000 Q</span>
                 </div>
                 <div className="p-3 rounded-xl bg-[#131411] border border-stone-800">
                   <span className="text-[10px] text-[#8E8B82] block uppercase tracking-wider font-medium">{locale === "ml" ? "അവസാന തീയതി" : "Deadline"}</span>
@@ -274,6 +275,11 @@ export default function HomePage() {
           </Link>
         </div>
       </section>
+
+      {/* =========================================================================
+          3B. PUNNIYA THEERTHA YATHRAKAL (COMING SOON + ADMIN MANAGED CARDS)
+          ========================================================================= */}
+      <PunniyaTheerthaSection />
 
       {/* =========================================================================
           4. UPCOMING EVENTS AS A HORIZONTAL SCROLL TIMELINE
